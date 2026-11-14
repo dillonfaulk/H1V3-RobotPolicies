@@ -2,6 +2,8 @@
 
 The left-foot mirror of [BallKick v1 (right foot)](../ballkick/README.md). It's the same task with the foot flag flipped, trained from scratch as a separate policy, then run through the same mission (VelStand walks in, [PrecisionStep](../precision_step/README.md) steps onto the stance, this policy kicks, VelStand takes back over). With both feet done, the kick family is complete. **Sim only**; nothing here has run on the physical robot.
 
+> **Superseded by [BallKick v2](../ballkick_v2/README.md) (2026-11-14).** The v2 left foot (iteration 500) kicks softer (1.46× the target instead of 1.69×), went 30/30 in Dillon's viewer, and has its own calibration (`--calib v2`: stance 0, aim +12.2°). The +9 mm stance was measured on v2 and not used: it's tighter, but nearly every kick goes over 1.6×. `--calib v1` (the default) still reproduces this card.
+
 <p align="center">
   <img src="../../images/microduck_ballkick_left_demo.gif" alt="Microduck walking to an orange ball, stepping onto a green stance disk to the right of the ball and kicking it with its left foot along a yellow arrow, in the MuJoCo viewer" width="80%" />
   <br>

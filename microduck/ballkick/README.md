@@ -2,6 +2,8 @@
 
 A policy that kicks a ball with the right foot, plus a mission script. The script walks the duck to the ball with the VelStand round 3 policy, lines it up, swaps in the kick policy for 2 s, then swaps VelStand back in. **Sim only**; nothing here has run on the physical robot.
 
+> **Superseded by [BallKick v2](../ballkick_v2/README.md) (2026-11-14).** The v2 right foot (iteration 1250) kicks softer (1.46× the target instead of 1.87×), went 30/30 in Dillon's viewer, and has its own calibration (`--calib v2`: stance 0, aim −6.7°). This card stays as the v1 record, and `--calib v1` (the default) still reproduces it.
+
 <p align="center">
   <img src="../../images/microduck_ballkick_demo.gif" alt="Microduck walking to an orange ball, lining up on a green stance disk and kicking the ball along a yellow arrow in the MuJoCo viewer" width="80%" />
   <br>

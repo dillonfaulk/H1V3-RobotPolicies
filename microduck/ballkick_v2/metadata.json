@@ -1,0 +1,90 @@
+{
+  "robot": "microduck",
+  "training_stack": "mjlab 1.3.0 (MuJoCo Warp), PPO via RSL-RL, task code in dillonfaulk/microduck_rl (fork-local, not upstream)",
+  "task": "Mjlab-BallKick-Flat-MicroDuck with MICRODUCK_BALLKICK_V2=1, MICRODUCK_KICK_FOOT=right|left, MICRODUCK_BALL_TARGET_SPEED=0.25",
+  "supersedes": {
+    "right": "../ballkick/ballkick_right_ts0p25_model_1000.onnx (v1)",
+    "left": "../ballkick_left/ballkick_left_ts0p25_model_1250.onnx (v1)"
+  },
+  "policies": {
+    "ballkick_v2_right_model_1250.onnx": {
+      "kick_foot": "right",
+      "status": "current (v2)",
+      "training_run": "logs/rsl_rl/ball_kick_v2_right/2026-11-13_18-51-32_v2_right_chunk1",
+      "source_file": "model_1250.pt",
+      "source_sha256": "fb9bcc9e4b0b11f06c691ee5f27cef4790f53c84bf050d3a206c1e56066fef80",
+      "onnx_sha256": "3ce7e004b6ca2bd4a7e51422f6f01de15b8f06e3d9038e2ae4d23c8eba8d85cb",
+      "iteration": 1250,
+      "max_abs_diff_vs_pytorch": 1.91e-06,
+      "max_abs_diff_samples": 1000,
+      "uncalibrated_drift_deg": {"median": 6.7, "std": 3.1, "range": [-0.7, 11.3], "by_distance_thirds": [6.8, 6.8, 6.3], "flat_across_distance": true, "direction": "LEFT of the line"},
+      "mission_calibration": {"stance_shift_m": 0.0, "aim_offset_deg": -6.7, "selector": "kick_mission.py --calib v2", "chosen_by": "Dillon"}
+    },
+    "ballkick_v2_left_model_500.onnx": {
+      "kick_foot": "left",
+      "status": "current (v2)",
+      "training_run": "logs/rsl_rl/ball_kick_v2_left/2026-11-13_19-50-52_v2_left_chunk1",
+      "source_file": "model_500.pt",
+      "source_sha256": "4a92d4e55a3e332821018c33c00b8c90bbb0bb908531f75f6d2bc4675de01897",
+      "onnx_sha256": "20fa0fdd0ec69db1962d1f945eb5d75593af56033158e8e610a0f76a3c4f6245",
+      "iteration": 500,
+      "max_abs_diff_vs_pytorch": 3.34e-06,
+      "max_abs_diff_samples": 1000,
+      "uncalibrated_drift_deg": {"median": -12.2, "std": 2.8, "range": [-15.9, -4.2], "by_distance_thirds": [-12.8, -12.2, -11.3], "flat_across_distance": true, "direction": "RIGHT of the line"},
+      "mission_calibration": {"stance_shift_m": 0.0, "aim_offset_deg": 12.2, "selector": "kick_mission.py --calib v2", "chosen_by": "Dillon"}
+    }
+  },
+  "training": {
+    "change_vs_v1": "ball_speed_overshoot weight -4 -> -8; start-stance joint noise +-0.05 -> +-0.08 rad (PrecisionStep's value). Everything else is v1's recipe. Switch: MICRODUCK_BALLKICK_V2=1 (unset = v1).",
+    "overshoot_rationale": "reward pays +12 per m/s below the 0.25 target and charged only 4 per m/s above, so ~75% of kicks landing over target was optimal; at -8 that is ~60%",
+    "from_scratch": true,
+    "num_envs": 4096,
+    "iterations": 1500,
+    "gpu": "GPU0 only, 2.2 s/iteration, ~57 min per foot",
+    "robot_model": "groundcontact (as upstream); evaluated on the all-collisions robot",
+    "episode_s": 5,
+    "penalty_signs": "no reward term changed sign on any readout (12 terms, 6 penalties always <= 0), nan_state 0, both feet",
+    "checkpoint_choice": "missions are 60/60 at every checkpoint 500-1499 on both feet (no overfitting); chosen = the softest kick per foot (right 1250: 0.370 m/s, 3/60 over 1.6x; left 500: 0.361 m/s, 4/60), Dillon's picks"
+  },
+  "contract": {
+    "obs_shape": [1, 61],
+    "action_shape": [1, 14],
+    "obs_layout": "same as VelStand: ang_vel 0:3, projected_gravity 3:6, joint_pos_rel 6:20, joint_vel 20:34, last_action 34:48, command 48:61 (all zero during the kick)",
+    "ball_in_obs": false,
+    "control_hz": 50,
+    "obs_normalization": "baked into the ONNX (scripts/export.py) -- feed raw observations",
+    "use": "hard swap from PrecisionStep v2 with the ball at (0.09, -+0.042) m in the trunk yaw frame (right foot: -0.042, left: +0.042); hold 2 s; swap VelStand back. Same as v1: a drop-in replacement, but with its own calibration (--calib v2)."
+  },
+  "measured_results": {
+    "missions_headless_2x30_calibrated": {
+      "right_1250": "60/60 kicked, 0 bumps, 0 falls; direction -0.1 deg median, std 3.2 (-9.3..+4.9); peak 0.365 m/s median (1.46x), max 0.413, 1/60 over 0.40; roll 0.87 m",
+      "left_500": "60/60 kicked, 0 bumps, 0 falls; direction -0.1 deg median, std 2.4 (-3.4..+6.8); peak 0.365 m/s (1.46x), max 0.422, 4/60 over 0.40; roll 0.81 m",
+      "v1_same_precisionstep_reference": "right v1 1000: std 1.6, 0.468 m/s, 60/60 over 0.40, roll 1.21 m; left v1 1250: std 1.9, 0.422 m/s, 53/60 over 0.40, roll 1.17 m"
+    },
+    "missions_viewer_30_dillon": {
+      "right_1250": "30/30 kicked, 0 missed, 0 aborted, 0 falls; direction -1.0 deg median (-8..+6), 26/30 within 5 deg; 0.35 m/s median (1.40x), max 0.40; roll 0.84 m",
+      "left_500": "30/30 kicked, 0 missed, 0 aborted, 0 falls; direction 0.0 deg median (-4..+7), 28/30 within 5 deg; 0.36 m/s (1.44x), max 0.41 (1 over 0.40); roll 0.78 m",
+      "reproducibility": "a second viewer run of each foot reproduced the event logs byte for byte"
+    },
+    "batteries_50": {
+      "right_1250": "standing 46/50, prestand handoff 49/50, push 0.3 m/s at 1.0 s 49/50, at 3.5 s 49/50; no falls (the misses are no-kicks)",
+      "left_500": "standing 50/50, handoff 50/50, push 1.0 s 50/50, push 3.5 s 50/50"
+    },
+    "bars_from_brief": {
+      "viewer_30_30_median_within_2deg": "MET both feet",
+      "no_overfitting": "MET both feet (60/60 at every checkpoint)",
+      "speed_median_le_1.3x_none_over_1.6x": "MISSED (1.40-1.46x; a few kicks just over 1.6x); accepted by Dillon",
+      "spread_tighter_than_v1": "MISSED (std right 3.2 vs 1.6, left 2.4 vs 1.9)"
+    }
+  },
+  "known_weaknesses": [
+    "SIM ONLY -- never run on the physical robot",
+    "still too strong: median 1.4-1.46x the 0.25 m/s target (v1 was 1.7-1.9x)",
+    "wider direction spread than v1; it tracks PrecisionStep's lateral placement (corr ~+0.55)",
+    "softer kicks roll less: 0.8-0.9 m vs v1's ~1.2 m",
+    "right 1250 standing battery 46/50 (4 no-kicks, 0 falls)",
+    "calibration is measured at stance 0; moving the stance moves the drift (a +7/+9 mm stance is faster and tighter but puts nearly every kick over 1.6x)",
+    "ground-truth pose and ball position in sim"
+  ],
+  "code": "github.com/dillonfaulk/microduck_rl, branch local/velstand-own-teachers, commits 8129bf3e (v2 switch), 3479c169 (--calib v1|v2, right), 0d88415c (left calibration), 2a321528 (runs, evals, viewer runs)"
+}

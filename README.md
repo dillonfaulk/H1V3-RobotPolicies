@@ -44,8 +44,10 @@ Policies here come from **two different simulators**. They are not interchangeab
 | v1x1 | SV walking (PPO) | `checkpoints/v1x1/v1x1_SVwalk_final` | Isaac Lab | 84 obs / 16 actions | Validated (sim) |
 | BDX-R | Velocity walking, flat (PPO) | `checkpoints/bdxr/bdxr_velocity_flat_validated.pt` | Isaac Lab | 39 obs / 10 actions | Validated (sim) |
 | Microduck | VelStand: walks AND gets up, one policy | `microduck/velstand/velstand_round3_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
-| Microduck | BallKick v1: right-foot kick (ball-blind, swapped in by a mission script) | `microduck/ballkick/ballkick_right_ts0p25_model_1000.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
-| Microduck | BallKick v1: left-foot kick (mirror of the right, own calibrations) | `microduck/ballkick_left/ballkick_left_ts0p25_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
+| Microduck | BallKick v1: right-foot kick (ball-blind, swapped in by a mission script) | `microduck/ballkick/ballkick_right_ts0p25_model_1000.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
+| Microduck | BallKick v1: left-foot kick (mirror of the right, own calibrations) | `microduck/ballkick_left/ballkick_left_ts0p25_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
+| Microduck | BallKick v2: right-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_right_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
+| Microduck | BallKick v2: left-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_left_model_500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | PrecisionStep v1: final-approach step-to-pose (twist slots = remaining target offset) | `microduck/precision_step/precision_step_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | PrecisionStep v2: same, trained with the ball on both sides (drop-in) | `microduck/precision_step_v2/precision_step_v2_model_2500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 
@@ -149,6 +151,7 @@ microduck/                     # mjlab-trained (NOT Isaac Lab), see the Microduc
   ballkick_left/               # BallKick v1 left-foot ONNX + left calibrations + evals
   precision_step/              # PrecisionStep v1 final-approach ONNX + battery + mission --precision mode + evals
   precision_step_v2/           # PrecisionStep v2 (ball on both sides) ONNX + per-side battery + evals
+  ballkick_v2/                 # BallKick v2 right + left ONNX (softer kick) + --calib v2 + evals + viewer runs
 
 tools/
   convert_checkpoint.py        # .pt -> safetensors + metadata.json converter, see below
@@ -427,6 +430,21 @@ PrecisionStep retrained from scratch with the ball on either side, in [`microduc
 - **Both kicks through v2:** right foot 60/60, left foot 60/60, 0 bumps and 0 falls, with directions within about 1° of v1's.
 - **Placement:** 3.0–3.2 mm median on both sides (v1: 4.0–4.8 mm). The placement battery is slightly behind v1 because of the arrival-posture rule, and the card reports that plainly. Every mission still kicked.
 - **Sim only.** It frees up the left foot's stance shift for BallKick v2's calibration.
+
+## Microduck: BallKick v2 (both feet)
+
+<p align="center">
+  <img src="images/microduck_ballkick_v2_right_demo.gif" alt="Microduck kicking an orange ball with its right foot along a yellow arrow in the MuJoCo viewer" width="49%" />
+  <img src="images/microduck_ballkick_v2_left_demo.gif" alt="Microduck kicking an orange ball with its left foot along a yellow arrow in the MuJoCo viewer" width="49%" />
+</p>
+
+Softer kicks for both feet, retrained from scratch, in [`microduck/ballkick_v2/`](microduck/ballkick_v2/README.md). They're drop-in replacements for v1 (right iteration 1250, left iteration 500), each with its own calibration (`kick_mission.py --calib v2`).
+
+- **Two changes:** the over-target speed penalty doubled (−4 → −8), and the start-stance noise widened to PrecisionStep's ±0.08 rad.
+- **Dillon's live viewer:** 30/30 on each foot, 0 falls. Directions were −1.0° (right) and 0.0° (left) median.
+- **Speed:** the median kick is 0.37 m/s (1.46×) headless, down from v1's 0.42–0.47 (1.7–1.9×). That's still over the brief's 1.3× bar, which Dillon accepted. The ball rolls about 0.85 m instead of 1.2 m.
+- **Stable through training:** missions were 60/60 at every checkpoint on both feet. v1 lost accuracy after 1500 iterations.
+- **Honest misses:** the direction spread is wider than v1's (std 3.2 and 2.4 vs 1.6 and 1.9), because it follows PrecisionStep's sideways placement. **Sim only.**
 
 ## A note on scope
 
