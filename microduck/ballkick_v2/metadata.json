@@ -17,8 +17,27 @@
       "iteration": 1250,
       "max_abs_diff_vs_pytorch": 1.91e-06,
       "max_abs_diff_samples": 1000,
-      "uncalibrated_drift_deg": {"median": 6.7, "std": 3.1, "range": [-0.7, 11.3], "by_distance_thirds": [6.8, 6.8, 6.3], "flat_across_distance": true, "direction": "LEFT of the line"},
-      "mission_calibration": {"stance_shift_m": 0.0, "aim_offset_deg": -6.7, "selector": "kick_mission.py --calib v2", "chosen_by": "Dillon"}
+      "uncalibrated_drift_deg": {
+        "median": 6.7,
+        "std": 3.1,
+        "range": [
+          -0.7,
+          11.3
+        ],
+        "by_distance_thirds": [
+          6.8,
+          6.8,
+          6.3
+        ],
+        "flat_across_distance": true,
+        "direction": "LEFT of the line"
+      },
+      "mission_calibration": {
+        "stance_shift_m": 0.0,
+        "aim_offset_deg": -6.7,
+        "selector": "kick_mission.py --calib v2",
+        "chosen_by": "Dillon"
+      }
     },
     "ballkick_v2_left_model_500.onnx": {
       "kick_foot": "left",
@@ -30,8 +49,27 @@
       "iteration": 500,
       "max_abs_diff_vs_pytorch": 3.34e-06,
       "max_abs_diff_samples": 1000,
-      "uncalibrated_drift_deg": {"median": -12.2, "std": 2.8, "range": [-15.9, -4.2], "by_distance_thirds": [-12.8, -12.2, -11.3], "flat_across_distance": true, "direction": "RIGHT of the line"},
-      "mission_calibration": {"stance_shift_m": 0.0, "aim_offset_deg": 12.2, "selector": "kick_mission.py --calib v2", "chosen_by": "Dillon"}
+      "uncalibrated_drift_deg": {
+        "median": -12.2,
+        "std": 2.8,
+        "range": [
+          -15.9,
+          -4.2
+        ],
+        "by_distance_thirds": [
+          -12.8,
+          -12.2,
+          -11.3
+        ],
+        "flat_across_distance": true,
+        "direction": "RIGHT of the line"
+      },
+      "mission_calibration": {
+        "stance_shift_m": 0.0,
+        "aim_offset_deg": 12.2,
+        "selector": "kick_mission.py --calib v2",
+        "chosen_by": "Dillon"
+      }
     }
   },
   "training": {
@@ -47,8 +85,14 @@
     "checkpoint_choice": "missions are 60/60 at every checkpoint 500-1499 on both feet (no overfitting); chosen = the softest kick per foot (right 1250: 0.370 m/s, 3/60 over 1.6x; left 500: 0.361 m/s, 4/60), Dillon's picks"
   },
   "contract": {
-    "obs_shape": [1, 61],
-    "action_shape": [1, 14],
+    "obs_shape": [
+      1,
+      61
+    ],
+    "action_shape": [
+      1,
+      14
+    ],
     "obs_layout": "same as VelStand: ang_vel 0:3, projected_gravity 3:6, joint_pos_rel 6:20, joint_vel 20:34, last_action 34:48, command 48:61 (all zero during the kick)",
     "ball_in_obs": false,
     "control_hz": 50,
@@ -75,13 +119,14 @@
       "no_overfitting": "MET both feet (60/60 at every checkpoint)",
       "speed_median_le_1.3x_none_over_1.6x": "MISSED (1.40-1.46x; a few kicks just over 1.6x); accepted by Dillon",
       "spread_tighter_than_v1": "MISSED (std right 3.2 vs 1.6, left 2.4 vs 1.9)"
-    }
+    },
+    "roll_note": "CORRECTION 2026-11-14: every 'roll' value here is the ball's distance ~4 s after the kick swap-in (KICK_HOLD 2 s + SETTLE 2 s), NOT a rest distance. The sim ball is frictionless (rolling friction 1e-4): after a kick it rolls on at ~0.22 m/s and never stops, so 'roll' measures kick speed, not range."
   },
   "known_weaknesses": [
     "SIM ONLY -- never run on the physical robot",
     "still too strong: median 1.4-1.46x the 0.25 m/s target (v1 was 1.7-1.9x)",
     "wider direction spread than v1; it tracks PrecisionStep's lateral placement (corr ~+0.55)",
-    "softer kicks roll less: 0.8-0.9 m vs v1's ~1.2 m",
+    "softer kick = slower ball: 0.8-0.9 m covered at 4 s vs v1's ~1.2 m (corrected 2026-11-14: not a range limit, the frictionless sim ball never stops)",
     "right 1250 standing battery 46/50 (4 no-kicks, 0 falls)",
     "calibration is measured at stance 0; moving the stance moves the drift (a +7/+9 mm stance is faster and tighter but puts nearly every kick over 1.6x)",
     "ground-truth pose and ball position in sim"

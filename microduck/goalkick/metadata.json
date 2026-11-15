@@ -1,0 +1,67 @@
+{
+  "robot": "microduck",
+  "kind": "mission-layer feature (GoalKick v0, rung 5, Option A) -- no new policy, no training",
+  "training_stack": "none for this rung; the frozen policies are mjlab 1.3.0 / RSL-RL, task code in dillonfaulk/microduck_rl (fork-local)",
+  "policies_used_unchanged": {
+    "walk": "../velstand/velstand_round3_model_3999.onnx",
+    "final_approach": "../precision_step_v2/precision_step_v2_model_2500.onnx",
+    "kick_right": "../ballkick_v2/ballkick_v2_right_model_1250.onnx (--calib v2: stance 0, aim -6.7 deg)",
+    "kick_left": "../ballkick_v2/ballkick_v2_left_model_500.onnx (--calib v2: stance 0, aim +12.2 deg)",
+    "new_constants": "none (the per-foot calibrations are BallKick v2's, unchanged)"
+  },
+  "goal": {
+    "definition": "config/goal.xml (single source; soccer_referee reads opening/post radius/frame back from the compiled model)",
+    "opening_clear_m": 0.21,
+    "opening_ball_widths": 3,
+    "post_diameter_m": 0.02,
+    "post_height_m": 0.12,
+    "crossbar": false,
+    "collision": "full (contype/conaffinity 1): ball and ducks hit the posts",
+    "placement": "mocap body, goal-line centre placed D m past the ball on the kick line, facing along it; two goals defined (goal_a used, goal_b parked) for a future 2v2 field",
+    "chosen_by": "Dillon, 2026-11-14"
+  },
+  "scoring": {
+    "module": "code/soccer_referee.py (pure logic, 10 unit tests)",
+    "goal": "ball centre crosses the goal line between the posts' inner faces with no post contact",
+    "post": "any ball-post contact; went_in flag if it still crossed between the posts",
+    "miss": "crosses the goal-line extension outside the posts, no contact",
+    "no_cross": "does not reach the line within 10 s of the kick swap-in",
+    "lateral_sign": "+ = left of goal centre as the kicker sees it",
+    "clean_goal_window": "|lateral| < 70 mm (105 mm half-opening - 35 mm ball radius)"
+  },
+  "battery": {
+    "command": "kick_mission.py --runs 50 --seed 0 --goal-dist D --calib v2 --precision <pstep v2>",
+    "grid": "D = 0.5 and 0.8 m (main) + 1.1 m (stretch); approach angle (duck walk-in vs ball->goal line) cycled 0/+45/-45/+90/-90, 10 missions each; never from behind the goal (go-to-point v0 has no obstacle avoidance)",
+    "right_1250": {
+      "0.5": "50 goals, 0 posts; lateral median -17 mm; 2.4 s to the line",
+      "0.8": "43 goals, 7 posts (4 in); lateral median -12 mm (std 31); 3.8 s",
+      "1.1_stretch": "38 goals, 12 posts (5 in); lateral median -14 mm (std 45); 5.2 s"
+    },
+    "left_500": {
+      "0.5": "50 goals, 0 posts; lateral median -3 mm; 2.5 s",
+      "0.8": "49 goals, 1 post (in); lateral median -4 mm (std 28); 3.9 s",
+      "1.1_stretch": "44 goals, 6 posts (5 in); lateral median -6 mm (std 36); 5.4 s"
+    },
+    "every_file": "50/50 kicks taken, 0 misses, 0 short, 0 aborted, 0 ball bumps, 0 falls, 0 duck-post contacts",
+    "prediction_vs_measured": "clean-goal rate predicted from the --calib v2 calibration spread before the build: right 0.8 m 88% (86% measured), 1.1 m 77% (76%); left 0.8 m 93% (98%), 1.1 m 88% (88%)"
+  },
+  "viewer_30_dillon_goal_0.8m": {
+    "right_1250": "30/30 kicked, 0 falls: 26 goals, 4 post hits (1 in), 0 misses, 0 short",
+    "left_500": "30/30 kicked, 0 falls: 29 goals, 1 post hit (in), 0 misses, 0 short",
+    "reproducibility": "re-run after the render fix: byte-identical event logs"
+  },
+  "findings": [
+    "every off-target kick hit a post; none went wide (210 mm sits at the kick's accuracy limit)",
+    "right foot lands 12-17 mm right of centre at every distance (~ -1 deg on top of its calibrated aim); reported, not re-calibrated (Dillon's call)",
+    "frictionless sim ball never stops (~0.22 m/s after a kick): distance adds only lateral spread and time; the 1.1 m stretch line is reachable only because of that"
+  ],
+  "render_fix": "goals parked at +-50 m inflated model.stat.extent 0.415 -> 100 m (blocky shadows, black horizon lines in the viewer); BAM's mj_setConst overrides an XML <statistic>, so setup_goal() restores extent/center in code. Render-only; physics byte-identical.",
+  "known_weaknesses": [
+    "SIM ONLY -- never run on the physical robot",
+    "ground-truth pose and ball (camera/pose provider is rung 6)",
+    "frictionless ball (Dillon: friction is a separate fine-tuning item)",
+    "no approach from behind the goal: go-to-point v0 has no obstacle avoidance",
+    "right foot's ~1 deg residual bias"
+  ],
+  "code": "github.com/dillonfaulk/microduck_rl, branch local/velstand-own-teachers, commits 3285303d (goal, referee, --goal-dist), 652ecaaa + cafebe8e (render fix), bf15c0ad (evals, viewer runs, clips)"
+}

@@ -19,9 +19,11 @@ Softer kick policies for both feet, retrained from scratch. They replace [v1 rig
 | Within ±5° | 26/30 | 28/30 |
 | Peak ball speed, median (target 0.25 m/s) | 0.35 m/s (1.40×) | 0.36 m/s (1.44×) |
 | Kicks over 0.40 m/s (1.6×) | 0 | 1 (0.41) |
-| Ball roll, median | 0.84 m | 0.78 m |
+| Ball distance 4 s after the kick, median* | 0.84 m | 0.78 m |
 
 A second viewer run of each foot reproduced the event logs byte for byte.
+
+\* **Correction (2026-11-14):** this row used to say "ball roll", but it isn't where the ball stops. The mission records the ball's distance about 4 s after the kick starts. The sim ball is frictionless: after a kick it rolls on at a constant ~0.22 m/s and never stops. The distance therefore measures kick speed, not range. See [GoalKick v0](../goalkick/README.md), which uses it.
 
 ### Headless missions vs v1 (2 × 30, seeds 0 and 1, both through PrecisionStep v2)
 
@@ -31,7 +33,7 @@ A second viewer run of each foot reproduced the event logs byte for byte.
 | Direction median (spread, std) | +0.6° (1.6) | −0.1° (3.2) | +0.9° (1.9) | −0.1° (2.4) |
 | Peak ball speed, median | 0.47 m/s (1.87×) | **0.37 m/s (1.46×)** | 0.42 m/s (1.69×) | **0.37 m/s (1.46×)** |
 | Missions over 0.40 m/s | 60/60 | **1/60** | 53/60 | **4/60** |
-| Ball roll, median | 1.21 m | 0.87 m | 1.17 m | 0.81 m |
+| Ball distance at 4 s, median* | 1.21 m | 0.87 m | 1.17 m | 0.81 m |
 
 ### Against the brief's bars
 
@@ -118,7 +120,7 @@ MICRODUCK_BALLKICK_V2=1 MICRODUCK_KICK_FOOT=right MICRODUCK_BALL_TARGET_SPEED=0.
 
 - **Still too strong:** 1.4–1.46× the target instead of ≤ 1.3×.
 - **Wider direction spread than v1.** It follows PrecisionStep's sideways placement.
-- **Shorter roll:** 0.8–0.9 m vs v1's ~1.2 m. That's the cost of the softer kick.
+- **Slower ball:** 0.8–0.9 m covered at 4 s vs v1's ~1.2 m. That's the cost of the softer kick. *(Corrected 2026-11-14: this used to read "shorter roll". The frictionless sim ball never stops, so the softer kick doesn't limit range in sim, only speed.)*
 - **Calibrated at stance 0 only.** Moving the stance changes the drift.
 - **Sim only, ground-truth pose and ball.**
 

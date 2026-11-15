@@ -48,6 +48,7 @@ Policies here come from **two different simulators**. They are not interchangeab
 | Microduck | BallKick v1: left-foot kick (mirror of the right, own calibrations) | `microduck/ballkick_left/ballkick_left_ts0p25_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | BallKick v2: right-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_right_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | BallKick v2: left-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_left_model_500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
+| Microduck | GoalKick v0: kick into a 210 mm goal (mission feature, uses the policies above) | `microduck/goalkick/` (no new policy) | **mjlab** | n/a (supervisor + referee) | Sim-validated, NOT hardware-tested |
 | Microduck | PrecisionStep v1: final-approach step-to-pose (twist slots = remaining target offset) | `microduck/precision_step/precision_step_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | PrecisionStep v2: same, trained with the ball on both sides (drop-in) | `microduck/precision_step_v2/precision_step_v2_model_2500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 
@@ -152,6 +153,7 @@ microduck/                     # mjlab-trained (NOT Isaac Lab), see the Microduc
   precision_step/              # PrecisionStep v1 final-approach ONNX + battery + mission --precision mode + evals
   precision_step_v2/           # PrecisionStep v2 (ball on both sides) ONNX + per-side battery + evals
   ballkick_v2/                 # BallKick v2 right + left ONNX (softer kick) + --calib v2 + evals + viewer runs
+  goalkick/                    # GoalKick v0: goal model + soccer referee + mission --goal-dist (no new policy) + battery
 
 tools/
   convert_checkpoint.py        # .pt -> safetensors + metadata.json converter, see below
@@ -442,9 +444,22 @@ Softer kicks for both feet, retrained from scratch, in [`microduck/ballkick_v2/`
 
 - **Two changes:** the over-target speed penalty doubled (−4 → −8), and the start-stance noise widened to PrecisionStep's ±0.08 rad.
 - **Dillon's live viewer:** 30/30 on each foot, 0 falls. Directions were −1.0° (right) and 0.0° (left) median.
-- **Speed:** the median kick is 0.37 m/s (1.46×) headless, down from v1's 0.42–0.47 (1.7–1.9×). That's still over the brief's 1.3× bar, which Dillon accepted. The ball rolls about 0.85 m instead of 1.2 m.
+- **Speed:** the median kick is 0.37 m/s (1.46×) headless, down from v1's 0.42–0.47 (1.7–1.9×). That's still over the brief's 1.3× bar, which Dillon accepted. At 4 s after the kick the ball has gone about 0.85 m instead of 1.2 m. *(Corrected 2026-11-14: this used to say "rolls about 0.85 m". The sim ball is frictionless and never stops, so this measures speed, not range.)*
 - **Stable through training:** missions were 60/60 at every checkpoint on both feet. v1 lost accuracy after 1500 iterations.
 - **Honest misses:** the direction spread is wider than v1's (std 3.2 and 2.4 vs 1.6 and 1.9), because it follows PrecisionStep's sideways placement. **Sim only.**
+
+## Microduck: GoalKick v0 (both feet)
+
+<p align="center">
+  <img src="images/microduck_goalkick_right_demo.gif" alt="Microduck kicking an orange ball with its right foot through a two-post goal in the MuJoCo viewer" width="49%" />
+  <img src="images/microduck_goalkick_left_demo.gif" alt="Microduck kicking an orange ball with its left foot through a two-post goal in the MuJoCo viewer" width="49%" />
+</p>
+
+Kicking into a goal, in [`microduck/goalkick/`](microduck/goalkick/README.md). It's a mission feature, not a new policy: the same VelStand → PrecisionStep v2 → BallKick v2 chain, with a 210 mm goal (3 ball widths) placed past the ball and a referee that scores each kick.
+
+- **Dillon's live viewer, goal at 0.8 m:** right foot 26 goals and 4 post hits; left foot 29 goals and 1 post hit. 0 misses, 0 falls.
+- **Headless battery, 50 per row:** right 50 / 43 / 38 goals and left 50 / 49 / 44 at 0.5 / 0.8 / 1.1 m. Every other kick hit a post; nothing went wide or fell short, and there were no falls.
+- **Built toward a 2v2 duck soccer match:** the goal model holds two goals, and the referee (goal, post, miss, out of bounds) is a reusable, tested module. **Sim only**, with a frictionless ball.
 
 ## A note on scope
 
