@@ -46,8 +46,9 @@ Policies here come from **two different simulators**. They are not interchangeab
 | Microduck | VelStand: walks AND gets up, one policy | `microduck/velstand/velstand_round3_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | BallKick v1: right-foot kick (ball-blind, swapped in by a mission script) | `microduck/ballkick/ballkick_right_ts0p25_model_1000.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | BallKick v1: left-foot kick (mirror of the right, own calibrations) | `microduck/ballkick_left/ballkick_left_ts0p25_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
-| Microduck | BallKick v2: right-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_right_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
+| Microduck | BallKick v2: right-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_right_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v3 |
 | Microduck | BallKick v2: left-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_left_model_500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
+| Microduck | BallKick v3: right-foot kick, direction independent of sideways ball placement (drop-in, `--calib v3`) | `microduck/ballkick_v3/ballkick_v3_right_model_1875.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | GoalKick v0: kick into a 210 mm goal (mission feature, uses the policies above) | `microduck/goalkick/` (no new policy) | **mjlab** | n/a (supervisor + referee) | Sim-validated, NOT hardware-tested |
 | Microduck | PrecisionStep v1: final-approach step-to-pose (twist slots = remaining target offset) | `microduck/precision_step/precision_step_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | PrecisionStep v2: same, trained with the ball on both sides (drop-in) | `microduck/precision_step_v2/precision_step_v2_model_2500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
@@ -153,6 +154,7 @@ microduck/                     # mjlab-trained (NOT Isaac Lab), see the Microduc
   precision_step/              # PrecisionStep v1 final-approach ONNX + battery + mission --precision mode + evals
   precision_step_v2/           # PrecisionStep v2 (ball on both sides) ONNX + per-side battery + evals
   ballkick_v2/                 # BallKick v2 right + left ONNX (softer kick) + --calib v2 + evals + viewer runs
+  ballkick_v3/                 # BallKick v3 right ONNX (sideways-placement invariant) + --calib v3 + evals + viewer + 4 m soccer rows
   goalkick/                    # GoalKick v0: goal model + soccer referee + mission --goal-dist (no new policy) + battery
 
 tools/
@@ -460,6 +462,22 @@ Kicking into a goal, in [`microduck/goalkick/`](microduck/goalkick/README.md). I
 - **Dillon's live viewer, goal at 0.8 m:** right foot 26 goals and 4 post hits; left foot 29 goals and 1 post hit. 0 misses, 0 falls.
 - **Headless battery, 50 per row:** right 50 / 43 / 38 goals and left 50 / 49 / 44 at 0.5 / 0.8 / 1.1 m. Every other kick hit a post; nothing went wide or fell short, and there were no falls.
 - **Built toward a 2v2 duck soccer match:** the goal model holds two goals, and the referee (goal, post, miss, out of bounds) is a reusable, tested module. **Sim only**, with a frictionless ball.
+
+## Microduck: BallKick v3 (right foot)
+
+<p align="center">
+  <img src="images/microduck_ballkick_v3_right_demo.gif" alt="Microduck kicking an orange ball with its right foot straight along a yellow arrow in the MuJoCo viewer" width="70%" />
+</p>
+
+A right-foot kick whose direction no longer follows where the ball sits sideways, in [`microduck/ballkick_v3/`](microduck/ballkick_v3/README.md). It's a drop-in replacement for v2 right (iteration 1875, `kick_mission.py --calib v3`); the v2 left kick stays current.
+
+- **One change:** a penalty on the ball's sideways speed (weight −8), fine-tuned from v2 right for 750 iterations (29 min, GPU0).
+- **Sensitivity:** kick direction per mm of sideways placement went from **+1.59°/mm to +0.07°/mm**.
+- **Where it counts:**
+  - kicks at a goal 0.8 m out with the full estimated stack: **27/50 → 49/50**;
+  - 4 m soccer, right foot: 78 → 92 (odom) and 77 → 95 (mapd) goals per 30 × 240 s.
+- **Dillon's live viewer:** 30/30, median 0°, every kick within ±5°, 0 falls.
+- **Speed:** 1.55× the target, a bit harder than v2. Dillon wanted that. **Sim only.**
 
 ## A note on scope
 

@@ -1,0 +1,121 @@
+{
+  "robot": "microduck",
+  "training_stack": "mjlab 1.3.0 (MuJoCo Warp), PPO via RSL-RL, task code in dillonfaulk/microduck_rl (fork-local, not upstream)",
+  "task": "Mjlab-BallKick-Flat-MicroDuck with MICRODUCK_BALLKICK_V3=1 (implies v2), MICRODUCK_KICK_FOOT=right, MICRODUCK_BALL_TARGET_SPEED=0.25",
+  "supersedes": {
+    "right": "../ballkick_v2/ballkick_v2_right_model_1250.onnx (v2)"
+  },
+  "policies": {
+    "ballkick_v3_right_model_1875.onnx": {
+      "kick_foot": "right",
+      "status": "current (v3)",
+      "training_run": "logs/rsl_rl/ball_kick_v3_right/2026-11-22_14-22-48_v3_right_ft",
+      "fine_tuned_from": "logs/rsl_rl/ball_kick_v2_right/2026-11-13_18-51-32_v2_right_chunk1/model_1250.pt",
+      "source_file": "model_1875.pt",
+      "source_sha256": "ca54d5941db30cb0cef8d53497ee269a14528d243b78f2802fd91eda7beafb7f",
+      "onnx_sha256": "4d0551c3d8bdc5777d2711e19bf977b3a5632b10af30abb6210dd341562dc6b8",
+      "iteration": 1875,
+      "max_abs_diff_vs_pytorch": 6e-07,
+      "max_abs_diff_samples": 300,
+      "uncalibrated_drift_deg": {
+        "median": 4.3,
+        "std": 2.1,
+        "direction": "LEFT of the line"
+      },
+      "lateral_sensitivity_deg_per_mm": {
+        "value": 0.07,
+        "ci95": [
+          0.0,
+          0.14
+        ],
+        "r2": 0.04,
+        "method": "kick_mission lateral sweep KICK_LATERAL_SHIFT -8/-4/0/+4/+8 mm x 20, gt pose, kick_dir_err vs true align_ey",
+        "goalkick_full_stack": {
+          "value": 0.1,
+          "r2": 0.03
+        },
+        "reference_same_method": {
+          "v2_right_1250": 1.59,
+          "v2_left_500": 0.47
+        }
+      },
+      "mission_calibration": {
+        "stance_shift_m": 0.0,
+        "aim_offset_deg": -4.3,
+        "selector": "kick_mission.py --calib v3"
+      }
+    }
+  },
+  "training": {
+    "change_vs_v2": "one variable: reward ball_lateral_velocity (|ball velocity perpendicular to kick direction|, clamp 1 m/s), weight -8",
+    "shape": "fine-tune (plain resume, curricula kept) from v2 right model_1250, iterations 1250->2000, save every 125",
+    "envs": 4096,
+    "gpu": "GPU0",
+    "wall_time": "28 min 53 s",
+    "nan_state": 0
+  },
+  "contract": {
+    "obs": "[1, 61]",
+    "action": "[1, 14]",
+    "rate_hz": 50,
+    "normalizer": "baked in",
+    "ball_in_obs": false
+  },
+  "measured_results": {
+    "viewer_auto30_dillon": {
+      "kicked": 30,
+      "falls": 0,
+      "direction_median_deg": 0,
+      "range_deg": [
+        -5,
+        5
+      ],
+      "within_5deg": 30,
+      "peak_speed_median_mps": 0.39,
+      "over_0p40": 2
+    },
+    "missions_calibrated_2x30": {
+      "kicked": 60,
+      "direction_median_deg": 0.5,
+      "std_deg": 2.0,
+      "peak_speed_median_mps": 0.389,
+      "over_1p6x": 8
+    },
+    "batteries_50": {
+      "standing": 49,
+      "handoff": 49,
+      "push_1p0s": 49,
+      "push_3p5s": 49,
+      "falls": 0
+    },
+    "goalkick_0p8m_50": {
+      "ground_truth": 50,
+      "full_estimated_stack": 49,
+      "v2_right_1250": {
+        "ground_truth": 43,
+        "full_estimated_stack": 27
+      }
+    },
+    "soccer_4m_30x240s_goals": {
+      "right_odom": {
+        "v3": 92,
+        "v2": 78
+      },
+      "right_mapd": {
+        "v3": 95,
+        "v2": 77
+      },
+      "near_post_battery": {
+        "v3": 152,
+        "v2": 89
+      }
+    }
+  },
+  "known_weaknesses": [
+    "speed 1.55x target (accepted by Dillon: wanted harder kicks)",
+    "right foot only; v2 left measures +0.47 deg/mm on the same sweep",
+    "calibrated at stance 0 only",
+    "sim only"
+  ],
+  "code": "dillonfaulk/microduck_rl @ local/velstand-own-teachers: b1ad414c, b1f41ef1, 375289ab, f612baa7"
+}

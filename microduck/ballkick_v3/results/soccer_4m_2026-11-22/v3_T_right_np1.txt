@@ -1,0 +1,77 @@
+BAM m6 actuators on 14 joints: kt=0.3660 R=2.8114 vin=7.40V kp_fw=200 vin_drop_gain=0.1 vin_min=6.0 max_current=None forcerange=+/-0.963Nm armature=1.81e-03
+Loading walking policy from: logs/rsl_rl/velstand/2026-11-03_10-56-19_round3/velstand_round3_model_3999.onnx
+Walking policy input: obs, shape: [1, 61]
+Walking policy output: actions, shape: [1, 14]
+Sensors found:
+  imu_ang_vel: id=2
+Body IDs:
+  trunk_base: id=1
+Number of actuators: 14
+Default pose: [ 0.     -0.0873 -0.4579 -0.0049  0.453   0.3491  0.3491  0.      0.
+  0.      0.0873  0.4579  0.0049 -0.453 ]
+Action scale: 1.0
+Actuator delay enabled:
+  Min lag: 1 timesteps
+  Max lag: 1 timesteps
+  Sampled lag: 1 timesteps
+  Buffer size: 2
+continuous play: field (-2.0, 2.0, -2.0, 2.0), geofence (-2.25, 2.25, -2.25, 2.25), goals +x (2.000, 0.000) into 0 deg, -x (-2.000, 0.000) into 180 deg
+  foot right calib v3, pose odom (stride_v1), estimated-only True, ball decel 0.03 m/s^2, time cap 240 s, kick cap 6/ball, routine landmark fix on
+  logs -> logs/evals/play/v3_soccer_2026-11-22/logs/T_right_np1/
+  run  0 attack +x: GOALS 4  other-end 0  out 1 (retrieved 1, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 2 (cam 0, map 2) | first goal 58.0 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 9 | end time_cap at 240.0 s, pose err 52.9 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [1, 1, 0, 0] | aborts {}
+  run  1 attack -x: GOALS 7  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 18.7 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 14 | end time_cap at 240.0 s, pose err 31.1 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 0, 0, 0, 0, 1, 1] | aborts {}
+  run  2 attack +x: GOALS 6  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 18.6 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 12 | end time_cap at 240.0 s, pose err 14.5 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 0, 0, 0, 1] | aborts {}
+  run  3 attack -x: GOALS 7  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 13.8 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 12 | end time_cap at 240.0 s, pose err 58.7 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 0, 0, 0, 0, 1, 1] | aborts {}
+  run  4 attack +x: GOALS 6  other-end 0  out 1 (retrieved 1, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 1 (cam 0, map 1) | first goal 52.3 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 8 | end time_cap at 240.0 s, pose err 16.6 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [1, 0, 0, 0, 0, 0] | aborts {}
+  run  5 attack -x: GOALS 3  other-end 0  out 1 (retrieved 1, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 4 (cam 1, map 3) | first goal 20.3 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 5 | end time_cap at 240.0 s, pose err 60.8 mm | decisions ['GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 1] | aborts {}
+  run  6 attack +x: GOALS 3  other-end 0  out 1 (retrieved 1, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 4 (cam 1, map 3) | first goal 15.0 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 8 | end time_cap at 240.0 s, pose err 32.3 mm | decisions ['GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 2, 1] | aborts {}
+  run  7 attack -x: GOALS 2  other-end 0  out 2 (retrieved 2, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 5 (cam 2, map 3) | first goal 17.1 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 8 | end time_cap at 240.0 s, pose err 14.5 mm | decisions ['GOAL', 'GOAL'] kicks/ball [0, 5] | aborts {'ball_unplayable': 1}
+  run  8 attack +x: GOALS 6  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 25.8 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 11 | end time_cap at 240.0 s, pose err 33.4 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 0, 0, 2, 1, 0] | aborts {}
+  run  9 attack -x: GOALS 4  other-end 0  out 1 (retrieved 1, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 20.2 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 11 | end time_cap at 240.0 s, pose err 6.8 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 1, 1] | aborts {}
+  run 10 attack +x: GOALS 1  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 1 (cam 0, map 1) | first goal 13.8 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 6 | end ball_not_found at 160.3 s, pose err 24.0 mm | decisions ['GOAL'] kicks/ball [0] | aborts {'ball_not_found': 2}
+  run 11 attack -x: GOALS 5  other-end 0  out 1 (retrieved 0, respawned 1, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 4 (cam 0, map 4) | first goal 22.1 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 12 | end time_cap at 240.0 s, pose err 39.0 mm | decisions ['GOAL', 'out', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 1, 1, 0, 0] | aborts {}
+  run 12 attack +x: GOALS 3  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 4 (cam 0, map 4) | first goal 13.8 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 8 | end time_cap at 240.0 s, pose err 92.0 mm | decisions ['GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 2, 2] | aborts {}
+  run 13 attack -x: GOALS 5  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 4 (cam 0, map 4) | first goal 17.5 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 10 | end time_cap at 240.0 s, pose err 172.8 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 0, 2, 1] | aborts {}
+  run 14 attack +x: GOALS 7  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 14.1 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 13 | end time_cap at 240.0 s, pose err 44.1 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 0, 1, 2, 0, 0, 0] | aborts {}
+  run 15 attack -x: GOALS 5  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 5 (cam 0, map 5) | first goal 20.4 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 9 | end time_cap at 240.0 s, pose err 43.2 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 1, 1, 0] | aborts {}
+  run 16 attack +x: GOALS 7  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 23.4 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 12 | end time_cap at 240.0 s, pose err 26.3 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 0, 0, 1, 0, 1, 0] | aborts {}
+  run 17 attack -x: GOALS 4  other-end 0  out 1 (retrieved 1, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 4 (cam 1, map 3) | first goal 24.1 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 13 | end time_cap at 240.0 s, pose err 28.0 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 2, 0, 1] | aborts {}
+  run 18 attack +x: GOALS 8  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 20.5 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 14 | end time_cap at 240.0 s, pose err 28.8 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 0, 0, 1, 1, 0, 0, 1] | aborts {}
+  run 19 attack -x: GOALS 4  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 5 (cam 0, map 5) | first goal 26.2 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 13 | end time_cap at 240.0 s, pose err 80.7 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 2, 1] | aborts {}
+  run 20 attack +x: GOALS 8  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 1 (cam 0, map 1) | first goal 27.4 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 8 | end time_cap at 240.0 s, pose err 36.1 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 0, 0, 0, 0, 0, 0, 0] | aborts {}
+  run 21 attack -x: GOALS 6  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 2 (cam 0, map 2) | first goal 25.2 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 11 | end time_cap at 240.0 s, pose err 82.3 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 0, 1, 0, 0, 1] | aborts {}
+  run 22 attack +x: GOALS 5  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 5 (cam 0, map 5) | first goal 14.1 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 14 | end time_cap at 240.0 s, pose err 115.2 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 1, 1, 2] | aborts {}
+  run 23 attack -x: GOALS 5  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 4 (cam 0, map 4) | first goal 54.6 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 11 | end time_cap at 240.0 s, pose err 41.7 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [1, 2, 0, 0, 1] | aborts {}
+  run 24 attack +x: GOALS 4  other-end 0  out 2 (retrieved 2, respawned 0, retrieval kicks 1)  kick-cap 0  unplayable 0 | kicks 4 (cam 0, map 4) | first goal 17.1 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 11 | end time_cap at 240.0 s, pose err 54.9 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 2, 0, 0] | aborts {}
+  run 25 attack -x: GOALS 6  other-end 0  out 1 (retrieved 1, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 1, map 2) | first goal 20.9 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 11 | end time_cap at 240.0 s, pose err 23.0 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 2, 0, 0, 0] | aborts {}
+  run 26 attack +x: GOALS 5  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 23.9 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 8 | end time_cap at 240.0 s, pose err 52.3 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 0, 0, 2] | aborts {}
+  run 27 attack -x: GOALS 6  other-end 0  out 2 (retrieved 2, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 1 (cam 1, map 0) | first goal 17.7 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 7 | end time_cap at 240.0 s, pose err 16.4 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 0, 0, 0, 0] | aborts {}
+  run 28 attack +x: GOALS 5  other-end 0  out 0 (retrieved 0, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 4 (cam 0, map 4) | first goal 22.1 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 14 | end time_cap at 240.0 s, pose err 8.1 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 0, 0, 2] | aborts {}
+  run 29 attack -x: GOALS 5  other-end 0  out 1 (retrieved 1, respawned 0, retrieval kicks 0)  kick-cap 0  unplayable 0 | kicks 3 (cam 0, map 3) | first goal 16.2 s | falls 0 getup-fail 0 relocs 0 unlocalized kicks 0 routine fixes 6 | end time_cap at 240.0 s, pose err 114.5 mm | decisions ['GOAL', 'GOAL', 'GOAL', 'GOAL', 'GOAL'] kicks/ball [0, 1, 0, 0, 0] | aborts {}
+PLAY SUMMARY: 30 runs x 240 s cap, right foot, pose odom, ball decel 0.03 m/s^2, kick cap 6/ball, mission cap 90 s
+  goals (attacked end): total 152, per run median 5.0 (min 1, max 8); runs with >= 1 goal 30/30
+  out of bounds (4 m field, retrieval): 15 outs -> retrieved 14, respawned 1 (window 0, too far 1), other 0; retrieval kicks 1
+  goals in the OTHER end: 0; out of bounds 15; kick-cap restarts 0; unplayable restarts 0
+  kicks to score (per scored ball): 0: 93, 1: 44, 2: 14, 5: 1 (median 0)
+  time to first goal: median 20 s over 30 runs; runs hitting the time cap without a goal 0
+  camera kicks 7: |aim err| median 0.6, max 0.9 deg; per-kick outcomes {'goal': 3, 'post': 2, 'miss': 1, 'no_cross': 1}
+  map    kicks 90: |aim err| median 2.2, max 32.0 deg; per-kick outcomes {'goal': 2, 'post': 78, 'miss': 3, 'no_cross': 4}
+  GET-UP FAILURES 0 (runs ended getup_failed 0)
+  falls 0 (during the protocol 0); re-localizations 0; kicks while NOT localized 0
+  fixes [heading] 53: error before median 37 mm (max 129), after median 37 mm (max 129); heading fixed too in 53; |yaw err| before median 0.8 -> after 0.4 deg
+  fixes [multi] 3: error before median 24 mm (max 177), after median 20 mm (max 25); heading fixed too in 3; |yaw err| before median 3.5 -> after 0.5 deg
+  fixes [prekick:full] 1: error before median 132 mm (max 132), after median 5 mm (max 5); heading fixed too in 1; |yaw err| before median 9.2 -> after 0.0 deg
+  fixes [prekick:heading] 181: error before median 31 mm (max 136), after median 31 mm (max 136); heading fixed too in 181; |yaw err| before median 1.2 -> after 0.3 deg
+  fixes [prekick:multi] 3: error before median 101 mm (max 113), after median 8 mm (max 20); heading fixed too in 3; |yaw err| before median 3.6 -> after 0.1 deg
+  fixes [timer:heading] 64: error before median 39 mm (max 261), after median 39 mm (max 261); heading fixed too in 64; |yaw err| before median 1.2 -> after 0.7 deg
+  fixes [timer:multi] 4: error before median 45 mm (max 106), after median 11 mm (max 19); heading fixed too in 4; |yaw err| before median 2.9 -> after 0.4 deg
+  60 s TIMER FIX: fired 89, landed 68 (76 %), no usable sighting 21; landed fixes by kind {'timer:heading': 64, 'timer:multi': 4}; landed using a corner post 68, using a goal 4; fired with a corner in view 79, with a goal in view 4
+  run ends: {'time_cap': 29, 'ball_not_found': 1}; pose error at the end median 38 mm, max 173 mm
+    self.close()
+    self._gl_context.free()
+    return self(*args, **named)
+           ^^^^^^^^^^^^^^^^^^^^
+    self.close()
+    self._gl_context.free()
+    self.close()
+    self._gl_context.free()

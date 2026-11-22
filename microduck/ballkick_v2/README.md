@@ -6,6 +6,8 @@
 </p>
 <p align="center"><em>Right foot (iteration 1250) and left foot (iteration 500), from Dillon's live 30-mission viewer runs.</em></p>
 
+> **2026-11-22: the right foot is superseded by [BallKick v3](../ballkick_v3/README.md)**, whose kick direction no longer depends on where the ball sits sideways (+1.59 → +0.07°/mm). The left foot here stays current.
+
 Softer kick policies for both feet, retrained from scratch. They replace [v1 right](../ballkick/README.md) and [v1 left](../ballkick_left/README.md), and they're drop-in: same contract, same mission (VelStand → [PrecisionStep v2](../precision_step_v2/README.md) → kick → VelStand). Each foot has its own calibration. **Sim only**; nothing here has run on the physical robot.
 
 ## Results
