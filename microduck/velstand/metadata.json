@@ -2,10 +2,20 @@
   "robot": "microduck",
   "training_stack": "mjlab 1.3.0 (MuJoCo Warp), PPO via RSL-RL, trained with pollen-robotics/microduck_rl",
   "task": "Mjlab-VelStand-Flat-MicroDuck",
-  "primary_policy": "velstand_round3_model_3999.onnx",
+  "primary_policy": "velstand_headjam_model_4250.onnx",
   "policies": {
-    "velstand_round3_model_3999.onnx": {
+    "velstand_headjam_model_4250.onnx": {
       "status": "current",
+      "training_run": "logs/rsl_rl/velstand/2026-11-22_19-47-54_headjamB",
+      "source_file": "model_4250.pt",
+      "source_sha256": "e1b66b773ab1e031cd9026a4cd2fa1becfd90d39185607b29f10af36cda97957",
+      "onnx_sha256": "d41e767a8eaecbea7446709bcca38b085dececf54e5879c81a2ee442745771b9",
+      "iteration": 4250,
+      "max_abs_diff_vs_pytorch": 7.15e-07,
+      "runtime_requirement": "MICRODUCK_NECK_CLIP=1: clip the neck_pitch position target (action index 5, after default offset and scale) to [-1.5208, 0.9972] rad, the joint range -pi/2..60 deg with 0.05 rad margin. Training applied this clip (mjlab JointPositionActionCfg.clip); the observation keeps the raw action, so the 61->14 contract is unchanged."
+    },
+    "velstand_round3_model_3999.onnx": {
+      "status": "predecessor (round 3)",
       "training_run": "logs/rsl_rl/velstand/2026-11-03_10-56-19_round3",
       "source_file": "model_3999.pt",
       "source_sha256": "a4943ec840ca876474580594e802fe262cc53574f3be3daf026eb5d053d22f5c",
@@ -33,16 +43,29 @@
     }
   },
   "contract": {
-    "obs_shape": [1, 61],
-    "action_shape": [1, 14],
+    "obs_shape": [
+      1,
+      61
+    ],
+    "action_shape": [
+      1,
+      14
+    ],
     "obs_layout": "ang_vel 0:3, projected_gravity 3:6, joint_pos_rel 6:20, joint_vel 20:34, last_action 34:48, command 48:61 (twist 3 + head_pose 4 + body_pose 6)",
     "control_hz": 50,
     "physics_dt_s": 0.005,
     "decimation": 4,
     "obs_normalization": "empirical normalizer BAKED INTO the ONNX (exported with microduck_rl scripts/export.py) -- feed raw observations",
-    "gravity_input": "projected gravity (infer_policy.py CLI default), NOT the raw accelerometer"
+    "gravity_input": "projected gravity (infer_policy.py CLI default), NOT the raw accelerometer",
+    "neck_pitch_target_clip": "MICRODUCK_NECK_CLIP=1: clip the neck_pitch position target (action index 5, after default offset and scale) to [-1.5208, 0.9972] rad, the joint range -pi/2..60 deg with 0.05 rad margin. Training applied this clip (mjlab JointPositionActionCfg.clip); the observation keeps the raw action, so the 61->14 contract is unchanged."
   },
   "lineage": {
+    "headjam_recover": {
+      "why": "Closing-work soccer runs found a 42 deg stall: the duck lands nose-down with the head folded under, jaw jammed on its own legs, and round 3 (and its stand expert) commands the neck to -3.4..-3.8 rad and never gets up. A back push frees it.",
+      "stage_a_stand_expert": "StandUp spin-capped expert model_11000 resumed 11000 -> 12499 with MICRODUCK_HEADJAM=1: neck_pitch target clip + 10% head-under reset spawns (pitch 25-60 deg nose-down, roll +-20, neck -1.57..-1.10, head yaw +-1.1, joints = measured stall pose +-0.15 with 50% L-R mirror); logs/rsl_rl/microduck_stand/2026-11-22_18-15-02_headjamA/model_12499.pt",
+      "stage_b_velstand": "round 3 model_3999 plain-resumed 3999 -> 5498 with the same clip + spawns, cloning stage-A 12499 on fallen frames and walk v2 on upright frames; checkpoint 4250 chosen (4500/5000 lost prone get-ups, 4750 lost knock-over recovery, 5250/5498 lost slow left turns)",
+      "code": "github.com/dillonfaulk/microduck_rl, branch local/velstand-own-teachers, commits 3b843df6 (stage A), 5880f32b (stage B + runtime clip), 55b287e0 (regression + drift), 86a80c4d (SCAN clearance in the mission)"
+    },
     "round_3": {
       "walk_teacher": "walk v2: velocity task retrained from scratch with sharp xy + yaw tracking terms added next to the stock ones and in-place turn commands down to 0.1 rad/s; logs/rsl_rl/velocity/2026-11-01_17-21-17_walkv2_chunk2/model_7998.pt (8,000 iterations, 4096 envs)",
       "stand_teacher": "spin-capped StandUp expert: supportgate run resumed 3999 -> 11998 with a trunk spin penalty ReLU(|w| - 6 rad/s)^2 ramped to -0.2; logs/rsl_rl/microduck_stand/2026-11-01_17-21-18_spincap_chunk2/model_11000.pt",
@@ -52,7 +75,16 @@
     "round_1": "4,000 iterations warm-started from the old walk (velocity model_4750), stand teacher supportgate/model_3500 -> model_3000",
     "code": "github.com/dillonfaulk/microduck_rl, branch local/velstand-own-teachers (round 3: commits 25b011ef code, 4f629d66 + 5784bec9 runs/scripts; rounds 1-2: 6bc72eba, f19c6ae8), based on pollen-robotics/microduck_rl b02fdea"
   },
-  "drive": "cd microduck_rl && uv run python scripts/infer_policy.py --new-cmd-obs --scene src/mjlab_microduck/robot/microduck/scene_allcollisions.xml --walking <onnx>. Do NOT use logs/drive_remap.py (calibrated for model_3000).",
+  "drive": "cd microduck_rl && MICRODUCK_NECK_CLIP=1 uv run python scripts/infer_policy.py --new-cmd-obs --scene src/mjlab_microduck/robot/microduck/scene_allcollisions.xml --walking <onnx>. MICRODUCK_NECK_CLIP=1 is required for the headjam policy (not for round 3).",
+  "measured_results_headjam_model_4250": {
+    "head_under_battery_cpu": "200 head-under starts (exact stall + 199 sampled, seed 20261122): up 200/200, exact stall up in 0.3 s, stall neighbourhood 50/50. Round 3: 174/200, exact stall stuck, neighbourhood 14/50.",
+    "cpu_sim": "fallen suite 48/48 (face-down, face-up, left, right, sitting 8/8 each); no falls in any walking test; fwd 0.30 -> 0.30 m/s, back 0.20 -> 0.24, strafe 0.15 -> 0.13, turn +-1.0 -> 1.06 / -1.22, turn 0.5 -> 0.32 / -0.59",
+    "training_sim": "prone get-ups 99.5% / 100% (1024 envs, 20 s); knocked over while walking -> back up 97.5% (round 3 96.4%); rise-only face-up peak trunk |w| 9.6 rad/s median (round 3 9.4, bar 10.7)",
+    "walking_response": "judged against round 3's own measurement spread (round 3 vs itself: 15 of 109 command rows outside +-10%, worst 31%), not a flat +-10% per-row bar -- rule ratified by Dillon 2026-11-22; within that spread",
+    "soccer_stack_4m_field": "420 scripted falls mid-mission, 0 get-up failures. 4 soccer rows x 30 runs x 240 s with SCAN clearance on: 372 goals (round 3: 368), 3 goal-post contacts (round 3: 4), 2/120 runs end > 250 mm off (max 307 mm; round 3 1/120, 288 mm), 0 own goals. Without SCAN clearance 4250 bumped posts 88 times (round 3: 34): its in-place pivot footprint is ~14 mm wider.",
+    "odometry": "leg-odometry stride bias -1.63..-1.70% on straight walks (round 3 -1.87..-1.99%); 60 s soccer-like command mixes 21 mm median error (round 3 24 mm)",
+    "viewer": "Dillon drove it in the MuJoCo viewer 2026-11-23 (60 s clip) and approved it"
+  },
   "measured_results_round3_model_3999": {
     "cpu_sim": "fixed harness (BAM actuator, 1-step delay, training solver, allcollisions scene): get-ups 48/48 fallen starts (face-down, face-up, left, right, sitting all 8/8); no falls in any walking test; fwd 0.30 -> 0.31 m/s, back 0.20 -> 0.23, strafe 0.15 -> 0.13, turn 1.0 -> 1.03 / -1.19 rad/s, turn right 0.5 -> 0.48, fwd 0.2 + turn 0.5 -> 0.21 / 0.53",
     "training_sim": "prone get-ups 99.3% / 100% (1024 envs, 20 s); knocked over while walking -> back up 96.4%; rise-only face-up peak trunk |w| 9.4 rad/s median (round 2: 13.6); fwd 0.15-0.25 m/s ~1:1, back 0.20/0.25 -> 0.23/0.25, strafe +-0.10 -> 0.11/-0.10, in-place turn +-1.0 -> 0.96/-1.05"
@@ -63,9 +95,10 @@
   },
   "known_weaknesses": [
     "SIM ONLY -- never run on the physical robot",
-    "0.10 m/s forward/backward does nothing; in the CPU sim 0.15 m/s forward from standstill also does nothing (works in the training sim)",
-    "turns in place at 0.4 rad/s or slower do nothing; left 0.5 rad/s in the CPU sim reaches only 0.29",
-    "backing up still curves slightly in the CPU sim (-0.16 rad/s at 0.2 m/s back)",
-    "rising from a sitting start still peaks around 13 rad/s trunk spin"
+    "needs MICRODUCK_NECK_CLIP=1 (or the same clip in any other runtime); without it the neck target can reach -3 rad",
+    "0.10 m/s forward/backward does nothing; in the CPU sim 0.15 m/s forward from standstill also does nothing",
+    "turns in place at 0.4 rad/s or slower do nothing; left 0.5 rad/s in the CPU sim reaches only 0.32",
+    "in-place pivots sweep ~14 mm wider than round 3 (trunk 47 vs 33 mm, foot reach 90 vs 76 mm); the soccer mission backs off goal posts before pivoting (SCAN clearance) to compensate",
+    "rising from a sitting start still peaks around 14 rad/s trunk spin"
   ]
 }

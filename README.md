@@ -43,7 +43,8 @@ Policies here come from **two different simulators**. They are not interchangeab
 | v1x1 | Omnidirectional walking (PPO) | `checkpoints/v1x1/v1x1_omni_final` | Isaac Lab | 60 obs / 16 actions | Validated (sim) |
 | v1x1 | SV walking (PPO) | `checkpoints/v1x1/v1x1_SVwalk_final` | Isaac Lab | 84 obs / 16 actions | Validated (sim) |
 | BDX-R | Velocity walking, flat (PPO) | `checkpoints/bdxr/bdxr_velocity_flat_validated.pt` | Isaac Lab | 39 obs / 10 actions | Validated (sim) |
-| Microduck | VelStand: walks AND gets up, one policy | `microduck/velstand/velstand_round3_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
+| Microduck | VelStand HeadJamRecover: walks AND gets up, including from a head-folded-under fall (needs the neck clip) | `microduck/velstand/velstand_headjam_model_4250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in, neck_pitch target clipped | Sim-validated, NOT hardware-tested |
+| Microduck | VelStand round 3: walks AND gets up, one policy | `microduck/velstand/velstand_round3_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by HeadJamRecover |
 | Microduck | BallKick v1: right-foot kick (ball-blind, swapped in by a mission script) | `microduck/ballkick/ballkick_right_ts0p25_model_1000.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | BallKick v1: left-foot kick (mirror of the right, own calibrations) | `microduck/ballkick_left/ballkick_left_ts0p25_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | BallKick v2: right-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_right_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v3 |
@@ -354,11 +355,11 @@ inspection, not guessed):
 
 **Trained in mjlab (MuJoCo Warp), not Isaac Lab.** None of the Isaac Lab restore steps above apply. See [`microduck/velstand/README.md`](microduck/velstand/README.md) for the full card.
 
-- **Current policy:** `microduck/velstand/velstand_round3_model_3999.onnx` (round 3). The round 2 (`velstand_remap_model_6750.onnx`) and round 1 (`velstand_model_3000.onnx`) policies are kept next to it for lineage.
-- **How it was trained:** round 3 retrained both teachers. Walk v2 adds sharper speed and turn rewards so slow commands are no longer ignored; the stand teacher gained a penalty on trunk spin above 6 rad/s. VelStand then trained 4,000 iterations on both.
-- **Measured:** in the CPU sim, 48/48 fallen starts got up and there were no falls in any walking test. The face-up rise peaks at 9.4 rad/s trunk spin (round 2: 13.6). Backing up (0.23 m/s at 0.20 asked), strafing (0.13 at 0.15) and slow right turns now work.
-- **Known weaknesses, stated plainly:** 0.1 m/s commands and in-place turns of 0.4 rad/s or slower still do nothing. This policy is **sim only** and has never run on the physical robot.
-- **Drive it** with plain `scripts/infer_policy.py --new-cmd-obs` from microduck_rl and the all-collisions scene (`scene_allcollisions.xml`).
+- **Current policy:** `microduck/velstand/velstand_headjam_model_4250.onnx` (HeadJamRecover). Round 3 (`velstand_round3_model_3999.onnx`), round 2 and round 1 are kept next to it for lineage.
+- **What changed:** round 3 could get stuck when it fell nose-down with its head folded under its legs. It drove the neck far past its joint limit and never rose. HeadJamRecover fine-tuned the stand teacher and then VelStand with the neck target clipped inside the joint range and 10% of training starts in that head-under pose.
+- **Measured:** 200/200 head-under starts got up (round 3: 174/200), including the exact stall, which round 3 never left. 48/48 fallen starts in the CPU sim, 0 get-up failures in 420 falls during 4 m soccer missions, and no falls in any walking test. Soccer goals 372 against round 3's 368 over 120 runs.
+- **Known weaknesses, stated plainly:** the runtime must apply the same neck clip (`MICRODUCK_NECK_CLIP=1`). Its in-place pivot is about 14 mm wider, so the soccer mission backs off goal posts before spinning. 0.1 m/s commands and in-place turns of 0.4 rad/s or slower still do nothing. This policy is **sim only** and has never run on the physical robot.
+- **Drive it** with `MICRODUCK_NECK_CLIP=1 scripts/infer_policy.py --new-cmd-obs` from microduck_rl and the all-collisions scene (`scene_allcollisions.xml`).
 - **License:** the policy files are CC-BY-NC-SA-4.0, my choice to match Pollen's terms for the Microduck 3D models. The config snapshots derive from Pollen's Apache-2.0 code and keep that license. Credit [Pollen Robotics](https://github.com/pollen-robotics/microduck_rl).
 
 ## Microduck: go-to-point navigation (v0 supervisor)

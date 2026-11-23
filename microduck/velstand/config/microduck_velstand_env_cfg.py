@@ -217,6 +217,10 @@ Phases (as before, but with a recovery backstop):
 
 import math
 
+from mjlab_microduck.tasks.microduck_standup_env_cfg import (  # HeadJamRecover: one definition
+    HEADJAM_ENABLED, HEADJAM_NECK_CLIP, HEADJAM_SPAWN_PROB,
+)
+
 from mjlab.envs import ManagerBasedRlEnvCfg
 from mjlab.managers import (
     CurriculumTermCfg,
@@ -307,6 +311,10 @@ ENABLE_EXPERT_BC = True
 # supportgate/model_3500 and velocity/2026-10-26_16-43-15_velocity/model_4750.
 LOCAL_STAND_EXPERT_CKPT = "/home/n3z/microduck_rl/logs/rsl_rl/microduck_stand/2026-11-01_17-21-18_spincap_chunk2/model_11000.pt"
 LOCAL_WALK_ANCHOR_CKPT = "/home/n3z/microduck_rl/logs/rsl_rl/velocity/2026-11-01_17-21-17_walkv2_chunk2/model_7998.pt"
+# HeadJamRecover stage B (2026-11-22): BC from the stage-A expert (StandUp fine-tune
+# with the neck clip + head-under spawns; frees the 42-deg stall, normal get-ups held).
+if HEADJAM_ENABLED:
+    LOCAL_STAND_EXPERT_CKPT = "/home/n3z/microduck_rl/logs/rsl_rl/microduck_stand/2026-11-22_18-15-02_headjamA/model_12499.pt"
 EXPERT_BC_COEF = 1.0
 EXPERT_BC_GATE_TILT_DEG = 35.0
 
@@ -404,8 +412,8 @@ POLLEN_ANCHOR_YAW_REMAP = {
     ),
 }
 # Local (2026-10-31): OUR walk anchor (velocity model_4750) measured in the training sim
-# (logs/warp_cmd_response.py → logs/anchor_cmd_response_4750.txt, built by
-# logs/build_anchor_remap.py): x dead below fed 0.1 and ~0.6× above, y ~0.25× (max ~0.1 m/s),
+# (logs/tools/warp_cmd_response.py → logs/evals/velstand/anchor_cmd_response_4750.txt, built by
+# logs/tools/build_anchor_remap.py): x dead below fed 0.1 and ~0.6× above, y ~0.25× (max ~0.1 m/s),
 # in-place yaw dead below 0.5 rad/s, 0 falls up to fed x ±0.6 / y ±0.45 / wz ±1.6. VelStand
 # model_3000 copied that curve. So the anchor is fed x, y AND yaw (distill.remap_anchor_twist);
 # fed caps x +0.5 / −0.4 (more back-drift beyond), y 0.4, wz 1.3. Targets past the anchor's
@@ -429,7 +437,7 @@ LOCAL_ANCHOR_TWIST_REMAP = {
             (0.15, 0.3, 0.38, 0.461, 0.552, 0.653, 0.796, 0.942, 1.041, 1.13)),
 }
 # Round 3: walk v2 (velocity walkv2_chunk2/model_7998) measured the same way
-# (logs/walkv2_7998_response.txt, `build_anchor_remap.py --wide`): ~identity from 0.15 m/s /
+# (logs/evals/velocity_walk/walkv2_7998_response.txt, `build_anchor_remap.py --wide`): ~identity from 0.15 m/s /
 # 0.2 rad/s walking, so only the slow end moves (x ≤ 0.1 and in-place |wz| < 0.4 dead). Knots
 # reach x 0.4 / y 0.15 because targets past the last knot get the last fed value.
 WALKV2_ANCHOR_TWIST_REMAP = {
@@ -1016,6 +1024,18 @@ def make_microduck_velstand_env_cfg(play: bool = False, rough: bool = False) -> 
             ],
         },
     )
+
+    # HeadJamRecover stage B (MICRODUCK_HEADJAM=1): the same neck clip and head-under
+    # spawns as the stage-A StandUp fine-tune (microduck_standup_env_cfg), and BC from
+    # that stage-A expert (LOCAL_STAND_EXPERT_CKPT above). The spawn is its own reset
+    # event after random_prone_init, so prone_init_prob never changes its share.
+    if HEADJAM_ENABLED:
+        cfg.actions["joint_pos"].clip = {"neck_pitch": HEADJAM_NECK_CLIP}
+        cfg.events["set_head_under_state"] = EventTermCfg(
+            func=microduck_mdp.set_head_under_state,
+            mode="reset",
+            params={"prob": HEADJAM_SPAWN_PROB},
+        )
 
     return cfg
 
