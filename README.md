@@ -53,6 +53,7 @@ Policies here come from **two different simulators**. They are not interchangeab
 | Microduck | GoalKick v0: kick into a 210 mm goal (mission feature, uses the policies above) | `microduck/goalkick/` (no new policy) | **mjlab** | n/a (supervisor + referee) | Sim-validated, NOT hardware-tested |
 | Microduck | PrecisionStep v1: final-approach step-to-pose (twist slots = remaining target offset) | `microduck/precision_step/precision_step_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | PrecisionStep v2: same, trained with the ball on both sides (drop-in) | `microduck/precision_step_v2/precision_step_v2_model_2500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
+| Microduck | OmniHop v1: one two-foot hop on request, in place or toward a small target (swap-in, flat ground) | `microduck/omnihop/omnihop_v9c2_model_7998.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in; twist = remaining offset, body slot 0 = request pulse | Sim-validated, NOT hardware-tested |
 
 <p align="center">
   <img src="images/microduck_velstand_drive.gif" alt="Microduck VelStand policy driven live by keyboard in the MuJoCo viewer" width="80%" />
@@ -157,6 +158,7 @@ microduck/                     # mjlab-trained (NOT Isaac Lab), see the Microduc
   ballkick_v2/                 # BallKick v2 right + left ONNX (softer kick) + --calib v2 + evals + viewer runs
   ballkick_v3/                 # BallKick v3 right ONNX (sideways-placement invariant) + --calib v3 + evals + viewer + 4 m soccer rows
   goalkick/                    # GoalKick v0: goal model + soccer referee + mission --goal-dist (no new policy) + battery
+  omnihop/                     # OmniHop v1 swap-in hop ONNX (direction-conditioned, flat) + battery, regression, viewer
 
 tools/
   convert_checkpoint.py        # .pt -> safetensors + metadata.json converter, see below
@@ -479,6 +481,18 @@ A right-foot kick whose direction no longer follows where the ball sits sideways
   - 4 m soccer, right foot: 78 → 92 (odom) and 77 → 95 (mapd) goals per 30 × 240 s.
 - **Dillon's live viewer:** 30/30, median 0°, every kick within ±5°, 0 falls.
 - **Speed:** 1.55× the target, a bit harder than v2. Dillon wanted that. **Sim only.**
+
+## Microduck: OmniHop v1 (flat ground)
+
+<p align="center">
+  <img src="images/microduck_omnihop_demo.gif" alt="Microduck making small two-foot hops in place, forward, back, left and right onto a green target disc in the MuJoCo viewer" width="70%" />
+</p>
+
+One policy that hops on request, in place or toward a small target, then lands and stands, in [`microduck/omnihop/`](microduck/omnihop/README.md). VelStand holds the stand, the hop policy swaps in (twist slots = remaining offset from the stance midpoint, body slot 0 = a 0.6 s request pulse), and VelStand swaps back.
+
+- **Directions follow the command:** for ±30 mm forward/back and ±20 mm sideways, the feet land +23 / −14 / +21 / −20 mm (immediate request); no "same hop for every direction" flags at either request timing.
+- **Clean:** 1,000 battery episodes with 0 falls; swap-back walking and turning identical to VelStand alone; 0 falls at 1.5× friction.
+- **Limits:** hops are low (about 8 mm clearance), back is the shortest direction, and a shove during a forward push-off knocked it over 2 times in 20 (VelStand got it up). Flat ground only; step-ups are next. **Sim only.**
 
 ## A note on scope
 

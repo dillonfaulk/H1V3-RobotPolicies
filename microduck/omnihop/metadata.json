@@ -1,0 +1,66 @@
+{
+  "robot": "microduck",
+  "training_stack": "mjlab 1.3.0 (MuJoCo Warp), PPO via RSL-RL, task code in dillonfaulk/microduck_rl (fork-local, not upstream)",
+  "task": "Mjlab-OmniHop-Flat-MicroDuck (MICRODUCK_HOP_DRIFT=1 default)",
+  "policies": {
+    "omnihop_v9c2_model_7998.onnx": {
+      "status": "current (OmniHop v1, flat)",
+      "training_run": "logs/rsl_rl/omnihop/2026-11-27_16-38-02_v9c2",
+      "fine_tuned_from": "logs/rsl_rl/omnihop/2026-11-27_15-23-25_v9/model_6999.pt",
+      "source_file": "model_7998.pt",
+      "source_sha256": "05cbdd9096995596b85e2ef96572b42d48fa302be009ec08bf7cd713b9652f8a",
+      "onnx_sha256": "ab8aa236046ea64e48d6d43f04456eeba0cd36ebcbc9b626899b5d3dfe13db29",
+      "iteration": 7998,
+      "max_abs_diff_vs_pytorch": 1.43e-06,
+      "max_abs_diff_samples": 300
+    }
+  },
+  "contract": {
+    "obs": "[1, 61]",
+    "action": "[1, 14]",
+    "rate_hz": 50,
+    "normalizer": "baked in",
+    "twist_slots": "remaining offset (m) to the hop target, trunk yaw frame, measured from the stance midpoint (mean of the foot sites); recomputed every step",
+    "body_slot_0": "hop request pulse: 1 for 0.6 s then 0 (obs index 55, runtime policy.command[7])",
+    "request_timing": {"default": "immediate (pulse at swap-in)", "fallback": "0.25 s settle before the pulse"},
+    "swap": "VelStand velstand_headjam_model_4250 holds the stand; hop policy swaps in; VelStand swaps back after 2.5 s",
+    "trained_targets_mm": {"fwd_back": 40, "side": 30, "in_place": true},
+    "conditioning": "direction in every obs frame, plain MLP, no separate goal encoder (IsaacLab PR #9173 guard)"
+  },
+  "training": {
+    "envs": 2048,
+    "gpu": "GPU0",
+    "symmetry_mirror_loss": true,
+    "drift_model": "stride scale bias N(-1.9%, 0.6%), touchdown jump <= 2 cm, gyro bias +-0.03 rad/s",
+    "lineage": [
+      "v3 0-999 (fresh): in-place hops + fall penalty",
+      "v4 -1998: flight reward to 40 mm site rise, swap-in last-action training",
+      "v5 -2997: landing returns to HOME, imitation through the hop",
+      "widen -4496: full target range (collapsed to one hop for every command)",
+      "v6 -5495, v6c2 -6000: in-place-only imitation, coarse landing, target progress, entropy 0.015 (direction converged)",
+      "v9 6000-6999, v9c2 -7998: target/command/landing on the stance midpoint (feet) instead of the trunk"
+    ],
+    "dropped_branch": "v7/v8 post-landing trunk-motion penalty (fought the HOME return)"
+  },
+  "measured_results": {
+    "direction_battery_50_drift_on_feet_at_touchdown_mm": {
+      "immediate": {"in_place": [2.3, 0.9], "fwd_30": [22.9, -2.0], "back_30": [-13.6, 4.5], "left_20": [-7.5, 20.6], "right_20": [0.7, -19.6],
+                    "fwd_back_separation": 0.61, "left_right_separation": 1.01, "flags": "none"},
+      "settle_0p25": {"in_place": [2.0, -2.3], "fwd_30": [27.7, -0.7], "back_30": [-15.6, -6.1], "left_20": [2.5, 13.1], "right_20": [3.0, -26.7],
+                      "fwd_back_separation": 0.72, "left_right_separation": 0.99, "flags": "none"}
+    },
+    "battery_1000_episodes": {"falls": 0, "nonfoot_contacts": 0, "spin_peak_max_rad_s": 5.1, "leg_dev_end_max_deg": 1.7},
+    "swap_back_100": {"falls": 0, "walk_vx": [0.186, 0.188], "turn_wz": [0.741, 0.751], "no_hop_control": {"walk_vx": 0.186, "turn_wz": 0.758}},
+    "push_0p3_100": {"falls": 2, "fall_cases": "forward hop, shoved during push-off (0.11 s, 0.21 s)", "got_up_via_velstand": "2/2 in 1.8 s", "spin_over_10p7": 1},
+    "friction_x1p5_100": {"falls": 0, "fwd_mm": 18.5},
+    "floor_clearance_mm": "about 8 (below the battery's 10 mm strict hop line)"
+  },
+  "known_weaknesses": [
+    "low hops, about 8 mm clearance (height levers banked for the step-up stage)",
+    "back is short: about -13 to -16 mm for a -30 mm command",
+    "0.3 m/s shove during a forward push-off: 2/20 falls (VelStand recovers)",
+    "flat ground only",
+    "sim only"
+  ],
+  "code": "dillonfaulk/microduck_rl @ local/velstand-own-teachers: 84059b66, a3d57a6c, 1411f031"
+}
