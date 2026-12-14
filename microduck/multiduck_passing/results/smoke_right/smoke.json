@@ -1,0 +1,5678 @@
+[
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 0,
+  "kicker": "d0",
+  "true_sep": 1.135,
+  "lat": 0.058,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.5,
+  "peak_ball_fwd": 0.394,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.56,
+  "target_dist": 0.637,
+  "crossed": true,
+  "cross_t": 3.06,
+  "cross_lat_mm": -16.6,
+  "cross_speed": 0.161,
+  "closest_mm": 16.6,
+  "closest_speed": 0.161,
+  "shortfall_mm": null,
+  "roll_4s": 0.778,
+  "rest_dist": 1.073,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 436.5,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.78,
+   0.169
+  ],
+  "enter_75": [
+   2.62,
+   0.174
+  ],
+  "enter_100": [
+   2.48,
+   0.178
+  ],
+  "enter_150": [
+   2.2,
+   0.186
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 1,
+  "kicker": "d1",
+  "true_sep": 0.893,
+  "lat": -0.166,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 3.1,
+  "peak_ball_fwd": 0.366,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.42,
+  "target_dist": 0.416,
+  "crossed": true,
+  "cross_t": 2.06,
+  "cross_lat_mm": 21.9,
+  "cross_speed": 0.17,
+  "closest_mm": 21.8,
+  "closest_speed": 0.17,
+  "shortfall_mm": null,
+  "roll_4s": 0.693,
+  "rest_dist": 0.902,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 486.5,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.8,
+   0.177
+  ],
+  "enter_75": [
+   1.64,
+   0.182
+  ],
+  "enter_100": [
+   1.5,
+   0.186
+  ],
+  "enter_150": [
+   1.24,
+   0.194
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 2,
+  "kicker": "d0",
+  "true_sep": 0.958,
+  "lat": 0.269,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.6,
+  "peak_ball_fwd": 0.401,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.5,
+  "target_dist": 0.451,
+  "crossed": true,
+  "cross_t": 2.0,
+  "cross_lat_mm": -4.5,
+  "cross_speed": 0.194,
+  "closest_mm": 4.5,
+  "closest_speed": 0.195,
+  "shortfall_mm": null,
+  "roll_4s": 0.786,
+  "rest_dist": 1.089,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 637.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.74,
+   0.202
+  ],
+  "enter_75": [
+   1.62,
+   0.206
+  ],
+  "enter_100": [
+   1.5,
+   0.209
+  ],
+  "enter_150": [
+   1.26,
+   0.216
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 3,
+  "kicker": "d1",
+  "true_sep": 1.151,
+  "lat": -0.087,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.3,
+  "peak_ball_fwd": 0.375,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.74,
+  "target_dist": 0.649,
+  "crossed": true,
+  "cross_t": 3.5,
+  "cross_lat_mm": 15.0,
+  "cross_speed": 0.132,
+  "closest_mm": 15.0,
+  "closest_speed": 0.132,
+  "shortfall_mm": null,
+  "roll_4s": 0.715,
+  "rest_dist": 0.944,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 295.9,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   3.14,
+   0.143
+  ],
+  "enter_75": [
+   2.98,
+   0.147
+  ],
+  "enter_100": [
+   2.8,
+   0.153
+  ],
+  "enter_150": [
+   2.48,
+   0.162
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 4,
+  "kicker": "d0",
+  "true_sep": 0.884,
+  "lat": 0.236,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.6,
+  "peak_ball_fwd": 0.397,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.52,
+  "target_dist": 0.382,
+  "crossed": true,
+  "cross_t": 1.7,
+  "cross_lat_mm": -4.7,
+  "cross_speed": 0.196,
+  "closest_mm": 4.7,
+  "closest_speed": 0.196,
+  "shortfall_mm": null,
+  "roll_4s": 0.756,
+  "rest_dist": 1.027,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 645.0,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.46,
+   0.203
+  ],
+  "enter_75": [
+   1.34,
+   0.207
+  ],
+  "enter_100": [
+   1.22,
+   0.21
+  ],
+  "enter_150": [
+   0.98,
+   0.217
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 5,
+  "kicker": "d1",
+  "true_sep": 1.111,
+  "lat": 0.106,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.2,
+  "peak_ball_fwd": 0.379,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.78,
+  "target_dist": 0.631,
+  "crossed": true,
+  "cross_t": 3.4,
+  "cross_lat_mm": 2.1,
+  "cross_speed": 0.134,
+  "closest_mm": 2.2,
+  "closest_speed": 0.134,
+  "shortfall_mm": null,
+  "roll_4s": 0.71,
+  "rest_dist": 0.935,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 304.2,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   3.04,
+   0.144
+  ],
+  "enter_75": [
+   2.86,
+   0.15
+  ],
+  "enter_100": [
+   2.7,
+   0.155
+  ],
+  "enter_150": [
+   2.38,
+   0.164
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 6,
+  "kicker": "d0",
+  "true_sep": 0.854,
+  "lat": 0.161,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -2.8,
+  "peak_ball_fwd": 0.398,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.94,
+  "target_dist": 0.333,
+  "crossed": true,
+  "cross_t": 1.5,
+  "cross_lat_mm": -16.2,
+  "cross_speed": 0.197,
+  "closest_mm": 16.0,
+  "closest_speed": 0.198,
+  "shortfall_mm": null,
+  "roll_4s": 0.738,
+  "rest_dist": 0.989,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 657.3,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.26,
+   0.204
+  ],
+  "enter_75": [
+   1.12,
+   0.208
+  ],
+  "enter_100": [
+   1.0,
+   0.212
+  ],
+  "enter_150": [
+   0.78,
+   0.219
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 7,
+  "kicker": "d1",
+  "true_sep": 0.912,
+  "lat": -0.034,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 3.7,
+  "peak_ball_fwd": 0.41,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.64,
+  "target_dist": 0.407,
+  "crossed": true,
+  "cross_t": 1.7,
+  "cross_lat_mm": 25.7,
+  "cross_speed": 0.211,
+  "closest_mm": 25.7,
+  "closest_speed": 0.212,
+  "shortfall_mm": null,
+  "roll_4s": 0.817,
+  "rest_dist": 1.157,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 751.8,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.5,
+   0.217
+  ],
+  "enter_75": [
+   1.38,
+   0.221
+  ],
+  "enter_100": [
+   1.26,
+   0.224
+  ],
+  "enter_150": [
+   1.04,
+   0.231
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 8,
+  "kicker": "d0",
+  "true_sep": 0.995,
+  "lat": 0.078,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.3,
+  "peak_ball_fwd": 0.381,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.66,
+  "target_dist": 0.484,
+  "crossed": true,
+  "cross_t": 2.48,
+  "cross_lat_mm": 10.5,
+  "cross_speed": 0.156,
+  "closest_mm": 10.5,
+  "closest_speed": 0.156,
+  "shortfall_mm": null,
+  "roll_4s": 0.688,
+  "rest_dist": 0.892,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 408.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.18,
+   0.165
+  ],
+  "enter_75": [
+   2.02,
+   0.169
+  ],
+  "enter_100": [
+   1.88,
+   0.173
+  ],
+  "enter_150": [
+   1.6,
+   0.182
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 9,
+  "kicker": "d1",
+  "true_sep": 1.004,
+  "lat": 0.011,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.1,
+  "peak_ball_fwd": 0.373,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.5,
+  "target_dist": 0.525,
+  "crossed": true,
+  "cross_t": 2.76,
+  "cross_lat_mm": 18.7,
+  "cross_speed": 0.147,
+  "closest_mm": 18.6,
+  "closest_speed": 0.148,
+  "shortfall_mm": null,
+  "roll_4s": 0.688,
+  "rest_dist": 0.892,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 367.8,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.46,
+   0.156
+  ],
+  "enter_75": [
+   2.28,
+   0.161
+  ],
+  "enter_100": [
+   2.12,
+   0.166
+  ],
+  "enter_150": [
+   1.84,
+   0.175
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 10,
+  "kicker": "d0",
+  "true_sep": 0.945,
+  "lat": -0.234,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -4.9,
+  "peak_ball_fwd": 0.359,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.9,
+  "target_dist": 0.46,
+  "crossed": true,
+  "cross_t": 2.4,
+  "cross_lat_mm": -38.9,
+  "cross_speed": 0.154,
+  "closest_mm": 38.8,
+  "closest_speed": 0.155,
+  "shortfall_mm": null,
+  "roll_4s": 0.673,
+  "rest_dist": 0.864,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 406.9,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.18,
+   0.161
+  ],
+  "enter_75": [
+   1.98,
+   0.167
+  ],
+  "enter_100": [
+   1.82,
+   0.172
+  ],
+  "enter_150": [
+   1.52,
+   0.181
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 11,
+  "kicker": "d1",
+  "true_sep": 0.923,
+  "lat": -0.013,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.3,
+  "peak_ball_fwd": 0.388,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.92,
+  "target_dist": 0.407,
+  "crossed": true,
+  "cross_t": 1.9,
+  "cross_lat_mm": 16.1,
+  "cross_speed": 0.184,
+  "closest_mm": 16.1,
+  "closest_speed": 0.184,
+  "shortfall_mm": null,
+  "roll_4s": 0.731,
+  "rest_dist": 0.976,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 569.1,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.64,
+   0.191
+  ],
+  "enter_75": [
+   1.52,
+   0.195
+  ],
+  "enter_100": [
+   1.38,
+   0.199
+  ],
+  "enter_150": [
+   1.14,
+   0.206
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 12,
+  "kicker": "d0",
+  "true_sep": 1.105,
+  "lat": -0.235,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.2,
+  "peak_ball_fwd": 0.379,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.76,
+  "target_dist": 0.582,
+  "crossed": true,
+  "cross_t": 2.86,
+  "cross_lat_mm": 2.6,
+  "cross_speed": 0.159,
+  "closest_mm": 3.0,
+  "closest_speed": 0.16,
+  "shortfall_mm": null,
+  "roll_4s": 0.748,
+  "rest_dist": 1.011,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 429.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.56,
+   0.168
+  ],
+  "enter_75": [
+   2.4,
+   0.173
+  ],
+  "enter_100": [
+   2.26,
+   0.177
+  ],
+  "enter_150": [
+   1.98,
+   0.186
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 13,
+  "kicker": "d1",
+  "true_sep": 0.892,
+  "lat": 0.097,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.1,
+  "peak_ball_fwd": 0.39,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.64,
+  "target_dist": 0.36,
+  "crossed": true,
+  "cross_t": 1.62,
+  "cross_lat_mm": 6.6,
+  "cross_speed": 0.197,
+  "closest_mm": 6.5,
+  "closest_speed": 0.197,
+  "shortfall_mm": null,
+  "roll_4s": 0.75,
+  "rest_dist": 1.014,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 653.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.36,
+   0.204
+  ],
+  "enter_75": [
+   1.24,
+   0.208
+  ],
+  "enter_100": [
+   1.12,
+   0.212
+  ],
+  "enter_150": [
+   0.88,
+   0.219
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 14,
+  "kicker": "d0",
+  "true_sep": 1.12,
+  "lat": 0.267,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -3.0,
+  "peak_ball_fwd": 0.388,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.76,
+  "target_dist": 0.612,
+  "crossed": true,
+  "cross_t": 3.06,
+  "cross_lat_mm": -32.0,
+  "cross_speed": 0.153,
+  "closest_mm": 32.0,
+  "closest_speed": 0.153,
+  "shortfall_mm": null,
+  "roll_4s": 0.747,
+  "rest_dist": 1.008,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 397.5,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.82,
+   0.16
+  ],
+  "enter_75": [
+   2.64,
+   0.165
+  ],
+  "enter_100": [
+   2.48,
+   0.17
+  ],
+  "enter_150": [
+   2.18,
+   0.179
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 15,
+  "kicker": "d1",
+  "true_sep": 1.178,
+  "lat": -0.091,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -3.6,
+  "peak_ball_fwd": 0.365,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.98,
+  "target_dist": 0.663,
+  "crossed": true,
+  "cross_t": 4.68,
+  "cross_lat_mm": -41.6,
+  "cross_speed": 0.071,
+  "closest_mm": 41.5,
+  "closest_speed": 0.073,
+  "shortfall_mm": null,
+  "roll_4s": 0.612,
+  "rest_dist": 0.753,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 100.6,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   4.28,
+   0.083
+  ],
+  "enter_75": [
+   3.88,
+   0.095
+  ],
+  "enter_100": [
+   3.6,
+   0.103
+  ],
+  "enter_150": [
+   3.12,
+   0.118
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 16,
+  "kicker": "d0",
+  "true_sep": 1.093,
+  "lat": -0.184,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.8,
+  "peak_ball_fwd": 0.418,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.36,
+  "target_dist": 0.611,
+  "crossed": true,
+  "cross_t": 2.76,
+  "cross_lat_mm": -8.3,
+  "cross_speed": 0.179,
+  "closest_mm": 8.3,
+  "closest_speed": 0.179,
+  "shortfall_mm": null,
+  "roll_4s": 0.815,
+  "rest_dist": 1.15,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 539.1,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.48,
+   0.187
+  ],
+  "enter_75": [
+   2.36,
+   0.19
+  ],
+  "enter_100": [
+   2.22,
+   0.195
+  ],
+  "enter_150": [
+   1.96,
+   0.202
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 17,
+  "kicker": "d1",
+  "true_sep": 0.983,
+  "lat": 0.13,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.6,
+  "peak_ball_fwd": 0.403,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.14,
+  "target_dist": 0.511,
+  "crossed": true,
+  "cross_t": 2.5,
+  "cross_lat_mm": 22.6,
+  "cross_speed": 0.165,
+  "closest_mm": 22.5,
+  "closest_speed": 0.166,
+  "shortfall_mm": null,
+  "roll_4s": 0.731,
+  "rest_dist": 0.976,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 465.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.22,
+   0.174
+  ],
+  "enter_75": [
+   2.08,
+   0.178
+  ],
+  "enter_100": [
+   1.92,
+   0.183
+  ],
+  "enter_150": [
+   1.66,
+   0.191
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 18,
+  "kicker": "d0",
+  "true_sep": 1.01,
+  "lat": -0.028,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.1,
+  "peak_ball_fwd": 0.388,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.2,
+  "target_dist": 0.492,
+  "crossed": true,
+  "cross_t": 2.48,
+  "cross_lat_mm": 17.7,
+  "cross_speed": 0.159,
+  "closest_mm": 17.7,
+  "closest_speed": 0.159,
+  "shortfall_mm": null,
+  "roll_4s": 0.701,
+  "rest_dist": 0.916,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 425.5,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.2,
+   0.167
+  ],
+  "enter_75": [
+   2.04,
+   0.172
+  ],
+  "enter_100": [
+   1.9,
+   0.176
+  ],
+  "enter_150": [
+   1.62,
+   0.184
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 19,
+  "kicker": "d1",
+  "true_sep": 1.083,
+  "lat": 0.023,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 4.8,
+  "peak_ball_fwd": 0.39,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.62,
+  "target_dist": 0.606,
+  "crossed": true,
+  "cross_t": 3.2,
+  "cross_lat_mm": 50.8,
+  "cross_speed": 0.14,
+  "closest_mm": 50.6,
+  "closest_speed": 0.141,
+  "shortfall_mm": null,
+  "roll_4s": 0.713,
+  "rest_dist": 0.939,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 338.8,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   2.8,
+   0.152
+  ],
+  "enter_100": [
+   2.6,
+   0.158
+  ],
+  "enter_150": [
+   2.26,
+   0.168
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 20,
+  "kicker": "d0",
+  "true_sep": 0.934,
+  "lat": 0.046,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -4.7,
+  "peak_ball_fwd": 0.378,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.56,
+  "target_dist": 0.427,
+  "crossed": true,
+  "cross_t": 2.02,
+  "cross_lat_mm": -34.7,
+  "cross_speed": 0.18,
+  "closest_mm": 34.6,
+  "closest_speed": 0.18,
+  "shortfall_mm": null,
+  "roll_4s": 0.729,
+  "rest_dist": 0.974,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 549.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.82,
+   0.186
+  ],
+  "enter_75": [
+   1.66,
+   0.191
+  ],
+  "enter_100": [
+   1.5,
+   0.195
+  ],
+  "enter_150": [
+   1.24,
+   0.203
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 21,
+  "kicker": "d1",
+  "true_sep": 0.922,
+  "lat": -0.012,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 3.9,
+  "peak_ball_fwd": 0.37,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.84,
+  "target_dist": 0.414,
+  "crossed": true,
+  "cross_t": 1.94,
+  "cross_lat_mm": 27.7,
+  "cross_speed": 0.182,
+  "closest_mm": 27.6,
+  "closest_speed": 0.183,
+  "shortfall_mm": null,
+  "roll_4s": 0.729,
+  "rest_dist": 0.973,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 561.0,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.72,
+   0.189
+  ],
+  "enter_75": [
+   1.56,
+   0.194
+  ],
+  "enter_100": [
+   1.44,
+   0.197
+  ],
+  "enter_150": [
+   1.18,
+   0.205
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 22,
+  "kicker": "d0",
+  "true_sep": 0.917,
+  "lat": -0.245,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -3.1,
+  "peak_ball_fwd": 0.382,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.5,
+  "target_dist": 0.398,
+  "crossed": true,
+  "cross_t": 1.92,
+  "cross_lat_mm": -21.7,
+  "cross_speed": 0.176,
+  "closest_mm": 21.6,
+  "closest_speed": 0.177,
+  "shortfall_mm": null,
+  "roll_4s": 0.704,
+  "rest_dist": 0.923,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 525.8,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.66,
+   0.184
+  ],
+  "enter_75": [
+   1.52,
+   0.188
+  ],
+  "enter_100": [
+   1.38,
+   0.192
+  ],
+  "enter_150": [
+   1.12,
+   0.2
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 23,
+  "kicker": "d1",
+  "true_sep": 1.098,
+  "lat": 0.296,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -4.7,
+  "peak_ball_fwd": 0.382,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 12.06,
+  "target_dist": 0.615,
+  "crossed": true,
+  "cross_t": 3.22,
+  "cross_lat_mm": -50.3,
+  "cross_speed": 0.142,
+  "closest_mm": 50.1,
+  "closest_speed": 0.143,
+  "shortfall_mm": null,
+  "roll_4s": 0.722,
+  "rest_dist": 0.96,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 349.7,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   2.82,
+   0.154
+  ],
+  "enter_100": [
+   2.62,
+   0.16
+  ],
+  "enter_150": [
+   2.3,
+   0.17
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 24,
+  "kicker": "d0",
+  "true_sep": 1.165,
+  "lat": 0.205,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.0,
+  "peak_ball_fwd": 0.385,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.44,
+  "target_dist": 0.652,
+  "crossed": true,
+  "cross_t": 3.22,
+  "cross_lat_mm": 23.2,
+  "cross_speed": 0.153,
+  "closest_mm": 23.2,
+  "closest_speed": 0.153,
+  "shortfall_mm": null,
+  "roll_4s": 0.765,
+  "rest_dist": 1.046,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 395.5,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.94,
+   0.161
+  ],
+  "enter_75": [
+   2.78,
+   0.166
+  ],
+  "enter_100": [
+   2.62,
+   0.171
+  ],
+  "enter_150": [
+   2.34,
+   0.179
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 25,
+  "kicker": "d1",
+  "true_sep": 0.984,
+  "lat": 0.064,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.6,
+  "peak_ball_fwd": 0.394,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.62,
+  "target_dist": 0.491,
+  "crossed": true,
+  "cross_t": 2.3,
+  "cross_lat_mm": 4.8,
+  "cross_speed": 0.177,
+  "closest_mm": 5.0,
+  "closest_speed": 0.177,
+  "shortfall_mm": null,
+  "roll_4s": 0.753,
+  "rest_dist": 1.019,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 528.1,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.02,
+   0.185
+  ],
+  "enter_75": [
+   1.9,
+   0.189
+  ],
+  "enter_100": [
+   1.76,
+   0.193
+  ],
+  "enter_150": [
+   1.5,
+   0.201
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 26,
+  "kicker": "d0",
+  "true_sep": 1.192,
+  "lat": 0.197,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.9,
+  "peak_ball_fwd": 0.369,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.36,
+  "target_dist": 0.716,
+  "crossed": true,
+  "cross_t": 4.32,
+  "cross_lat_mm": -11.3,
+  "cross_speed": 0.1,
+  "closest_mm": 11.3,
+  "closest_speed": 0.101,
+  "shortfall_mm": null,
+  "roll_4s": 0.685,
+  "rest_dist": 0.888,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 172.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   3.86,
+   0.114
+  ],
+  "enter_75": [
+   3.64,
+   0.121
+  ],
+  "enter_100": [
+   3.44,
+   0.126
+  ],
+  "enter_150": [
+   3.06,
+   0.138
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 27,
+  "kicker": "d1",
+  "true_sep": 0.937,
+  "lat": -0.221,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -2.1,
+  "peak_ball_fwd": 0.395,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.24,
+  "target_dist": 0.451,
+  "crossed": true,
+  "cross_t": 2.08,
+  "cross_lat_mm": -16.5,
+  "cross_speed": 0.184,
+  "closest_mm": 16.4,
+  "closest_speed": 0.185,
+  "shortfall_mm": null,
+  "roll_4s": 0.755,
+  "rest_dist": 1.025,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 574.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   1.82,
+   0.192
+  ],
+  "enter_75": [
+   1.68,
+   0.196
+  ],
+  "enter_100": [
+   1.56,
+   0.2
+  ],
+  "enter_150": [
+   1.3,
+   0.207
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 28,
+  "kicker": "d0",
+  "true_sep": 1.123,
+  "lat": -0.279,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -3.0,
+  "peak_ball_fwd": 0.37,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.06,
+  "target_dist": 0.622,
+  "crossed": true,
+  "cross_t": 3.42,
+  "cross_lat_mm": -32.7,
+  "cross_speed": 0.13,
+  "closest_mm": 32.6,
+  "closest_speed": 0.131,
+  "shortfall_mm": null,
+  "roll_4s": 0.697,
+  "rest_dist": 0.911,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 291.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   3.12,
+   0.139
+  ],
+  "enter_75": [
+   2.92,
+   0.145
+  ],
+  "enter_100": [
+   2.74,
+   0.15
+  ],
+  "enter_150": [
+   2.4,
+   0.161
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.0,
+  "ep": 29,
+  "kicker": "d1",
+  "true_sep": 1.095,
+  "lat": -0.117,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 3.6,
+  "peak_ball_fwd": 0.402,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.04,
+  "target_dist": 0.6,
+  "crossed": true,
+  "cross_t": 2.94,
+  "cross_lat_mm": 37.4,
+  "cross_speed": 0.159,
+  "closest_mm": 37.2,
+  "closest_speed": 0.159,
+  "shortfall_mm": null,
+  "roll_4s": 0.756,
+  "rest_dist": 1.027,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 429.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   2.72,
+   0.165
+  ],
+  "enter_75": [
+   2.54,
+   0.171
+  ],
+  "enter_100": [
+   2.38,
+   0.176
+  ],
+  "enter_150": [
+   2.08,
+   0.184
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 0,
+  "kicker": "d0",
+  "true_sep": 1.327,
+  "lat": 0.258,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.5,
+  "peak_ball_fwd": 0.409,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.3,
+  "target_dist": 0.825,
+  "crossed": true,
+  "cross_t": 4.2,
+  "cross_lat_mm": -7.4,
+  "cross_speed": 0.133,
+  "closest_mm": 7.4,
+  "closest_speed": 0.133,
+  "shortfall_mm": null,
+  "roll_4s": 0.802,
+  "rest_dist": 1.123,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 298.0,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   3.84,
+   0.143
+  ],
+  "enter_75": [
+   3.68,
+   0.148
+  ],
+  "enter_100": [
+   3.5,
+   0.153
+  ],
+  "enter_150": [
+   3.18,
+   0.163
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 1,
+  "kicker": "d1",
+  "true_sep": 1.489,
+  "lat": 0.062,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.3,
+  "peak_ball_fwd": 0.38,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.48,
+  "target_dist": 1.006,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 77.7,
+  "closest_speed": 0.005,
+  "shortfall_mm": 77.5,
+  "roll_4s": 0.707,
+  "rest_dist": 0.929,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 77.7,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": [
+   6.72,
+   0.034
+  ],
+  "enter_150": [
+   5.7,
+   0.064
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 2,
+  "kicker": "d0",
+  "true_sep": 1.652,
+  "lat": 0.085,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.5,
+  "peak_ball_fwd": 0.404,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.42,
+  "target_dist": 1.142,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 118.6,
+  "closest_speed": 0.005,
+  "shortfall_mm": 118.3,
+  "roll_4s": 0.755,
+  "rest_dist": 1.024,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 118.6,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": [
+   6.88,
+   0.041
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 3,
+  "kicker": "d1",
+  "true_sep": 1.445,
+  "lat": 0.13,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.6,
+  "peak_ball_fwd": 0.365,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.82,
+  "target_dist": 0.948,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 50.3,
+  "closest_speed": 0.005,
+  "shortfall_mm": 26.5,
+  "roll_4s": 0.704,
+  "rest_dist": 0.923,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 50.3,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   6.34,
+   0.044
+  ],
+  "enter_100": [
+   5.8,
+   0.06
+  ],
+  "enter_150": [
+   5.04,
+   0.083
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 4,
+  "kicker": "d0",
+  "true_sep": 1.442,
+  "lat": 0.203,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.4,
+  "peak_ball_fwd": 0.368,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.88,
+  "target_dist": 0.935,
+  "crossed": true,
+  "cross_t": 6.86,
+  "cross_lat_mm": -6.0,
+  "cross_speed": 0.033,
+  "closest_mm": 6.0,
+  "closest_speed": 0.033,
+  "shortfall_mm": null,
+  "roll_4s": 0.721,
+  "rest_dist": 0.957,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 22.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.84,
+   0.064
+  ],
+  "enter_75": [
+   5.48,
+   0.074
+  ],
+  "enter_100": [
+   5.16,
+   0.084
+  ],
+  "enter_150": [
+   4.62,
+   0.1
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 5,
+  "kicker": "d1",
+  "true_sep": 1.642,
+  "lat": 0.157,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 4.9,
+  "peak_ball_fwd": 0.397,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.78,
+  "target_dist": 1.111,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 144.5,
+  "closest_speed": 0.005,
+  "shortfall_mm": 116.2,
+  "roll_4s": 0.743,
+  "rest_dist": 0.999,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 144.5,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": [
+   7.62,
+   0.016
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 6,
+  "kicker": "d0",
+  "true_sep": 1.509,
+  "lat": 0.132,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.1,
+  "peak_ball_fwd": 0.39,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.68,
+  "target_dist": 0.98,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 19.9,
+  "closest_speed": 0.005,
+  "shortfall_mm": 4.3,
+  "roll_4s": 0.731,
+  "rest_dist": 0.976,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 19.9,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   6.44,
+   0.048
+  ],
+  "enter_75": [
+   5.96,
+   0.062
+  ],
+  "enter_100": [
+   5.58,
+   0.074
+  ],
+  "enter_150": [
+   4.98,
+   0.092
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 7,
+  "kicker": "d1",
+  "true_sep": 1.595,
+  "lat": -0.088,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.3,
+  "peak_ball_fwd": 0.422,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.7,
+  "target_dist": 1.101,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 56.3,
+  "closest_speed": 0.005,
+  "shortfall_mm": 51.1,
+  "roll_4s": 0.769,
+  "rest_dist": 1.05,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 56.3,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   7.28,
+   0.032
+  ],
+  "enter_100": [
+   6.64,
+   0.051
+  ],
+  "enter_150": [
+   5.84,
+   0.075
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 8,
+  "kicker": "d0",
+  "true_sep": 1.616,
+  "lat": 0.18,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.4,
+  "peak_ball_fwd": 0.364,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.16,
+  "target_dist": 1.096,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 136.9,
+  "closest_speed": 0.005,
+  "shortfall_mm": 130.8,
+  "roll_4s": 0.725,
+  "rest_dist": 0.966,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 136.9,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": [
+   7.18,
+   0.025
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 9,
+  "kicker": "d1",
+  "true_sep": 1.644,
+  "lat": 0.188,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.1,
+  "peak_ball_fwd": 0.354,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.82,
+  "target_dist": 1.146,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 357.6,
+  "closest_speed": 0.005,
+  "shortfall_mm": 357.2,
+  "roll_4s": 0.633,
+  "rest_dist": 0.789,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 357.6,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": null
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 10,
+  "kicker": "d0",
+  "true_sep": 1.425,
+  "lat": 0.141,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.6,
+  "peak_ball_fwd": 0.355,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.38,
+  "target_dist": 0.904,
+  "crossed": true,
+  "cross_t": 6.36,
+  "cross_lat_mm": -9.7,
+  "cross_speed": 0.046,
+  "closest_mm": 9.7,
+  "closest_speed": 0.046,
+  "shortfall_mm": null,
+  "roll_4s": 0.714,
+  "rest_dist": 0.943,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 40.5,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.54,
+   0.071
+  ],
+  "enter_75": [
+   5.2,
+   0.081
+  ],
+  "enter_100": [
+   4.9,
+   0.09
+  ],
+  "enter_150": [
+   4.4,
+   0.105
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 11,
+  "kicker": "d1",
+  "true_sep": 1.465,
+  "lat": 0.04,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.8,
+  "peak_ball_fwd": 0.373,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.08,
+  "target_dist": 0.947,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 75.2,
+  "closest_speed": 0.005,
+  "shortfall_mm": 70.0,
+  "roll_4s": 0.681,
+  "rest_dist": 0.877,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 75.2,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": [
+   6.38,
+   0.037
+  ],
+  "enter_150": [
+   5.38,
+   0.067
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 12,
+  "kicker": "d0",
+  "true_sep": 1.591,
+  "lat": -0.118,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.1,
+  "peak_ball_fwd": 0.375,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.64,
+  "target_dist": 1.075,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 145.5,
+  "closest_speed": 0.005,
+  "shortfall_mm": 144.3,
+  "roll_4s": 0.708,
+  "rest_dist": 0.931,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 145.5,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": [
+   7.54,
+   0.012
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 13,
+  "kicker": "d1",
+  "true_sep": 1.342,
+  "lat": -0.094,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.1,
+  "peak_ball_fwd": 0.387,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.2,
+  "target_dist": 0.833,
+  "crossed": true,
+  "cross_t": 4.88,
+  "cross_lat_mm": 31.4,
+  "cross_speed": 0.097,
+  "closest_mm": 31.3,
+  "closest_speed": 0.097,
+  "shortfall_mm": null,
+  "roll_4s": 0.74,
+  "rest_dist": 0.994,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 164.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   4.5,
+   0.108
+  ],
+  "enter_75": [
+   4.24,
+   0.116
+  ],
+  "enter_100": [
+   4.0,
+   0.123
+  ],
+  "enter_150": [
+   3.6,
+   0.135
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 14,
+  "kicker": "d0",
+  "true_sep": 1.663,
+  "lat": -0.07,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.1,
+  "peak_ball_fwd": 0.373,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.72,
+  "target_dist": 1.159,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 169.3,
+  "closest_speed": 0.005,
+  "shortfall_mm": 169.3,
+  "roll_4s": 0.737,
+  "rest_dist": 0.989,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 169.3,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": null
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 15,
+  "kicker": "d1",
+  "true_sep": 1.573,
+  "lat": 0.171,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.8,
+  "peak_ball_fwd": 0.391,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.72,
+  "target_dist": 1.072,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 128.6,
+  "closest_speed": 0.005,
+  "shortfall_mm": 125.1,
+  "roll_4s": 0.717,
+  "rest_dist": 0.948,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 128.6,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": [
+   6.8,
+   0.034
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 16,
+  "kicker": "d0",
+  "true_sep": 1.351,
+  "lat": 0.16,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.2,
+  "peak_ball_fwd": 0.391,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.58,
+  "target_dist": 0.831,
+  "crossed": true,
+  "cross_t": 4.42,
+  "cross_lat_mm": 32.7,
+  "cross_speed": 0.122,
+  "closest_mm": 32.6,
+  "closest_speed": 0.122,
+  "shortfall_mm": null,
+  "roll_4s": 0.783,
+  "rest_dist": 1.084,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 255.5,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   4.1,
+   0.131
+  ],
+  "enter_75": [
+   3.88,
+   0.138
+  ],
+  "enter_100": [
+   3.7,
+   0.143
+  ],
+  "enter_150": [
+   3.34,
+   0.154
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 17,
+  "kicker": "d1",
+  "true_sep": 1.633,
+  "lat": 0.083,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.1,
+  "peak_ball_fwd": 0.398,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.98,
+  "target_dist": 1.138,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 150.1,
+  "closest_speed": 0.005,
+  "shortfall_mm": 148.9,
+  "roll_4s": 0.738,
+  "rest_dist": 0.99,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 150.1,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": null
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 18,
+  "kicker": "d0",
+  "true_sep": 1.54,
+  "lat": -0.098,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.6,
+  "peak_ball_fwd": 0.379,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.92,
+  "target_dist": 1.014,
+  "crossed": true,
+  "cross_t": 6.2,
+  "cross_lat_mm": 11.2,
+  "cross_speed": 0.07,
+  "closest_mm": 11.2,
+  "closest_speed": 0.071,
+  "shortfall_mm": null,
+  "roll_4s": 0.791,
+  "rest_dist": 1.101,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 88.1,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.58,
+   0.089
+  ],
+  "enter_75": [
+   5.3,
+   0.097
+  ],
+  "enter_100": [
+   5.06,
+   0.104
+  ],
+  "enter_150": [
+   4.6,
+   0.118
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 19,
+  "kicker": "d1",
+  "true_sep": 1.56,
+  "lat": 0.199,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.2,
+  "peak_ball_fwd": 0.385,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.74,
+  "target_dist": 1.058,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 167.9,
+  "closest_speed": 0.005,
+  "shortfall_mm": 167.9,
+  "roll_4s": 0.688,
+  "rest_dist": 0.89,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 167.9,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": null
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 20,
+  "kicker": "d0",
+  "true_sep": 1.387,
+  "lat": 0.042,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.5,
+  "peak_ball_fwd": 0.413,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.68,
+  "target_dist": 0.902,
+  "crossed": true,
+  "cross_t": 4.66,
+  "cross_lat_mm": -24.1,
+  "cross_speed": 0.123,
+  "closest_mm": 24.1,
+  "closest_speed": 0.123,
+  "shortfall_mm": null,
+  "roll_4s": 0.818,
+  "rest_dist": 1.157,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 257.1,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   4.32,
+   0.133
+  ],
+  "enter_75": [
+   4.12,
+   0.139
+  ],
+  "enter_100": [
+   3.94,
+   0.144
+  ],
+  "enter_150": [
+   3.6,
+   0.154
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 21,
+  "kicker": "d1",
+  "true_sep": 1.614,
+  "lat": -0.094,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.5,
+  "peak_ball_fwd": 0.364,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.78,
+  "target_dist": 1.133,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 180.6,
+  "closest_speed": 0.005,
+  "shortfall_mm": 175.8,
+  "roll_4s": 0.721,
+  "rest_dist": 0.958,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 180.6,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": null
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 22,
+  "kicker": "d0",
+  "true_sep": 1.451,
+  "lat": 0.097,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -2.6,
+  "peak_ball_fwd": 0.395,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.86,
+  "target_dist": 0.923,
+  "crossed": true,
+  "cross_t": 5.82,
+  "cross_lat_mm": -42.6,
+  "cross_speed": 0.071,
+  "closest_mm": 42.5,
+  "closest_speed": 0.072,
+  "shortfall_mm": null,
+  "roll_4s": 0.749,
+  "rest_dist": 1.011,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 98.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.46,
+   0.081
+  ],
+  "enter_75": [
+   5.06,
+   0.093
+  ],
+  "enter_100": [
+   4.76,
+   0.102
+  ],
+  "enter_150": [
+   4.28,
+   0.117
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 23,
+  "kicker": "d1",
+  "true_sep": 1.357,
+  "lat": 0.213,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.6,
+  "peak_ball_fwd": 0.381,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.84,
+  "target_dist": 0.862,
+  "crossed": true,
+  "cross_t": 6.86,
+  "cross_lat_mm": 9.8,
+  "cross_speed": 0.022,
+  "closest_mm": 9.8,
+  "closest_speed": 0.023,
+  "shortfall_mm": null,
+  "roll_4s": 0.679,
+  "rest_dist": 0.874,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 15.3,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.64,
+   0.059
+  ],
+  "enter_75": [
+   5.26,
+   0.07
+  ],
+  "enter_100": [
+   4.92,
+   0.08
+  ],
+  "enter_150": [
+   4.36,
+   0.097
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 24,
+  "kicker": "d0",
+  "true_sep": 1.54,
+  "lat": -0.125,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.2,
+  "peak_ball_fwd": 0.371,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.82,
+  "target_dist": 1.012,
+  "crossed": true,
+  "cross_t": 6.82,
+  "cross_lat_mm": 21.5,
+  "cross_speed": 0.046,
+  "closest_mm": 21.4,
+  "closest_speed": 0.047,
+  "shortfall_mm": null,
+  "roll_4s": 0.767,
+  "rest_dist": 1.051,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 45.2,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   6.02,
+   0.07
+  ],
+  "enter_75": [
+   5.68,
+   0.08
+  ],
+  "enter_100": [
+   5.38,
+   0.089
+  ],
+  "enter_150": [
+   4.84,
+   0.105
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 25,
+  "kicker": "d1",
+  "true_sep": 1.408,
+  "lat": 0.159,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -2.9,
+  "peak_ball_fwd": 0.377,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.38,
+  "target_dist": 0.886,
+  "crossed": true,
+  "cross_t": 5.68,
+  "cross_lat_mm": -45.2,
+  "cross_speed": 0.071,
+  "closest_mm": 45.1,
+  "closest_speed": 0.072,
+  "shortfall_mm": null,
+  "roll_4s": 0.73,
+  "rest_dist": 0.974,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 100.0,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.36,
+   0.08
+  ],
+  "enter_75": [
+   4.92,
+   0.093
+  ],
+  "enter_100": [
+   4.62,
+   0.102
+  ],
+  "enter_150": [
+   4.14,
+   0.117
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 26,
+  "kicker": "d0",
+  "true_sep": 1.619,
+  "lat": -0.115,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.4,
+  "peak_ball_fwd": 0.404,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.78,
+  "target_dist": 1.122,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 75.9,
+  "closest_speed": 0.005,
+  "shortfall_mm": 70.9,
+  "roll_4s": 0.769,
+  "rest_dist": 1.052,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 75.9,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": [
+   7.14,
+   0.036
+  ],
+  "enter_150": [
+   6.14,
+   0.066
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 27,
+  "kicker": "d1",
+  "true_sep": 1.571,
+  "lat": 0.196,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.2,
+  "peak_ball_fwd": 0.394,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.9,
+  "target_dist": 1.043,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 61.9,
+  "closest_speed": 0.005,
+  "shortfall_mm": 61.8,
+  "roll_4s": 0.734,
+  "rest_dist": 0.981,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 61.9,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   7.26,
+   0.024
+  ],
+  "enter_100": [
+   6.54,
+   0.046
+  ],
+  "enter_150": [
+   5.68,
+   0.071
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 28,
+  "kicker": "d0",
+  "true_sep": 1.314,
+  "lat": 0.009,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.5,
+  "peak_ball_fwd": 0.364,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.74,
+  "target_dist": 0.837,
+  "crossed": true,
+  "cross_t": 5.8,
+  "cross_lat_mm": 37.2,
+  "cross_speed": 0.057,
+  "closest_mm": 37.1,
+  "closest_speed": 0.058,
+  "shortfall_mm": null,
+  "roll_4s": 0.69,
+  "rest_dist": 0.896,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 70.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.26,
+   0.073
+  ],
+  "enter_75": [
+   4.86,
+   0.085
+  ],
+  "enter_100": [
+   4.56,
+   0.094
+  ],
+  "enter_150": [
+   4.04,
+   0.11
+  ]
+ },
+ {
+  "row": "a",
+  "D": 1.5,
+  "ep": 29,
+  "kicker": "d1",
+  "true_sep": 1.444,
+  "lat": -0.063,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.6,
+  "peak_ball_fwd": 0.403,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 12.14,
+  "target_dist": 0.952,
+  "crossed": true,
+  "cross_t": 5.54,
+  "cross_lat_mm": 26.6,
+  "cross_speed": 0.088,
+  "closest_mm": 26.6,
+  "closest_speed": 0.088,
+  "shortfall_mm": null,
+  "roll_4s": 0.784,
+  "rest_dist": 1.085,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 136.3,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.1,
+   0.101
+  ],
+  "enter_75": [
+   4.84,
+   0.109
+  ],
+  "enter_100": [
+   4.6,
+   0.116
+  ],
+  "enter_150": [
+   4.18,
+   0.129
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 0,
+  "kicker": "d0",
+  "true_sep": 0.934,
+  "lat": -0.297,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -3.1,
+  "peak_ball_fwd": 0.361,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.9,
+  "target_dist": 0.457,
+  "crossed": true,
+  "cross_t": 2.4,
+  "cross_lat_mm": -17.0,
+  "cross_speed": 0.153,
+  "closest_mm": 17.0,
+  "closest_speed": 0.153,
+  "shortfall_mm": null,
+  "roll_4s": 0.58,
+  "rest_dist": 0.572,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 120.4,
+  "ball_receiver_contact": [
+   3.4,
+   0.035
+  ],
+  "enter_50": [
+   2.1,
+   0.162
+  ],
+  "enter_75": [
+   1.94,
+   0.166
+  ],
+  "enter_100": [
+   1.8,
+   0.17
+  ],
+  "enter_150": [
+   1.5,
+   0.179
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 1,
+  "kicker": "d1",
+  "true_sep": 0.981,
+  "lat": 0.3,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 5.2,
+  "peak_ball_fwd": 0.382,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.18,
+  "target_dist": 0.447,
+  "crossed": true,
+  "cross_t": 2.08,
+  "cross_lat_mm": 1.1,
+  "cross_speed": 0.181,
+  "closest_mm": 1.1,
+  "closest_speed": 0.181,
+  "shortfall_mm": null,
+  "roll_4s": 0.551,
+  "rest_dist": 0.538,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 118.0,
+  "ball_receiver_contact": [
+   2.88,
+   0.057
+  ],
+  "enter_50": [
+   1.82,
+   0.189
+  ],
+  "enter_75": [
+   1.68,
+   0.193
+  ],
+  "enter_100": [
+   1.56,
+   0.196
+  ],
+  "enter_150": [
+   1.3,
+   0.204
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 2,
+  "kicker": "d0",
+  "true_sep": 1.036,
+  "lat": 0.153,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.7,
+  "peak_ball_fwd": 0.376,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.04,
+  "target_dist": 0.555,
+  "crossed": true,
+  "cross_t": 2.94,
+  "cross_lat_mm": -16.0,
+  "cross_speed": 0.143,
+  "closest_mm": 16.0,
+  "closest_speed": 0.144,
+  "shortfall_mm": null,
+  "roll_4s": 0.689,
+  "rest_dist": 0.679,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 126.9,
+  "ball_receiver_contact": [
+   3.98,
+   0.071
+  ],
+  "enter_50": [
+   2.62,
+   0.153
+  ],
+  "enter_75": [
+   2.46,
+   0.157
+  ],
+  "enter_100": [
+   2.3,
+   0.162
+  ],
+  "enter_150": [
+   2.0,
+   0.171
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 3,
+  "kicker": "d1",
+  "true_sep": 0.884,
+  "lat": 0.021,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -14.6,
+  "peak_ball_fwd": 0.417,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.04,
+  "target_dist": 0.352,
+  "crossed": true,
+  "cross_t": 1.5,
+  "cross_lat_mm": 2.6,
+  "cross_speed": 0.208,
+  "closest_mm": 2.7,
+  "closest_speed": 0.208,
+  "shortfall_mm": null,
+  "roll_4s": 0.475,
+  "rest_dist": 0.472,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 189.5,
+  "ball_receiver_contact": [
+   2.2,
+   0.133
+  ],
+  "enter_50": [
+   1.28,
+   0.214
+  ],
+  "enter_75": [
+   1.16,
+   0.218
+  ],
+  "enter_100": [
+   1.04,
+   0.222
+  ],
+  "enter_150": [
+   0.82,
+   0.228
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 4,
+  "kicker": "d0",
+  "true_sep": 0.935,
+  "lat": -0.235,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -2.0,
+  "peak_ball_fwd": 0.378,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.68,
+  "target_dist": 0.452,
+  "crossed": true,
+  "cross_t": 2.32,
+  "cross_lat_mm": -13.8,
+  "cross_speed": 0.158,
+  "closest_mm": 13.8,
+  "closest_speed": 0.158,
+  "shortfall_mm": null,
+  "roll_4s": 0.577,
+  "rest_dist": 0.576,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 125.3,
+  "ball_receiver_contact": [
+   3.24,
+   0.053
+  ],
+  "enter_50": [
+   2.02,
+   0.167
+  ],
+  "enter_75": [
+   1.88,
+   0.171
+  ],
+  "enter_100": [
+   1.72,
+   0.176
+  ],
+  "enter_150": [
+   1.44,
+   0.184
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 5,
+  "kicker": "d1",
+  "true_sep": 1.101,
+  "lat": -0.273,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.9,
+  "peak_ball_fwd": 0.377,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.14,
+  "target_dist": 0.595,
+  "crossed": true,
+  "cross_t": 3.4,
+  "cross_lat_mm": 9.8,
+  "cross_speed": 0.122,
+  "closest_mm": 9.8,
+  "closest_speed": 0.122,
+  "shortfall_mm": null,
+  "roll_4s": 0.666,
+  "rest_dist": 0.73,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 135.1,
+  "ball_receiver_contact": [
+   4.68,
+   0.039
+  ],
+  "enter_50": [
+   3.02,
+   0.134
+  ],
+  "enter_75": [
+   2.84,
+   0.139
+  ],
+  "enter_100": [
+   2.66,
+   0.144
+  ],
+  "enter_150": [
+   2.32,
+   0.155
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 6,
+  "kicker": "d0",
+  "true_sep": 0.824,
+  "lat": -0.069,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -12.4,
+  "peak_ball_fwd": 0.378,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.34,
+  "target_dist": 0.32,
+  "crossed": true,
+  "cross_t": 1.48,
+  "cross_lat_mm": -5.5,
+  "cross_speed": 0.191,
+  "closest_mm": 5.6,
+  "closest_speed": 0.192,
+  "shortfall_mm": null,
+  "roll_4s": 0.444,
+  "rest_dist": 0.445,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 158.5,
+  "ball_receiver_contact": [
+   2.22,
+   0.076
+  ],
+  "enter_50": [
+   1.22,
+   0.199
+  ],
+  "enter_75": [
+   1.1,
+   0.202
+  ],
+  "enter_100": [
+   0.98,
+   0.206
+  ],
+  "enter_150": [
+   0.74,
+   0.213
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 7,
+  "kicker": "d1",
+  "true_sep": 0.857,
+  "lat": -0.22,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -11.1,
+  "peak_ball_fwd": 0.417,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.5,
+  "target_dist": 0.334,
+  "crossed": true,
+  "cross_t": 1.46,
+  "cross_lat_mm": -1.0,
+  "cross_speed": 0.204,
+  "closest_mm": 1.1,
+  "closest_speed": 0.204,
+  "shortfall_mm": null,
+  "roll_4s": 0.457,
+  "rest_dist": 0.453,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 149.6,
+  "ball_receiver_contact": [
+   2.16,
+   0.128
+  ],
+  "enter_50": [
+   1.22,
+   0.211
+  ],
+  "enter_75": [
+   1.1,
+   0.215
+  ],
+  "enter_100": [
+   0.98,
+   0.218
+  ],
+  "enter_150": [
+   0.76,
+   0.225
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 8,
+  "kicker": "d0",
+  "true_sep": 1.095,
+  "lat": -0.221,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.7,
+  "peak_ball_fwd": 0.363,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.02,
+  "target_dist": 0.596,
+  "crossed": true,
+  "cross_t": 3.26,
+  "cross_lat_mm": -17.6,
+  "cross_speed": 0.134,
+  "closest_mm": 17.5,
+  "closest_speed": 0.134,
+  "shortfall_mm": null,
+  "roll_4s": 0.691,
+  "rest_dist": 0.733,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 139.3,
+  "ball_receiver_contact": [
+   4.5,
+   0.056
+  ],
+  "enter_50": [
+   2.92,
+   0.144
+  ],
+  "enter_75": [
+   2.74,
+   0.149
+  ],
+  "enter_100": [
+   2.56,
+   0.155
+  ],
+  "enter_150": [
+   2.24,
+   0.164
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 9,
+  "kicker": "d1",
+  "true_sep": 1.115,
+  "lat": 0.291,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 4.1,
+  "peak_ball_fwd": 0.389,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.1,
+  "target_dist": 0.591,
+  "crossed": true,
+  "cross_t": 3.0,
+  "cross_lat_mm": 42.3,
+  "cross_speed": 0.151,
+  "closest_mm": 42.2,
+  "closest_speed": 0.151,
+  "shortfall_mm": null,
+  "roll_4s": 0.731,
+  "rest_dist": 0.73,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 149.2,
+  "ball_receiver_contact": [
+   4.06,
+   0.046
+  ],
+  "enter_50": [
+   2.8,
+   0.157
+  ],
+  "enter_75": [
+   2.58,
+   0.163
+  ],
+  "enter_100": [
+   2.42,
+   0.168
+  ],
+  "enter_150": [
+   2.1,
+   0.178
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 10,
+  "kicker": "d0",
+  "true_sep": 1.118,
+  "lat": -0.261,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.2,
+  "peak_ball_fwd": 0.38,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.24,
+  "target_dist": 0.625,
+  "crossed": true,
+  "cross_t": 3.02,
+  "cross_lat_mm": -13.4,
+  "cross_speed": 0.161,
+  "closest_mm": 13.4,
+  "closest_speed": 0.161,
+  "shortfall_mm": null,
+  "roll_4s": 0.769,
+  "rest_dist": 0.764,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 139.2,
+  "ball_receiver_contact": [
+   4.0,
+   0.086
+  ],
+  "enter_50": [
+   2.74,
+   0.169
+  ],
+  "enter_75": [
+   2.58,
+   0.174
+  ],
+  "enter_100": [
+   2.44,
+   0.178
+  ],
+  "enter_150": [
+   2.16,
+   0.186
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 11,
+  "kicker": "d1",
+  "true_sep": 1.077,
+  "lat": 0.218,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 4.3,
+  "peak_ball_fwd": 0.412,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.24,
+  "target_dist": 0.596,
+  "crossed": true,
+  "cross_t": 2.52,
+  "cross_lat_mm": 35.6,
+  "cross_speed": 0.197,
+  "closest_mm": 35.4,
+  "closest_speed": 0.197,
+  "shortfall_mm": null,
+  "roll_4s": 0.68,
+  "rest_dist": 0.599,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 69.6,
+  "ball_receiver_contact": [
+   3.28,
+   0.025
+  ],
+  "enter_50": [
+   2.34,
+   0.202
+  ],
+  "enter_75": [
+   2.18,
+   0.207
+  ],
+  "enter_100": [
+   2.06,
+   0.211
+  ],
+  "enter_150": [
+   1.82,
+   0.218
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 12,
+  "kicker": "d0",
+  "true_sep": 1.003,
+  "lat": 0.23,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.3,
+  "peak_ball_fwd": 0.371,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.58,
+  "target_dist": 0.534,
+  "crossed": true,
+  "cross_t": 2.76,
+  "cross_lat_mm": 2.7,
+  "cross_speed": 0.15,
+  "closest_mm": 2.7,
+  "closest_speed": 0.15,
+  "shortfall_mm": null,
+  "roll_4s": 0.673,
+  "rest_dist": 0.673,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 155.5,
+  "ball_receiver_contact": [
+   3.78,
+   0.067
+  ],
+  "enter_50": [
+   2.44,
+   0.16
+  ],
+  "enter_75": [
+   2.3,
+   0.164
+  ],
+  "enter_100": [
+   2.14,
+   0.169
+  ],
+  "enter_150": [
+   1.86,
+   0.177
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 13,
+  "kicker": "d1",
+  "true_sep": 0.866,
+  "lat": 0.189,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -4.8,
+  "peak_ball_fwd": 0.395,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.54,
+  "target_dist": 0.338,
+  "crossed": true,
+  "cross_t": 1.52,
+  "cross_lat_mm": 8.9,
+  "cross_speed": 0.195,
+  "closest_mm": 9.0,
+  "closest_speed": 0.195,
+  "shortfall_mm": null,
+  "roll_4s": 0.424,
+  "rest_dist": 0.42,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 90.8,
+  "ball_receiver_contact": [
+   2.24,
+   0.06
+  ],
+  "enter_50": [
+   1.28,
+   0.202
+  ],
+  "enter_75": [
+   1.16,
+   0.205
+  ],
+  "enter_100": [
+   1.04,
+   0.209
+  ],
+  "enter_150": [
+   0.8,
+   0.216
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 14,
+  "kicker": "d0",
+  "true_sep": 0.83,
+  "lat": -0.172,
+  "mission_state": "SETTLE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": null,
+  "peak_ball_fwd": null,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.98,
+  "target_dist": 0.333,
+  "crossed": true,
+  "cross_t": 1.48,
+  "cross_lat_mm": 10.9,
+  "cross_speed": 0.201,
+  "closest_mm": 10.8,
+  "closest_speed": 0.202,
+  "shortfall_mm": null,
+  "roll_4s": 0.468,
+  "rest_dist": 0.468,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 136.4,
+  "ball_receiver_contact": [
+   2.26,
+   0.118
+  ],
+  "enter_50": [
+   1.24,
+   0.208
+  ],
+  "enter_75": [
+   1.12,
+   0.212
+  ],
+  "enter_100": [
+   1.0,
+   0.215
+  ],
+  "enter_150": [
+   0.76,
+   0.223
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 15,
+  "kicker": "d1",
+  "true_sep": 0.821,
+  "lat": 0.049,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 4.9,
+  "peak_ball_fwd": 0.37,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.36,
+  "target_dist": 0.333,
+  "crossed": true,
+  "cross_t": 1.58,
+  "cross_lat_mm": -6.8,
+  "cross_speed": 0.185,
+  "closest_mm": 6.9,
+  "closest_speed": 0.185,
+  "shortfall_mm": null,
+  "roll_4s": 0.422,
+  "rest_dist": 0.417,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 93.3,
+  "ball_receiver_contact": [
+   2.36,
+   0.033
+  ],
+  "enter_50": [
+   1.32,
+   0.192
+  ],
+  "enter_75": [
+   1.18,
+   0.197
+  ],
+  "enter_100": [
+   1.06,
+   0.2
+  ],
+  "enter_150": [
+   0.82,
+   0.207
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 16,
+  "kicker": "d0",
+  "true_sep": 0.909,
+  "lat": 0.192,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.2,
+  "peak_ball_fwd": 0.369,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.94,
+  "target_dist": 0.412,
+  "crossed": true,
+  "cross_t": 2.04,
+  "cross_lat_mm": 11.6,
+  "cross_speed": 0.169,
+  "closest_mm": 11.7,
+  "closest_speed": 0.17,
+  "shortfall_mm": null,
+  "roll_4s": 0.528,
+  "rest_dist": 0.527,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 114.2,
+  "ball_receiver_contact": [
+   2.88,
+   0.033
+  ],
+  "enter_50": [
+   1.76,
+   0.178
+  ],
+  "enter_75": [
+   1.62,
+   0.182
+  ],
+  "enter_100": [
+   1.48,
+   0.186
+  ],
+  "enter_150": [
+   1.22,
+   0.194
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 17,
+  "kicker": "d1",
+  "true_sep": 1.154,
+  "lat": 0.085,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.1,
+  "peak_ball_fwd": 0.369,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.82,
+  "target_dist": 0.657,
+  "crossed": true,
+  "cross_t": 3.68,
+  "cross_lat_mm": -12.9,
+  "cross_speed": 0.123,
+  "closest_mm": 12.8,
+  "closest_speed": 0.123,
+  "shortfall_mm": null,
+  "roll_4s": 0.7,
+  "rest_dist": 0.791,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 134.6,
+  "ball_receiver_contact": [
+   5.0,
+   0.012
+  ],
+  "enter_50": [
+   3.3,
+   0.134
+  ],
+  "enter_75": [
+   3.1,
+   0.14
+  ],
+  "enter_100": [
+   2.94,
+   0.145
+  ],
+  "enter_150": [
+   2.6,
+   0.155
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 18,
+  "kicker": "d0",
+  "true_sep": 0.896,
+  "lat": 0.175,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.2,
+  "peak_ball_fwd": 0.38,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 12.56,
+  "target_dist": 0.354,
+  "crossed": true,
+  "cross_t": 1.7,
+  "cross_lat_mm": 7.6,
+  "cross_speed": 0.181,
+  "closest_mm": 7.6,
+  "closest_speed": 0.181,
+  "shortfall_mm": null,
+  "roll_4s": 0.486,
+  "rest_dist": 0.486,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 131.9,
+  "ball_receiver_contact": [
+   2.56,
+   0.091
+  ],
+  "enter_50": [
+   1.42,
+   0.189
+  ],
+  "enter_75": [
+   1.3,
+   0.193
+  ],
+  "enter_100": [
+   1.16,
+   0.197
+  ],
+  "enter_150": [
+   0.92,
+   0.204
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 19,
+  "kicker": "d1",
+  "true_sep": 0.832,
+  "lat": -0.143,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 4.4,
+  "peak_ball_fwd": 0.408,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.72,
+  "target_dist": 0.334,
+  "crossed": true,
+  "cross_t": 1.4,
+  "cross_lat_mm": 8.5,
+  "cross_speed": 0.216,
+  "closest_mm": 8.4,
+  "closest_speed": 0.217,
+  "shortfall_mm": null,
+  "roll_4s": 0.338,
+  "rest_dist": 0.286,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 60.0,
+  "ball_receiver_contact": [
+   2.14,
+   0.05
+  ],
+  "enter_50": [
+   1.16,
+   0.223
+  ],
+  "enter_75": [
+   1.06,
+   0.226
+  ],
+  "enter_100": [
+   0.94,
+   0.23
+  ],
+  "enter_150": [
+   0.74,
+   0.236
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 20,
+  "kicker": "d0",
+  "true_sep": 1.162,
+  "lat": 0.298,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.3,
+  "peak_ball_fwd": 0.378,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.22,
+  "target_dist": 0.676,
+  "crossed": true,
+  "cross_t": 3.66,
+  "cross_lat_mm": -3.7,
+  "cross_speed": 0.129,
+  "closest_mm": 3.7,
+  "closest_speed": 0.13,
+  "shortfall_mm": null,
+  "roll_4s": 0.723,
+  "rest_dist": 0.825,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 163.4,
+  "ball_receiver_contact": [
+   4.86,
+   0.062
+  ],
+  "enter_50": [
+   3.28,
+   0.14
+  ],
+  "enter_75": [
+   3.1,
+   0.146
+  ],
+  "enter_100": [
+   2.94,
+   0.151
+  ],
+  "enter_150": [
+   2.62,
+   0.16
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 21,
+  "kicker": "d1",
+  "true_sep": 0.907,
+  "lat": 0.215,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -3.1,
+  "peak_ball_fwd": 0.363,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.18,
+  "target_dist": 0.417,
+  "crossed": true,
+  "cross_t": 2.16,
+  "cross_lat_mm": 3.7,
+  "cross_speed": 0.159,
+  "closest_mm": 3.9,
+  "closest_speed": 0.159,
+  "shortfall_mm": null,
+  "roll_4s": 0.555,
+  "rest_dist": 0.547,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 137.6,
+  "ball_receiver_contact": [
+   3.12,
+   0.094
+  ],
+  "enter_50": [
+   1.86,
+   0.168
+  ],
+  "enter_75": [
+   1.72,
+   0.172
+  ],
+  "enter_100": [
+   1.56,
+   0.177
+  ],
+  "enter_150": [
+   1.3,
+   0.184
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 22,
+  "kicker": "d0",
+  "true_sep": 1.018,
+  "lat": 0.042,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.8,
+  "peak_ball_fwd": 0.392,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.44,
+  "target_dist": 0.538,
+  "crossed": true,
+  "cross_t": 2.54,
+  "cross_lat_mm": 24.3,
+  "cross_speed": 0.173,
+  "closest_mm": 24.1,
+  "closest_speed": 0.173,
+  "shortfall_mm": null,
+  "roll_4s": 0.653,
+  "rest_dist": 0.632,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 96.4,
+  "ball_receiver_contact": [
+   3.38,
+   0.052
+  ],
+  "enter_50": [
+   2.28,
+   0.18
+  ],
+  "enter_75": [
+   2.14,
+   0.185
+  ],
+  "enter_100": [
+   2.0,
+   0.189
+  ],
+  "enter_150": [
+   1.72,
+   0.197
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 23,
+  "kicker": "d1",
+  "true_sep": 1.089,
+  "lat": -0.13,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.6,
+  "peak_ball_fwd": 0.37,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.24,
+  "target_dist": 0.567,
+  "crossed": true,
+  "cross_t": 2.98,
+  "cross_lat_mm": -5.6,
+  "cross_speed": 0.144,
+  "closest_mm": 5.7,
+  "closest_speed": 0.144,
+  "shortfall_mm": null,
+  "roll_4s": 0.702,
+  "rest_dist": 0.71,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 142.9,
+  "ball_receiver_contact": [
+   4.1,
+   0.068
+  ],
+  "enter_50": [
+   2.66,
+   0.154
+  ],
+  "enter_75": [
+   2.5,
+   0.158
+  ],
+  "enter_100": [
+   2.34,
+   0.163
+  ],
+  "enter_150": [
+   2.04,
+   0.172
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 24,
+  "kicker": "d0",
+  "true_sep": 0.881,
+  "lat": -0.211,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -9.6,
+  "peak_ball_fwd": 0.38,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.72,
+  "target_dist": 0.391,
+  "crossed": true,
+  "cross_t": 1.88,
+  "cross_lat_mm": -18.2,
+  "cross_speed": 0.178,
+  "closest_mm": 18.1,
+  "closest_speed": 0.179,
+  "shortfall_mm": null,
+  "roll_4s": 0.54,
+  "rest_dist": 0.543,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 185.4,
+  "ball_receiver_contact": [
+   2.76,
+   0.112
+  ],
+  "enter_50": [
+   1.62,
+   0.186
+  ],
+  "enter_75": [
+   1.48,
+   0.19
+  ],
+  "enter_100": [
+   1.34,
+   0.194
+  ],
+  "enter_150": [
+   1.08,
+   0.202
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 25,
+  "kicker": "d1",
+  "true_sep": 1.079,
+  "lat": 0.045,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.3,
+  "peak_ball_fwd": 0.366,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.84,
+  "target_dist": 0.589,
+  "crossed": true,
+  "cross_t": 3.3,
+  "cross_lat_mm": 14.0,
+  "cross_speed": 0.128,
+  "closest_mm": 14.0,
+  "closest_speed": 0.128,
+  "shortfall_mm": null,
+  "roll_4s": 0.675,
+  "rest_dist": 0.734,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 144.6,
+  "ball_receiver_contact": [
+   4.68,
+   0.055
+  ],
+  "enter_50": [
+   2.94,
+   0.139
+  ],
+  "enter_75": [
+   2.76,
+   0.144
+  ],
+  "enter_100": [
+   2.58,
+   0.149
+  ],
+  "enter_150": [
+   2.26,
+   0.159
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 26,
+  "kicker": "d0",
+  "true_sep": 0.885,
+  "lat": -0.259,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.0,
+  "peak_ball_fwd": 0.364,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.32,
+  "target_dist": 0.369,
+  "crossed": true,
+  "cross_t": 1.82,
+  "cross_lat_mm": -6.8,
+  "cross_speed": 0.172,
+  "closest_mm": 6.8,
+  "closest_speed": 0.172,
+  "shortfall_mm": null,
+  "roll_4s": 0.473,
+  "rest_dist": 0.468,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 99.6,
+  "ball_receiver_contact": [
+   2.7,
+   0.046
+  ],
+  "enter_50": [
+   1.54,
+   0.181
+  ],
+  "enter_75": [
+   1.4,
+   0.185
+  ],
+  "enter_100": [
+   1.28,
+   0.189
+  ],
+  "enter_150": [
+   1.02,
+   0.196
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 27,
+  "kicker": "d1",
+  "true_sep": 1.015,
+  "lat": -0.115,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -3.5,
+  "peak_ball_fwd": 0.38,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.08,
+  "target_dist": 0.489,
+  "crossed": true,
+  "cross_t": 2.4,
+  "cross_lat_mm": -27.1,
+  "cross_speed": 0.166,
+  "closest_mm": 26.9,
+  "closest_speed": 0.167,
+  "shortfall_mm": null,
+  "roll_4s": 0.61,
+  "rest_dist": 0.589,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 106.8,
+  "ball_receiver_contact": [
+   3.36,
+   0.028
+  ],
+  "enter_50": [
+   2.14,
+   0.174
+  ],
+  "enter_75": [
+   1.98,
+   0.179
+  ],
+  "enter_100": [
+   1.84,
+   0.183
+  ],
+  "enter_150": [
+   1.56,
+   0.192
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 28,
+  "kicker": "d0",
+  "true_sep": 1.178,
+  "lat": 0.137,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.2,
+  "peak_ball_fwd": 0.388,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.78,
+  "target_dist": 0.676,
+  "crossed": true,
+  "cross_t": 3.68,
+  "cross_lat_mm": 2.7,
+  "cross_speed": 0.127,
+  "closest_mm": 2.9,
+  "closest_speed": 0.128,
+  "shortfall_mm": null,
+  "roll_4s": 0.719,
+  "rest_dist": 0.811,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 139.7,
+  "ball_receiver_contact": [
+   4.94,
+   0.076
+  ],
+  "enter_50": [
+   3.3,
+   0.139
+  ],
+  "enter_75": [
+   3.12,
+   0.144
+  ],
+  "enter_100": [
+   2.96,
+   0.149
+  ],
+  "enter_150": [
+   2.64,
+   0.158
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.0,
+  "ep": 29,
+  "kicker": "d1",
+  "true_sep": 1.036,
+  "lat": 0.029,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.8,
+  "peak_ball_fwd": 0.368,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.8,
+  "target_dist": 0.57,
+  "crossed": true,
+  "cross_t": 3.2,
+  "cross_lat_mm": 17.4,
+  "cross_speed": 0.128,
+  "closest_mm": 17.4,
+  "closest_speed": 0.129,
+  "shortfall_mm": null,
+  "roll_4s": 0.667,
+  "rest_dist": 0.709,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 138.5,
+  "ball_receiver_contact": [
+   4.5,
+   0.035
+  ],
+  "enter_50": [
+   2.84,
+   0.139
+  ],
+  "enter_75": [
+   2.66,
+   0.145
+  ],
+  "enter_100": [
+   2.5,
+   0.149
+  ],
+  "enter_150": [
+   2.16,
+   0.16
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 0,
+  "kicker": "d0",
+  "true_sep": 1.493,
+  "lat": 0.052,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -2.0,
+  "peak_ball_fwd": 0.381,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.42,
+  "target_dist": 1.012,
+  "crossed": true,
+  "cross_t": 7.44,
+  "cross_lat_mm": -35.0,
+  "cross_speed": 0.024,
+  "closest_mm": 35.0,
+  "closest_speed": 0.026,
+  "shortfall_mm": null,
+  "roll_4s": 0.755,
+  "rest_dist": 1.026,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 37.8,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   6.5,
+   0.052
+  ],
+  "enter_75": [
+   5.98,
+   0.068
+  ],
+  "enter_100": [
+   5.62,
+   0.079
+  ],
+  "enter_150": [
+   5.02,
+   0.097
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 1,
+  "kicker": "d1",
+  "true_sep": 1.52,
+  "lat": -0.245,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.5,
+  "peak_ball_fwd": 0.391,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.92,
+  "target_dist": 1.024,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 123.2,
+  "closest_speed": 0.005,
+  "shortfall_mm": 122.9,
+  "roll_4s": 0.694,
+  "rest_dist": 0.901,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 123.2,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": [
+   6.46,
+   0.038
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 2,
+  "kicker": "d0",
+  "true_sep": 1.328,
+  "lat": -0.255,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.3,
+  "peak_ball_fwd": 0.382,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.72,
+  "target_dist": 0.795,
+  "crossed": true,
+  "cross_t": 4.66,
+  "cross_lat_mm": -18.2,
+  "cross_speed": 0.1,
+  "closest_mm": 18.2,
+  "closest_speed": 0.101,
+  "shortfall_mm": null,
+  "roll_4s": 0.727,
+  "rest_dist": 0.917,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 125.1,
+  "ball_receiver_contact": [
+   6.34,
+   0.016
+  ],
+  "enter_50": [
+   4.22,
+   0.113
+  ],
+  "enter_75": [
+   3.98,
+   0.121
+  ],
+  "enter_100": [
+   3.78,
+   0.127
+  ],
+  "enter_150": [
+   3.4,
+   0.138
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 3,
+  "kicker": "d1",
+  "true_sep": 1.406,
+  "lat": 0.152,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 3.5,
+  "peak_ball_fwd": 0.377,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.8,
+  "target_dist": 0.914,
+  "crossed": true,
+  "cross_t": 5.88,
+  "cross_lat_mm": 56.8,
+  "cross_speed": 0.067,
+  "closest_mm": 56.6,
+  "closest_speed": 0.07,
+  "shortfall_mm": null,
+  "roll_4s": 0.74,
+  "rest_dist": 0.996,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 100.9,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   5.2,
+   0.088
+  ],
+  "enter_100": [
+   4.84,
+   0.098
+  ],
+  "enter_150": [
+   4.3,
+   0.114
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 4,
+  "kicker": "d0",
+  "true_sep": 1.341,
+  "lat": -0.193,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.5,
+  "peak_ball_fwd": 0.393,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.24,
+  "target_dist": 0.818,
+  "crossed": true,
+  "cross_t": 4.86,
+  "cross_lat_mm": 7.8,
+  "cross_speed": 0.094,
+  "closest_mm": 7.8,
+  "closest_speed": 0.095,
+  "shortfall_mm": null,
+  "roll_4s": 0.73,
+  "rest_dist": 0.948,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 130.6,
+  "ball_receiver_contact": [
+   6.88,
+   0.021
+  ],
+  "enter_50": [
+   4.38,
+   0.109
+  ],
+  "enter_75": [
+   4.14,
+   0.116
+  ],
+  "enter_100": [
+   3.94,
+   0.122
+  ],
+  "enter_150": [
+   3.54,
+   0.134
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 5,
+  "kicker": "d1",
+  "true_sep": 1.329,
+  "lat": 0.101,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.8,
+  "peak_ball_fwd": 0.393,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 12.18,
+  "target_dist": 0.854,
+  "crossed": true,
+  "cross_t": 5.08,
+  "cross_lat_mm": 27.2,
+  "cross_speed": 0.091,
+  "closest_mm": 27.1,
+  "closest_speed": 0.092,
+  "shortfall_mm": null,
+  "roll_4s": 0.742,
+  "rest_dist": 0.987,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 135.4,
+  "ball_receiver_contact": [
+   7.66,
+   0.012
+  ],
+  "enter_50": [
+   4.64,
+   0.104
+  ],
+  "enter_75": [
+   4.38,
+   0.112
+  ],
+  "enter_100": [
+   4.16,
+   0.119
+  ],
+  "enter_150": [
+   3.74,
+   0.131
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 6,
+  "kicker": "d0",
+  "true_sep": 1.521,
+  "lat": 0.0,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.3,
+  "peak_ball_fwd": 0.38,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.14,
+  "target_dist": 0.997,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 42.7,
+  "closest_speed": 0.005,
+  "shortfall_mm": 16.5,
+  "roll_4s": 0.733,
+  "rest_dist": 0.981,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 42.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   7.18,
+   0.027
+  ],
+  "enter_75": [
+   6.34,
+   0.052
+  ],
+  "enter_100": [
+   5.86,
+   0.066
+  ],
+  "enter_150": [
+   5.16,
+   0.087
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 7,
+  "kicker": "d1",
+  "true_sep": 1.422,
+  "lat": 0.044,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 3.7,
+  "peak_ball_fwd": 0.375,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.82,
+  "target_dist": 0.895,
+  "crossed": true,
+  "cross_t": 6.76,
+  "cross_lat_mm": 59.4,
+  "cross_speed": 0.031,
+  "closest_mm": 59.3,
+  "closest_speed": 0.035,
+  "shortfall_mm": null,
+  "roll_4s": 0.7,
+  "rest_dist": 0.916,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 63.8,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   5.7,
+   0.063
+  ],
+  "enter_100": [
+   5.2,
+   0.078
+  ],
+  "enter_150": [
+   4.54,
+   0.097
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 8,
+  "kicker": "d0",
+  "true_sep": 1.311,
+  "lat": 0.163,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.1,
+  "peak_ball_fwd": 0.403,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.52,
+  "target_dist": 0.832,
+  "crossed": true,
+  "cross_t": 4.56,
+  "cross_lat_mm": 1.6,
+  "cross_speed": 0.113,
+  "closest_mm": 1.6,
+  "closest_speed": 0.113,
+  "shortfall_mm": null,
+  "roll_4s": 0.767,
+  "rest_dist": 0.969,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 141.0,
+  "ball_receiver_contact": [
+   6.08,
+   0.052
+  ],
+  "enter_50": [
+   4.14,
+   0.125
+  ],
+  "enter_75": [
+   3.96,
+   0.131
+  ],
+  "enter_100": [
+   3.76,
+   0.137
+  ],
+  "enter_150": [
+   3.42,
+   0.147
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 9,
+  "kicker": "d1",
+  "true_sep": 1.657,
+  "lat": -0.269,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 4.0,
+  "peak_ball_fwd": 0.399,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.92,
+  "target_dist": 1.163,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 110.1,
+  "closest_speed": 0.005,
+  "shortfall_mm": 78.2,
+  "roll_4s": 0.786,
+  "rest_dist": 1.088,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 110.1,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": [
+   6.68,
+   0.054
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 10,
+  "kicker": "d0",
+  "true_sep": 1.512,
+  "lat": -0.047,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.6,
+  "peak_ball_fwd": 0.391,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.68,
+  "target_dist": 0.985,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 76.2,
+  "closest_speed": 0.005,
+  "shortfall_mm": 71.4,
+  "roll_4s": 0.7,
+  "rest_dist": 0.914,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 76.2,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": [
+   6.58,
+   0.036
+  ],
+  "enter_150": [
+   5.56,
+   0.066
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 11,
+  "kicker": "d1",
+  "true_sep": 1.375,
+  "lat": 0.168,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.0,
+  "peak_ball_fwd": 0.37,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.7,
+  "target_dist": 0.872,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 9.1,
+  "closest_speed": 0.005,
+  "shortfall_mm": 9.1,
+  "roll_4s": 0.673,
+  "rest_dist": 0.863,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 9.1,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.98,
+   0.047
+  ],
+  "enter_75": [
+   5.52,
+   0.061
+  ],
+  "enter_100": [
+   5.14,
+   0.072
+  ],
+  "enter_150": [
+   4.52,
+   0.091
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 12,
+  "kicker": "d0",
+  "true_sep": 1.681,
+  "lat": -0.082,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -3.4,
+  "peak_ball_fwd": 0.394,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.14,
+  "target_dist": 1.16,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 123.0,
+  "closest_speed": 0.005,
+  "shortfall_mm": 106.1,
+  "roll_4s": 0.769,
+  "rest_dist": 1.056,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 123.0,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": null,
+  "enter_150": [
+   7.02,
+   0.041
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 13,
+  "kicker": "d1",
+  "true_sep": 1.367,
+  "lat": 0.25,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.7,
+  "peak_ball_fwd": 0.393,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.94,
+  "target_dist": 0.876,
+  "crossed": true,
+  "cross_t": 4.44,
+  "cross_lat_mm": 41.4,
+  "cross_speed": 0.13,
+  "closest_mm": 41.3,
+  "closest_speed": 0.131,
+  "shortfall_mm": null,
+  "roll_4s": 0.82,
+  "rest_dist": 0.993,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 125.9,
+  "ball_receiver_contact": [
+   5.52,
+   0.061
+  ],
+  "enter_50": [
+   4.22,
+   0.137
+  ],
+  "enter_75": [
+   3.98,
+   0.144
+  ],
+  "enter_100": [
+   3.78,
+   0.15
+  ],
+  "enter_150": [
+   3.44,
+   0.16
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 14,
+  "kicker": "d0",
+  "true_sep": 1.622,
+  "lat": -0.033,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.4,
+  "peak_ball_fwd": 0.4,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.9,
+  "target_dist": 1.114,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 52.0,
+  "closest_speed": 0.005,
+  "shortfall_mm": 44.5,
+  "roll_4s": 0.777,
+  "rest_dist": 1.07,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 52.0,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   7.2,
+   0.037
+  ],
+  "enter_100": [
+   6.62,
+   0.054
+  ],
+  "enter_150": [
+   5.84,
+   0.077
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 15,
+  "kicker": "d1",
+  "true_sep": 1.314,
+  "lat": 0.137,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.8,
+  "peak_ball_fwd": 0.384,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.24,
+  "target_dist": 0.81,
+  "crossed": true,
+  "cross_t": 4.4,
+  "cross_lat_mm": -25.2,
+  "cross_speed": 0.117,
+  "closest_mm": 25.2,
+  "closest_speed": 0.117,
+  "shortfall_mm": null,
+  "roll_4s": 0.764,
+  "rest_dist": 0.933,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 127.2,
+  "ball_receiver_contact": [
+   5.72,
+   0.047
+  ],
+  "enter_50": [
+   4.04,
+   0.128
+  ],
+  "enter_75": [
+   3.84,
+   0.134
+  ],
+  "enter_100": [
+   3.64,
+   0.14
+  ],
+  "enter_150": [
+   3.3,
+   0.15
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 16,
+  "kicker": "d0",
+  "true_sep": 1.664,
+  "lat": -0.231,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.2,
+  "peak_ball_fwd": 0.399,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.6,
+  "target_dist": 1.155,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 88.6,
+  "closest_speed": 0.005,
+  "shortfall_mm": 78.1,
+  "roll_4s": 0.781,
+  "rest_dist": 1.078,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 88.6,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": [
+   7.66,
+   0.024
+  ],
+  "enter_150": [
+   6.4,
+   0.061
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 17,
+  "kicker": "d1",
+  "true_sep": 1.36,
+  "lat": 0.028,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.5,
+  "peak_ball_fwd": 0.399,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.42,
+  "target_dist": 0.87,
+  "crossed": true,
+  "cross_t": 5.34,
+  "cross_lat_mm": -7.3,
+  "cross_speed": 0.082,
+  "closest_mm": 7.3,
+  "closest_speed": 0.082,
+  "shortfall_mm": null,
+  "roll_4s": 0.737,
+  "rest_dist": 0.986,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 115.6,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   4.8,
+   0.098
+  ],
+  "enter_75": [
+   4.56,
+   0.105
+  ],
+  "enter_100": [
+   4.32,
+   0.112
+  ],
+  "enter_150": [
+   3.9,
+   0.125
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 18,
+  "kicker": "d0",
+  "true_sep": 1.41,
+  "lat": -0.178,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 3.2,
+  "peak_ball_fwd": 0.399,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 12.0,
+  "target_dist": 0.885,
+  "crossed": true,
+  "cross_t": 5.12,
+  "cross_lat_mm": 50.2,
+  "cross_speed": 0.096,
+  "closest_mm": 50.0,
+  "closest_speed": 0.097,
+  "shortfall_mm": null,
+  "roll_4s": 0.764,
+  "rest_dist": 1.036,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 161.0,
+  "ball_receiver_contact": [
+   7.84,
+   0.005
+  ],
+  "enter_50": null,
+  "enter_75": [
+   4.56,
+   0.112
+  ],
+  "enter_100": [
+   4.3,
+   0.12
+  ],
+  "enter_150": [
+   3.86,
+   0.133
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 19,
+  "kicker": "d1",
+  "true_sep": 1.592,
+  "lat": 0.137,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.9,
+  "peak_ball_fwd": 0.386,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.82,
+  "target_dist": 1.081,
+  "crossed": true,
+  "cross_t": 6.3,
+  "cross_lat_mm": 55.1,
+  "cross_speed": 0.077,
+  "closest_mm": 54.9,
+  "closest_speed": 0.079,
+  "shortfall_mm": null,
+  "roll_4s": 0.83,
+  "rest_dist": 1.188,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 120.8,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": [
+   5.68,
+   0.096
+  ],
+  "enter_100": [
+   5.36,
+   0.105
+  ],
+  "enter_150": [
+   4.86,
+   0.12
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 20,
+  "kicker": "d0",
+  "true_sep": 1.516,
+  "lat": -0.148,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.5,
+  "peak_ball_fwd": 0.387,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.9,
+  "target_dist": 1.019,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 22.8,
+  "closest_speed": 0.005,
+  "shortfall_mm": 20.7,
+  "roll_4s": 0.742,
+  "rest_dist": 0.998,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 22.8,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   6.84,
+   0.039
+  ],
+  "enter_75": [
+   6.3,
+   0.055
+  ],
+  "enter_100": [
+   5.9,
+   0.067
+  ],
+  "enter_150": [
+   5.24,
+   0.087
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 21,
+  "kicker": "d1",
+  "true_sep": 1.424,
+  "lat": 0.279,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.8,
+  "peak_ball_fwd": 0.398,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 9.62,
+  "target_dist": 0.927,
+  "crossed": true,
+  "cross_t": 5.96,
+  "cross_lat_mm": 13.6,
+  "cross_speed": 0.065,
+  "closest_mm": 13.6,
+  "closest_speed": 0.066,
+  "shortfall_mm": null,
+  "roll_4s": 0.745,
+  "rest_dist": 1.002,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 76.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.32,
+   0.085
+  ],
+  "enter_75": [
+   5.02,
+   0.093
+  ],
+  "enter_100": [
+   4.76,
+   0.101
+  ],
+  "enter_150": [
+   4.3,
+   0.115
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 22,
+  "kicker": "d0",
+  "true_sep": 1.401,
+  "lat": 0.235,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -2.5,
+  "peak_ball_fwd": 0.371,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 12.04,
+  "target_dist": 0.873,
+  "crossed": true,
+  "cross_t": 6.18,
+  "cross_lat_mm": -38.5,
+  "cross_speed": 0.048,
+  "closest_mm": 38.4,
+  "closest_speed": 0.05,
+  "shortfall_mm": null,
+  "roll_4s": 0.701,
+  "rest_dist": 0.917,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 59.0,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.58,
+   0.066
+  ],
+  "enter_75": [
+   5.14,
+   0.079
+  ],
+  "enter_100": [
+   4.82,
+   0.089
+  ],
+  "enter_150": [
+   4.28,
+   0.105
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 23,
+  "kicker": "d1",
+  "true_sep": 1.353,
+  "lat": 0.025,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -2.0,
+  "peak_ball_fwd": 0.376,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.02,
+  "target_dist": 0.873,
+  "crossed": true,
+  "cross_t": 6.04,
+  "cross_lat_mm": -29.6,
+  "cross_speed": 0.053,
+  "closest_mm": 29.6,
+  "closest_speed": 0.054,
+  "shortfall_mm": null,
+  "roll_4s": 0.705,
+  "rest_dist": 0.924,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 59.8,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.4,
+   0.072
+  ],
+  "enter_75": [
+   5.02,
+   0.084
+  ],
+  "enter_100": [
+   4.72,
+   0.093
+  ],
+  "enter_150": [
+   4.22,
+   0.108
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 24,
+  "kicker": "d0",
+  "true_sep": 1.493,
+  "lat": -0.231,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 1.6,
+  "peak_ball_fwd": 0.378,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.94,
+  "target_dist": 1.006,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 32.7,
+  "closest_speed": 0.005,
+  "shortfall_mm": 16.8,
+  "roll_4s": 0.737,
+  "rest_dist": 0.989,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 32.7,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   6.9,
+   0.036
+  ],
+  "enter_75": [
+   6.28,
+   0.054
+  ],
+  "enter_100": [
+   5.84,
+   0.068
+  ],
+  "enter_150": [
+   5.18,
+   0.087
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 25,
+  "kicker": "d1",
+  "true_sep": 1.644,
+  "lat": -0.175,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 2.0,
+  "peak_ball_fwd": 0.4,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.8,
+  "target_dist": 1.128,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 82.1,
+  "closest_speed": 0.005,
+  "shortfall_mm": 72.9,
+  "roll_4s": 0.77,
+  "rest_dist": 1.056,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 82.1,
+  "ball_receiver_contact": null,
+  "enter_50": null,
+  "enter_75": null,
+  "enter_100": [
+   7.32,
+   0.031
+  ],
+  "enter_150": [
+   6.22,
+   0.064
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 26,
+  "kicker": "d0",
+  "true_sep": 1.443,
+  "lat": 0.163,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.3,
+  "peak_ball_fwd": 0.373,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.9,
+  "target_dist": 0.918,
+  "crossed": true,
+  "cross_t": 6.92,
+  "cross_lat_mm": -4.5,
+  "cross_speed": 0.029,
+  "closest_mm": 4.5,
+  "closest_speed": 0.029,
+  "shortfall_mm": null,
+  "roll_4s": 0.71,
+  "rest_dist": 0.935,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 17.6,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   5.82,
+   0.061
+  ],
+  "enter_75": [
+   5.44,
+   0.073
+  ],
+  "enter_100": [
+   5.12,
+   0.082
+  ],
+  "enter_150": [
+   4.58,
+   0.098
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 27,
+  "kicker": "d1",
+  "true_sep": 1.414,
+  "lat": -0.021,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": 0.8,
+  "peak_ball_fwd": 0.396,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 11.08,
+  "target_dist": 0.923,
+  "crossed": true,
+  "cross_t": 5.1,
+  "cross_lat_mm": 13.3,
+  "cross_speed": 0.104,
+  "closest_mm": 13.3,
+  "closest_speed": 0.104,
+  "shortfall_mm": null,
+  "roll_4s": 0.795,
+  "rest_dist": 1.076,
+  "rest_speed": 0.004,
+  "rest_to_target_mm": 153.5,
+  "ball_receiver_contact": [
+   7.22,
+   0.004
+  ],
+  "enter_50": [
+   4.66,
+   0.117
+  ],
+  "enter_75": [
+   4.46,
+   0.123
+  ],
+  "enter_100": [
+   4.26,
+   0.129
+  ],
+  "enter_150": [
+   3.88,
+   0.14
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 28,
+  "kicker": "d0",
+  "true_sep": 1.516,
+  "lat": 0.042,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -1.1,
+  "peak_ball_fwd": 0.395,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 10.88,
+  "target_dist": 1.037,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 42.1,
+  "closest_speed": 0.005,
+  "shortfall_mm": 37.4,
+  "roll_4s": 0.743,
+  "rest_dist": 0.999,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 42.1,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   7.54,
+   0.018
+  ],
+  "enter_75": [
+   6.68,
+   0.044
+  ],
+  "enter_100": [
+   6.18,
+   0.058
+  ],
+  "enter_150": [
+   5.46,
+   0.08
+  ]
+ },
+ {
+  "row": "b",
+  "D": 1.5,
+  "ep": 29,
+  "kicker": "d1",
+  "true_sep": 1.429,
+  "lat": 0.03,
+  "mission_state": "DONE",
+  "falls": {
+   "d0": null,
+   "d1": null
+  },
+  "duck_duck_contact_ticks": 0,
+  "kick_dir_err_deg": -0.8,
+  "peak_ball_fwd": 0.367,
+  "approach_mode": "precision",
+  "kicked": true,
+  "t_strike": 12.0,
+  "target_dist": 0.901,
+  "crossed": false,
+  "cross_t": null,
+  "cross_lat_mm": null,
+  "cross_speed": null,
+  "closest_mm": 14.4,
+  "closest_speed": 0.005,
+  "shortfall_mm": 7.8,
+  "roll_4s": 0.688,
+  "rest_dist": 0.893,
+  "rest_speed": 0.005,
+  "rest_to_target_mm": 14.4,
+  "ball_receiver_contact": null,
+  "enter_50": [
+   6.12,
+   0.047
+  ],
+  "enter_75": [
+   5.66,
+   0.061
+  ],
+  "enter_100": [
+   5.28,
+   0.072
+  ],
+  "enter_150": [
+   4.66,
+   0.091
+  ]
+ }
+]

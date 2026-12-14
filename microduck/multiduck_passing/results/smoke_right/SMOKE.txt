@@ -1,0 +1,59 @@
+Rung 8 Stage 1 a-b SMOKE (unscored): two clones, frozen stack (VelStand 4250, PrecisionStep v2, BallKick v3 right --calib v3), GT, ball drag 0.03 m/s^2, CPU MuJoCo + BAM
+  30 episodes per row/distance; provisional target 0.2 m in front of the receiver; ball 0.3 m in front of the kicker; randomized sep +-0.2, lateral +-0.3 m, heading +-20 deg; first kicker alternates
+
+row a (receiver parked far: static target), D 1.0 m (true sep median 1.00, target 0.50 m from the ball), n=30
+  kicked 30/30; mission states {'DONE': 30}
+  reached the target line 30/30; stopped short 0 (shortfall median nan mm)
+  at the target line: |lateral error| median 18 mm, p90 39 mm, max 51 mm; speed median 0.160, p90 0.196, max 0.211 m/s; time after strike median 2.5 s
+  closest approach to target: median 18 mm (speed there median 0.161 m/s); kick direction error median 2.2 deg; peak ball speed median 0.387 m/s
+  roll at 4 s median 0.73 m; rest distance median 0.97 m
+  zone r=50 mm around the target: entered 28/30; entry speed median 0.171, max 0.217 m/s; <=0.15 5, <=0.20 23, <=0.25 28
+  zone r=75 mm around the target: entered 30/30; entry speed median 0.173, max 0.221 m/s; <=0.15 5, <=0.20 25, <=0.25 30
+  zone r=100 mm around the target: entered 30/30; entry speed median 0.177, max 0.224 m/s; <=0.15 3, <=0.20 25, <=0.25 30
+  zone r=150 mm around the target: entered 30/30; entry speed median 0.186, max 0.231 m/s; <=0.15 2, <=0.20 19, <=0.25 30
+  ball at rest: distance to target median 433 mm, p90 646 mm
+  ball touched the receiver 0/30
+  falls: kicker 0, receiver 0; duck-duck contact episodes 0; first kicker d0/d1 15/15
+
+row a (receiver parked far: static target), D 1.5 m (true sep median 1.52, target 1.01 m from the ball), n=30
+  kicked 30/30; mission states {'DONE': 30}
+  reached the target line 13/30; stopped short 17 (shortfall median 118 mm)
+  at the target line: |lateral error| median 24 mm, p90 42 mm, max 45 mm; speed median 0.071, p90 0.123, max 0.133 m/s; time after strike median 5.8 s
+  closest approach to target: median 53 mm (speed there median 0.005 m/s); kick direction error median 1.2 deg; peak ball speed median 0.383 m/s
+  roll at 4 s median 0.73 m; rest distance median 0.98 m
+  zone r=50 mm around the target: entered 14/30; entry speed median 0.081, max 0.143 m/s; <=0.15 14, <=0.20 14, <=0.25 14
+  zone r=75 mm around the target: entered 17/30; entry speed median 0.085, max 0.148 m/s; <=0.15 17, <=0.20 17, <=0.25 17
+  zone r=100 mm around the target: entered 20/30; entry speed median 0.089, max 0.153 m/s; <=0.15 19, <=0.20 20, <=0.25 20
+  zone r=150 mm around the target: entered 25/30; entry speed median 0.097, max 0.163 m/s; <=0.15 22, <=0.20 25, <=0.25 25
+  ball at rest: distance to target median 109 mm, p90 256 mm
+  ball touched the receiver 0/30
+  falls: kicker 0, receiver 0; duck-duck contact episodes 0; first kicker d0/d1 15/15
+
+row b (stationary receiver), D 1.0 m (true sep median 0.99, target 0.47 m from the ball), n=30
+  kicked 30/30; mission states {'DONE': 29, 'SETTLE': 1}
+  reached the target line 30/30; stopped short 0 (shortfall median nan mm)
+  at the target line: |lateral error| median 10 mm, p90 25 mm, max 42 mm; speed median 0.164, p90 0.201, max 0.216 m/s; time after strike median 2.4 s
+  closest approach to target: median 10 mm (speed there median 0.164 m/s); kick direction error median 1.8 deg; peak ball speed median 0.378 m/s
+  roll at 4 s median 0.59 m; rest distance median 0.58 m
+  zone r=50 mm around the target: entered 30/30; entry speed median 0.171, max 0.223 m/s; <=0.15 7, <=0.20 24, <=0.25 30
+  zone r=75 mm around the target: entered 30/30; entry speed median 0.176, max 0.226 m/s; <=0.15 7, <=0.20 23, <=0.25 30
+  zone r=100 mm around the target: entered 30/30; entry speed median 0.180, max 0.230 m/s; <=0.15 5, <=0.20 23, <=0.25 30
+  zone r=150 mm around the target: entered 30/30; entry speed median 0.189, max 0.236 m/s; <=0.15 0, <=0.20 19, <=0.25 30
+  ball at rest: distance to target median 136 mm, p90 159 mm
+  ball touched the receiver 30/30 (ball speed at touch median 0.057 m/s)
+  falls: kicker 0, receiver 0; duck-duck contact episodes 0; first kicker d0/d1 15/15
+
+row b (stationary receiver), D 1.5 m (true sep median 1.43, target 0.92 m from the ball), n=30
+  kicked 30/30; mission states {'DONE': 30}
+  reached the target line 17/30; stopped short 13 (shortfall median 44 mm)
+  at the target line: |lateral error| median 27 mm, p90 56 mm, max 59 mm; speed median 0.082, p90 0.115, max 0.130 m/s; time after strike median 5.3 s
+  closest approach to target: median 37 mm (speed there median 0.032 m/s); kick direction error median 1.7 deg; peak ball speed median 0.391 m/s
+  roll at 4 s median 0.74 m; rest distance median 0.99 m
+  zone r=50 mm around the target: entered 19/30; entry speed median 0.072, max 0.137 m/s; <=0.15 19, <=0.20 19, <=0.25 19
+  zone r=75 mm around the target: entered 24/30; entry speed median 0.086, max 0.144 m/s; <=0.15 24, <=0.20 24, <=0.25 24
+  zone r=100 mm around the target: entered 27/30; entry speed median 0.089, max 0.150 m/s; <=0.15 27, <=0.20 27, <=0.25 27
+  zone r=150 mm around the target: entered 30/30; entry speed median 0.098, max 0.160 m/s; <=0.15 29, <=0.20 30, <=0.25 30
+  ball at rest: distance to target median 85 mm, p90 136 mm
+  ball touched the receiver 8/30 (ball speed at touch median 0.019 m/s)
+  falls: kicker 0, receiver 0; duck-duck contact episodes 0; first kicker d0/d1 15/15
+

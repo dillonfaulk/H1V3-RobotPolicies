@@ -1,0 +1,25 @@
+Rung 8 Stage 1 SCORED chain battery, 1.5 m: two clones, frozen stack (VelStand 4250 + neck clip, PrecisionStep v2, BallKick v3 right --calib v3), GT, ball drag 0.03 m/s^2, CPU MuJoCo + BAM
+  zone r 75 mm around T (0.2 m in front of the receiver, <= 0.85 m from the ball, fixed at strike); cap 0.25 m/s at entry; clock 15 s from entry; episode cap 180 s; randomized sep +-0.2, lateral +-0.3 m, headings +-20 deg (29 s wall)
+  episode seeds 100..109 (supervisor developed on seeds 0-3, not scored)
+
+== 1.5 m battery: 10 episodes (first kicker d0/d1 5/5)
+  BAR (Dillon): a chain of 10 good alternating kicks (5 full round trips) in >= 3 of 10 episodes -> 1/10 episodes -> NOT MET
+  chain length in good kicks: median 4.0, distribution [0, 1, 1, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 6, 7, 7, 7, 7, 8, 8, 9, 10] (23 chains)
+  per-episode best chain: [5, 7, 7, 9, 8, 7, 10, 7, 8, 4]; success times (s): [144.7]
+  kicks: 133 attempted, 128 struck, 111 good arrivals -> per-kick good-arrival rate 111/128 of struck (87 %)
+  arrival: zone entered 111/128; entry speed median 0.107, max 0.178 m/s; entry after strike median 4.4 s
+  time per good pass (clock start -> zone entry): median 14.0 s; clock used to strike median 9.4 s, max 13.8 s
+  target from ball median 0.85 m; receiver step-up after strike median 0.32 m; receiver off its support spot at strike median 22 mm, max 32 mm; ball settle median 4.7 s
+  chain ends: {'bad_arrival:rest_outside_zone': 14, 'episode_cap': 8, 'SUCCESS': 1}
+  resets (teleports, each starts a new chain): 13
+  falls: d0 0, d1 0; duck-duck contact episodes 0 (ticks 0); both ducks commanded at once median 2.0 s/episode
+    ep 100 first d0: no 10-chain; chains [4, 2, 5] ends ['bad_arrival:rest_outside_zone', 'bad_arrival:rest_outside_zone', 'episode_cap']
+    ep 101 first d1: no 10-chain; chains [7, 5] ends ['bad_arrival:rest_outside_zone', 'episode_cap']
+    ep 102 first d0: no 10-chain; chains [1, 7, 3] ends ['bad_arrival:rest_outside_zone', 'bad_arrival:rest_outside_zone', 'episode_cap']
+    ep 103 first d1: no 10-chain; chains [9, 1] ends ['bad_arrival:rest_outside_zone', 'bad_arrival:rest_outside_zone']
+    ep 104 first d0: no 10-chain; chains [8, 0, 3] ends ['bad_arrival:rest_outside_zone', 'bad_arrival:rest_outside_zone', 'episode_cap']
+    ep 105 first d1: no 10-chain; chains [6, 7] ends ['bad_arrival:rest_outside_zone', 'episode_cap']
+    ep 106 first d0: SUCCESS at 145 s; chains [10] ends ['SUCCESS']
+    ep 107 first d1: no 10-chain; chains [4, 7] ends ['bad_arrival:rest_outside_zone', 'episode_cap']
+    ep 108 first d0: no 10-chain; chains [3, 8] ends ['bad_arrival:rest_outside_zone', 'episode_cap']
+    ep 109 first d1: no 10-chain; chains [4, 3, 4] ends ['bad_arrival:rest_outside_zone', 'bad_arrival:rest_outside_zone', 'episode_cap']

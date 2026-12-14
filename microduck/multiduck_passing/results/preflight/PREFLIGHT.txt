@@ -1,0 +1,72 @@
+Rung 8 Stage 0 preflight -- two exact clones (d0_, d1_) + one ball, 4 m field, CPU MuJoCo + BAM, frozen VelStand 4250
+== receipt
+  branch local/velstand-own-teachers @ 478702dc (fork 478702dc); uncommitted tracked files: 2
+  driver: 0, 595.112.07;1, 595.112.07
+  held NVIDIA packages: 19
+  MICRODUCK_NECK_CLIP=1 (infer_policy.NECK_CLIP_ENABLED=True)
+  velstand_4250            d41e767a8eaecbea  logs/rsl_rl/velstand/2026-11-22_19-47-54_headjamB/2026-11-22_19-47-54_headjamB_model_4250.onnx
+  PASS  policy present: velstand_4250
+  ballkick_v3_right_1875   4d0551c3d8bdc577  logs/rsl_rl/ball_kick_v3_right/2026-11-22_14-22-48_v3_right_ft/v3_right_ft_model_1875.onnx
+  PASS  policy present: ballkick_v3_right_1875
+  ballkick_v2_left_500     20fa0fdd0ec69db1  logs/rsl_rl/ball_kick_v2_left/2026-11-13_19-50-52_v2_left_chunk1/2026-11-13_19-50-52_v2_left_chunk1_model_500.onnx
+  PASS  policy present: ballkick_v2_left_500
+  precision_step_v2_2500   fc6325de062e79de  logs/rsl_rl/precision_step_v2/2026-11-13_16-23-21_v2_chunk1/2026-11-13_16-23-21_v2_chunk1_model_2500.onnx
+  PASS  policy present: precision_step_v2_2500
+  mujoco 3.10.0
+== clone identity (each clone vs the single-duck scene_field4 robot, compiled + BAM + training solver)
+  PASS  d0: element counts match single robot -- body 15/15 geom 140/140 jnt 15/15 dof 20/20 actuator 14/14 sensor 6/6
+  PASS  d0: 37 compiled parameter arrays identical
+  PASS  d0: actuator names = 'd0_' + single names, same order
+  PASS  d1: element counts match single robot -- body 15/15 geom 140/140 jnt 15/15 dof 20/20 actuator 14/14 sensor 6/6
+  PASS  d1: 37 compiled parameter arrays identical
+  PASS  d1: actuator names = 'd1_' + single names, same order
+  PASS  solver / physics options identical to the single-duck sim
+  PASS  per-body state objects distinct (policy, BAM, last action, delay buffer, twist, command) -- []
+  PASS  joint index sets disjoint -- d0 14..27, d1 35..48
+== observation isolation
+  PASS  perturb d0: d0's obs changes -- 4 entries (gyro+joint pos)
+  PASS  perturb d0: d1's obs bit-identical -- max diff 0
+  PASS  perturb d1: d1's obs changes -- 4 entries (gyro+joint pos)
+  PASS  perturb d1: d0's obs bit-identical -- max diff 0
+== action isolation (junk on one body must not reach the other; ducks 2.5 m apart, 2 s)
+   exact solver (30 iterations, zero tolerance): proves there is no coupling PATH (model, BAM, indices, policies)
+  PASS  physics path: junk BAM targets on d0 -> d1 unchanged (< 1e-12) -- max diff 4.9e-15
+  PASS  closed loop: junk policy actions on d0 -> d1 unchanged (< 1e-12) -- max diff 2.2e-16
+  PASS  physics path: junk BAM targets on d1 -> d0 unchanged (< 1e-12) -- max diff 1.7e-15
+  PASS  closed loop: junk policy actions on d1 -> d0 unchanged (< 1e-12) -- max diff 2.8e-16
+   harness solver (DuckSim: 10 iterations, early stop at tolerance): the shared solver's stopping point depends on
+   every body, so a neighbour changes the solver error of the other at tolerance level. Bar: < 0.01 rad / m
+   (a third of the 0.03 rad joint start noise the batteries add on purpose).
+  PASS  harness solver: junk on d0 -> d1 differs only at solver-tolerance level -- physics path 3.6e-04, closed loop 2.0e-03 (rad or m, max over 2 s)
+  PASS  harness solver: junk on d1 -> d0 differs only at solver-tolerance level -- physics path 3.6e-04, closed loop 2.0e-03 (rad or m, max over 2 s)
+== each clone reproduces the single-duck harness (same start, same commands; other duck 2.5 m away)
+  PASS  d0 vs single duck: stand 1 s, walk 0.2 m/s 1.5 s, turn 0.6 rad/s 1 s -- same trajectory (< 1e-6) -- max qpos diff 0.00e+00; walked 0.27 m
+  PASS  d1 vs single duck: stand 1 s, walk 0.2 m/s 1.5 s, turn 0.6 rad/s 1 s -- same trajectory (< 1e-6) -- max qpos diff 1.15e-11; walked 0.27 m
+== neck clip, per body (4250 trained with neck_pitch target clipped to [-1.5208, 0.9972] rad)
+  PASS  d0: neck target -3.0 clipped to -1.5208 -- got -1.5208
+  PASS  d0: d1's targets untouched
+  PASS  d1: neck target -3.0 clipped to -1.5208 -- got -1.5208
+  PASS  d1: d0's targets untouched
+== isolation, negative control (two worlds = two envs, same overlapping layout)
+  PASS  ball launched in env A moved there -- 229 mm
+  PASS  env B's ball did not move -- max 0.000 mm
+  PASS  every contact references its own env's geoms (separate MjData) -- 1360 contacts logged
+== contact, positive control (same world)
+  PASS  duck-duck contacts occur (d0 <-> d1) -- 68 contact-ticks
+  PASS  ball-d0 contacts occur
+  PASS  ball-d1 contacts occur -- (ball pushed into d1)
+  PASS  each duck touches the floor
+== idempotence (build the world twice; contact filtering must not change or drop)
+  PASS  contact filtering identical across two builds
+  PASS  excludes: one per body (2) -- nexclude 2
+  PASS  each body keeps its own neck_pitch/jaw_soft exclude -- [('d0_jaw_soft', 'd0_neck_pitch'), ('d1_jaw_soft', 'd1_neck_pitch')]
+  PASS  build_spec twice: same element counts -- geoms 294, actuators 28, excludes 2
+== fail loud (unknown names raise)
+  PASS  unknown body prefix (PolicyInference body_prefix='d9_') -- KeyError: "'d9_imu_ang_vel' (mjtObj.mjOBJ_SENSOR) not in the model"
+  PASS  unprefixed PolicyInference on a multi-body world -- KeyError: 'multi-body world (prefixed trunk_base bodies): PolicyInference needs 
+  PASS  unknown site on a body (site_local('nope')) -- KeyError: "'d0_nope' not in the duo world"
+  PASS  BAM actuator groups that miss a body (body_prefixes=('d0_',)) -- KeyError: "actuators not matching body prefixes ('d0_',): ['d1_head_pitch', 'd1_
+  PASS  stepping a single body in a shared world -- RuntimeError: a body cannot step on its own in a shared world: call DuoWorld.step()
+  PASS  unknown geom name in the world -- KeyError: "Invalid name 'd0_nope'. Valid names: ['ball_geom', 'd0_left_foot_coll
+
+PREFLIGHT: PASS (0 failed: [])

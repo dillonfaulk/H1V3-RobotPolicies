@@ -1,0 +1,25 @@
+Rung 8 Stage 1 SCORED chain battery, 1.5 m: two clones, frozen stack (VelStand 4250 + neck clip, PrecisionStep v2, BallKick v3 right --calib v3), GT, ball drag 0.03 m/s^2, CPU MuJoCo + BAM
+  zone r 75 mm around T (0.2 m in front of the receiver, <= 0.70 m from the ball, fixed at strike); cap 0.25 m/s at entry; clock 15 s from entry; episode cap 180 s; randomized sep +-0.2, lateral +-0.3 m, headings +-20 deg (27 s wall)
+  episode seeds 200..209 (supervisor developed on seeds 0-3, not scored)
+
+== 1.5 m battery: 10 episodes (first kicker d0/d1 5/5)
+  BAR (Dillon): a chain of 10 good alternating kicks (5 full round trips) in >= 3 of 10 episodes -> 7/10 episodes -> MET
+  chain length in good kicks: median 9.0, distribution [3, 3, 4, 5, 7, 8, 8, 10, 10, 10, 10, 10, 10, 10] (14 chains)
+  per-episode best chain: [10, 10, 8, 10, 7, 10, 8, 10, 10, 10]; success times (s): [124.2, 124.2, 130.5, 123.5, 125.0, 127.0, 130.5]
+  kicks: 115 attempted, 110 struck, 108 good arrivals -> per-kick good-arrival rate 108/110 of struck (98 %)
+  arrival: zone entered 108/110; entry speed median 0.144, max 0.181 m/s; entry after strike median 3.2 s
+  time per good pass (clock start -> zone entry): median 13.0 s; clock used to strike median 9.9 s, max 14.6 s
+  target from ball median 0.70 m; receiver step-up after strike median 0.54 m; receiver off its support spot at strike median 24 mm, max 34 mm; ball settle median 4.6 s
+  chain ends: {'SUCCESS': 7, 'episode_cap': 3, 'bad_arrival:rest_outside_zone': 1, 'fall:d1': 1, 'fall:d0': 1, 'timeout': 1}
+  resets (teleports, each starts a new chain): 4
+  falls: d0 1, d1 1; duck-duck contact episodes 0 (ticks 0); both ducks commanded at once median 2.3 s/episode
+    ep 200 first d0: SUCCESS at 124 s; chains [10] ends ['SUCCESS']
+    ep 201 first d1: SUCCESS at 124 s; chains [10] ends ['SUCCESS']
+    ep 202 first d0: no 10-chain; chains [8, 4] ends ['bad_arrival:rest_outside_zone', 'episode_cap']
+    ep 203 first d1: SUCCESS at 130 s; chains [10] ends ['SUCCESS']
+    ep 204 first d0: no 10-chain; chains [3, 3, 7] ends ['fall:d1', 'fall:d0', 'episode_cap']
+    ep 205 first d1: SUCCESS at 124 s; chains [10] ends ['SUCCESS']
+    ep 206 first d0: no 10-chain; chains [8, 5] ends ['timeout', 'episode_cap']
+    ep 207 first d1: SUCCESS at 125 s; chains [10] ends ['SUCCESS']
+    ep 208 first d0: SUCCESS at 127 s; chains [10] ends ['SUCCESS']
+    ep 209 first d1: SUCCESS at 130 s; chains [10] ends ['SUCCESS']

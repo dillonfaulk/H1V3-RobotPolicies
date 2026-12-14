@@ -51,6 +51,7 @@ Policies here come from **two different simulators**. They are not interchangeab
 | Microduck | BallKick v2: left-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_left_model_500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | BallKick v3: right-foot kick, direction independent of sideways ball placement (drop-in, `--calib v3`) | `microduck/ballkick_v3/ballkick_v3_right_model_1875.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | GoalKick v0: kick into a 210 mm goal (mission feature, uses the policies above) | `microduck/goalkick/` (no new policy) | **mjlab** | n/a (supervisor + referee) | Sim-validated, NOT hardware-tested |
+| Microduck | Multi-duck passing (rung 8 Stage 1): two clones pass back and forth under a script supervisor (uses the policies above) | `microduck/multiduck_passing/` (no new policy) | **mjlab** | n/a (two-clone world + supervisor) | Sim-validated, NOT hardware-tested |
 | Microduck | PrecisionStep v1: final-approach step-to-pose (twist slots = remaining target offset) | `microduck/precision_step/precision_step_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | PrecisionStep v2: same, trained with the ball on both sides (drop-in) | `microduck/precision_step_v2/precision_step_v2_model_2500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | OmniHop v1: one two-foot hop on request, in place or toward a small target (swap-in, flat ground) | `microduck/omnihop/omnihop_v9c2_model_7998.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in; twist = remaining offset, body slot 0 = request pulse | Sim-validated, NOT hardware-tested |
@@ -159,6 +160,7 @@ microduck/                     # mjlab-trained (NOT Isaac Lab), see the Microduc
   ballkick_v3/                 # BallKick v3 right ONNX (sideways-placement invariant) + --calib v3 + evals + viewer + 4 m soccer rows
   goalkick/                    # GoalKick v0: goal model + soccer referee + mission --goal-dist (no new policy) + battery
   omnihop/                     # OmniHop v1 swap-in hop ONNX (direction-conditioned, flat) + battery, regression, viewer
+  multiduck_passing/           # rung 8: two-clone world, preflight, passing-chain supervisor, scored batteries (no new policy)
 
 tools/
   convert_checkpoint.py        # .pt -> safetensors + metadata.json converter, see below
@@ -493,6 +495,21 @@ One policy that hops on request, in place or toward a small target, then lands a
 - **Directions follow the command:** for ±30 mm forward/back and ±20 mm sideways, the feet land +23 / −14 / +21 / −20 mm (immediate request); no "same hop for every direction" flags at either request timing.
 - **Clean:** 1,000 battery episodes with 0 falls; swap-back walking and turning identical to VelStand alone; 0 falls at 1.5× friction.
 - **Limits:** hops are low (about 8 mm clearance), back is the shortest direction, and a shove during a forward push-off knocked it over 2 times in 20 (VelStand got it up). Flat ground only; step-ups are next. **Sim only.**
+
+## Microduck: multi-duck passing (rung 8, Stage 1)
+
+<p align="center">
+  <img src="images/microduck_multiduck_passing_demo.gif" alt="Two identical Microducks passing an orange ball back and forth onto a green receive-zone disc in the MuJoCo viewer" width="70%" />
+</p>
+
+Two exact clones of the Microduck pass a ball back and forth, in [`microduck/multiduck_passing/`](microduck/multiduck_passing/README.md). It's a coordination layer on the frozen soccer stack (VelStand 4250, PrecisionStep v2, BallKick v3 right), with no new policy: a two-clone world, a plumbing preflight, and a script supervisor that owns possession, targets, a 15 s kick clock and the chain-break rules.
+
+- **The bar (Dillon):** 5 round trips (10 good alternating kicks, no reset) in at least 3 of 10 episodes. A good kick enters a 75 mm zone at no more than 0.25 m/s.
+- **Results:**
+  - 1.0 m: **10/10**, with 97% of kicks arriving good.
+  - 1.5 m: **7/10** with the target capped 0.70 m from the ball. At a 0.85 m cap it was 1/10, because the kick falls short.
+  - Zero duck-duck contacts across every battery.
+- **Sim only, ground-truth world state.**
 
 ## A note on scope
 

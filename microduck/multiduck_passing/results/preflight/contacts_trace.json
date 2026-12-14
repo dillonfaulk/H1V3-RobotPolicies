@@ -1,0 +1,4052 @@
+{
+"isolation_negative_control": [
+{
+"env": 1,
+"t": 0.02,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.04,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.04,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 63,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 63,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 63,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 153,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 153,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 153,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 203,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 203,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 203,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 293,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 293,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.06,
+"geom1": 8,
+"geom2": 293,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 63,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 63,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 63,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 153,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 153,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 153,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 203,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 203,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 203,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 293,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 293,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.06,
+"geom1": 8,
+"geom2": 293,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.08,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.08,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.1,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.1,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.12,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.12,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.14,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.14,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.16,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.16,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.18,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.18,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.2,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.2,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.22,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.22,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.24,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.24,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.26,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.26,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.28,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.28,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.3,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.3,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.32,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.32,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.34,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.34,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.36,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.38,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.4,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 9,
+"own1": "world",
+"own2": "ball"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 1,
+"t": 0.4,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 8,
+"geom2": 61,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 8,
+"geom2": 149,
+"own1": "world",
+"own2": "d0"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 8,
+"geom2": 201,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 8,
+"geom2": 289,
+"own1": "world",
+"own2": "d1"
+},
+{
+"env": 0,
+"t": 0.42,
+"geom1": 9,
+"geom2": 203,
+"own1": "ball",
+"own2": "d1"
+}
+],
+"contact_positive_control": [
+{
+"env": 0,
+"t": 0.36,
+"geom1": 9,
+"geom2": 149,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -2.18
+},
+{
+"env": 0,
+"t": 0.36,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -2.61
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 9,
+"geom2": 149,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -1.72
+},
+{
+"env": 0,
+"t": 0.38,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -2.1
+},
+{
+"env": 0,
+"t": 0.5,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.79
+},
+{
+"env": 0,
+"t": 0.52,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.62
+},
+{
+"env": 0,
+"t": 0.58,
+"geom1": 9,
+"geom2": 201,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -2.63
+},
+{
+"env": 0,
+"t": 0.58,
+"geom1": 9,
+"geom2": 203,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -2.6
+},
+{
+"env": 0,
+"t": 0.6,
+"geom1": 9,
+"geom2": 201,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -4.71
+},
+{
+"env": 0,
+"t": 0.6,
+"geom1": 9,
+"geom2": 203,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -4.73
+},
+{
+"env": 0,
+"t": 0.6,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.15
+},
+{
+"env": 0,
+"t": 0.62,
+"geom1": 9,
+"geom2": 201,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -2.1
+},
+{
+"env": 0,
+"t": 0.62,
+"geom1": 9,
+"geom2": 203,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -2.24
+},
+{
+"env": 0,
+"t": 0.64,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.06
+},
+{
+"env": 0,
+"t": 0.66,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.08
+},
+{
+"env": 0,
+"t": 0.68,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.03
+},
+{
+"env": 0,
+"t": 0.7,
+"geom1": 9,
+"geom2": 149,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -0.34
+},
+{
+"env": 0,
+"t": 0.7,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -1.78
+},
+{
+"env": 0,
+"t": 0.72,
+"geom1": 9,
+"geom2": 149,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -0.34
+},
+{
+"env": 0,
+"t": 0.72,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -1.83
+},
+{
+"env": 0,
+"t": 0.74,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -0.75
+},
+{
+"env": 0,
+"t": 0.88,
+"geom1": 99,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.74
+},
+{
+"env": 0,
+"t": 0.88,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.58
+},
+{
+"env": 0,
+"t": 0.88,
+"geom1": 113,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.24
+},
+{
+"env": 0,
+"t": 0.88,
+"geom1": 113,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.74
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 95,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.76
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.96
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 99,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.04
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 99,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.76
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 107,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.51
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 111,
+"geom2": 235,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.83
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -2.61
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 113,
+"geom2": 235,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.46
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 113,
+"geom2": 247,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.05
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 113,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -2.25
+},
+{
+"env": 0,
+"t": 0.9,
+"geom1": 113,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.73
+},
+{
+"env": 0,
+"t": 0.92,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.03
+},
+{
+"env": 0,
+"t": 0.92,
+"geom1": 99,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.78
+},
+{
+"env": 0,
+"t": 0.92,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.62
+},
+{
+"env": 0,
+"t": 0.92,
+"geom1": 113,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.26
+},
+{
+"env": 0,
+"t": 0.92,
+"geom1": 113,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.79
+},
+{
+"env": 0,
+"t": 0.94,
+"geom1": 9,
+"geom2": 201,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -2.65
+},
+{
+"env": 0,
+"t": 0.94,
+"geom1": 9,
+"geom2": 203,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -2.61
+},
+{
+"env": 0,
+"t": 0.94,
+"geom1": 99,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.15
+},
+{
+"env": 0,
+"t": 0.94,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.91
+},
+{
+"env": 0,
+"t": 0.94,
+"geom1": 113,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.56
+},
+{
+"env": 0,
+"t": 0.94,
+"geom1": 113,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.15
+},
+{
+"env": 0,
+"t": 0.96,
+"geom1": 9,
+"geom2": 201,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -1.51
+},
+{
+"env": 0,
+"t": 0.96,
+"geom1": 9,
+"geom2": 203,
+"body1": "ball",
+"body2": "d1",
+"dist_mm": -1.45
+},
+{
+"env": 0,
+"t": 0.96,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.5
+},
+{
+"env": 0,
+"t": 0.96,
+"geom1": 113,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.19
+},
+{
+"env": 0,
+"t": 0.98,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.26
+},
+{
+"env": 0,
+"t": 1.0,
+"geom1": 61,
+"geom2": 201,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.92
+},
+{
+"env": 0,
+"t": 1.0,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.15
+},
+{
+"env": 0,
+"t": 1.02,
+"geom1": 99,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.0
+},
+{
+"env": 0,
+"t": 1.02,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.21
+},
+{
+"env": 0,
+"t": 1.02,
+"geom1": 113,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.0
+},
+{
+"env": 0,
+"t": 1.02,
+"geom1": 113,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.01
+},
+{
+"env": 0,
+"t": 1.04,
+"geom1": 111,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.03
+},
+{
+"env": 0,
+"t": 1.06,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -0.91
+},
+{
+"env": 0,
+"t": 1.08,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -0.66
+},
+{
+"env": 0,
+"t": 1.1,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -0.33
+},
+{
+"env": 0,
+"t": 1.32,
+"geom1": 61,
+"geom2": 201,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.29
+},
+{
+"env": 0,
+"t": 1.32,
+"geom1": 61,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -2.49
+},
+{
+"env": 0,
+"t": 1.32,
+"geom1": 63,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.11
+},
+{
+"env": 0,
+"t": 1.34,
+"geom1": 61,
+"geom2": 201,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -2.56
+},
+{
+"env": 0,
+"t": 1.34,
+"geom1": 61,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -3.81
+},
+{
+"env": 0,
+"t": 1.34,
+"geom1": 63,
+"geom2": 201,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.89
+},
+{
+"env": 0,
+"t": 1.34,
+"geom1": 63,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -2.39
+},
+{
+"env": 0,
+"t": 1.36,
+"geom1": 61,
+"geom2": 201,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.75
+},
+{
+"env": 0,
+"t": 1.36,
+"geom1": 61,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.85
+},
+{
+"env": 0,
+"t": 1.36,
+"geom1": 63,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.33
+},
+{
+"env": 0,
+"t": 1.38,
+"geom1": 47,
+"geom2": 185,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.81
+},
+{
+"env": 0,
+"t": 1.38,
+"geom1": 55,
+"geom2": 185,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.49
+},
+{
+"env": 0,
+"t": 1.4,
+"geom1": 47,
+"geom2": 185,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.41
+},
+{
+"env": 0,
+"t": 1.4,
+"geom1": 55,
+"geom2": 185,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.82
+},
+{
+"env": 0,
+"t": 1.4,
+"geom1": 61,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.54
+},
+{
+"env": 0,
+"t": 1.42,
+"geom1": 47,
+"geom2": 185,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.37
+},
+{
+"env": 0,
+"t": 1.42,
+"geom1": 61,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.65
+},
+{
+"env": 0,
+"t": 1.42,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.9
+},
+{
+"env": 0,
+"t": 1.42,
+"geom1": 113,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.7
+},
+{
+"env": 0,
+"t": 1.42,
+"geom1": 113,
+"geom2": 251,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.15
+},
+{
+"env": 0,
+"t": 1.42,
+"geom1": 113,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.71
+},
+{
+"env": 0,
+"t": 1.44,
+"geom1": 61,
+"geom2": 203,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.26
+},
+{
+"env": 0,
+"t": 1.44,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.22
+},
+{
+"env": 0,
+"t": 1.44,
+"geom1": 99,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.22
+},
+{
+"env": 0,
+"t": 1.44,
+"geom1": 113,
+"geom2": 239,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.88
+},
+{
+"env": 0,
+"t": 1.44,
+"geom1": 113,
+"geom2": 253,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -1.49
+},
+{
+"env": 0,
+"t": 1.52,
+"geom1": 47,
+"geom2": 187,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.11
+},
+{
+"env": 0,
+"t": 1.62,
+"geom1": 47,
+"geom2": 187,
+"body1": "d0",
+"body2": "d1",
+"dist_mm": -0.83
+},
+{
+"env": 0,
+"t": 1.8,
+"geom1": 9,
+"geom2": 149,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -3.58
+},
+{
+"env": 0,
+"t": 1.8,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -4.32
+},
+{
+"env": 0,
+"t": 1.82,
+"geom1": 9,
+"geom2": 149,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -2.18
+},
+{
+"env": 0,
+"t": 1.82,
+"geom1": 9,
+"geom2": 153,
+"body1": "ball",
+"body2": "d0",
+"dist_mm": -2.51
+}
+]
+}

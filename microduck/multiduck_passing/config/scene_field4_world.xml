@@ -1,0 +1,36 @@
+<mujoco model="scene_field4_world">
+    <!-- THE field from 2026-11-18: field4.xml (4 m, no boards, corner posts, visual-only boundary
+         wall) + the two goals, which setup_field() locks in the end lines (x = +-2). The 6 m board
+         field (scene_field.xml) is kept unchanged for the published Stage 2-4 / continuous-play
+         numbers and their replays. -->
+    <!-- Rung 8 (2026-12-12): scene_field4.xml WITHOUT the robot. scripts/duo_world.py attaches N exact clones
+         of robot_allcollisions.xml with per-body name prefixes (d0_, d1_, ...). Keep in step with scene_field4.xml. -->
+    <include file="ball.xml" />
+    <include file="goal.xml" />
+    <include file="field4.xml" />
+
+    <!-- Render statistics pinned as in the goal scene (the GoalKick render lesson). BAM's
+         mj_setConst recomputes them, so setup_field() restores these in code too. -->
+    <statistic extent="0.415" center="0.128 0 0.162" />
+
+    <visual>
+        <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0" />
+        <rgba haze="0.15 0.25 0.35 1" />
+        <global azimuth="160" elevation="-20" />
+    </visual>
+
+    <asset>
+        <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512"
+            height="3072" />
+        <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4"
+            rgb2="0.1 0.2 0.3"
+            markrgb="0.8 0.8 0.8" width="300" height="300" />
+        <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5"
+            reflectance="0.2" />
+    </asset>
+
+    <worldbody>
+        <light pos="0 0 3.5" dir="0 0 -1" directional="true" />
+        <geom name="floor" size="0 0 0.05" pos="0 0 0" type="plane" material="groundplane" />
+    </worldbody>
+</mujoco>

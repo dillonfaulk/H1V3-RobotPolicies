@@ -1,0 +1,25 @@
+Rung 8 Stage 1 SCORED chain battery, 1.0 m: two clones, frozen stack (VelStand 4250 + neck clip, PrecisionStep v2, BallKick v3 right --calib v3), GT, ball drag 0.03 m/s^2, CPU MuJoCo + BAM
+  zone r 75 mm around T (0.2 m in front of the receiver, <= 0.85 m from the ball, fixed at strike); cap 0.25 m/s at entry; clock 15 s from entry; episode cap 180 s; randomized sep +-0.2, lateral +-0.3 m, headings +-20 deg (27 s wall)
+  episode seeds 100..109 (supervisor developed on seeds 0-3, not scored)
+
+== 1.0 m battery: 10 episodes (first kicker d0/d1 5/5)
+  BAR (Dillon): a chain of 10 good alternating kicks (5 full round trips) in >= 3 of 10 episodes -> 10/10 episodes -> MET
+  chain length in good kicks: median 10.0, distribution [0, 2, 2, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10] (13 chains)
+  per-episode best chain: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10]; success times (s): [163.3, 159.6, 119.2, 121.8, 140.6, 124.5, 127.0, 131.1, 128.5, 126.7]
+  kicks: 107 attempted, 107 struck, 104 good arrivals -> per-kick good-arrival rate 104/107 of struck (97 %)
+  arrival: zone entered 105/107; entry speed median 0.138, max 0.252 m/s; entry after strike median 3.5 s
+  time per good pass (clock start -> zone entry): median 12.7 s; clock used to strike median 9.2 s, max 12.5 s
+  target from ball median 0.73 m; receiver step-up after strike median 0.00 m; receiver off its support spot at strike median 19 mm, max 40 mm; ball settle median 4.3 s
+  chain ends: {'SUCCESS': 10, 'bad_arrival:rest_outside_zone': 2, 'bad_arrival:too_fast': 1}
+  resets (teleports, each starts a new chain): 3
+  falls: d0 0, d1 0; duck-duck contact episodes 0 (ticks 0); both ducks commanded at once median 2.8 s/episode
+    ep 100 first d0: SUCCESS at 163 s; chains [2, 10] ends ['bad_arrival:rest_outside_zone', 'SUCCESS']
+    ep 101 first d1: SUCCESS at 160 s; chains [2, 10] ends ['bad_arrival:rest_outside_zone', 'SUCCESS']
+    ep 102 first d0: SUCCESS at 119 s; chains [10] ends ['SUCCESS']
+    ep 103 first d1: SUCCESS at 122 s; chains [10] ends ['SUCCESS']
+    ep 104 first d0: SUCCESS at 141 s; chains [0, 10] ends ['bad_arrival:too_fast', 'SUCCESS']
+    ep 105 first d1: SUCCESS at 124 s; chains [10] ends ['SUCCESS']
+    ep 106 first d0: SUCCESS at 127 s; chains [10] ends ['SUCCESS']
+    ep 107 first d1: SUCCESS at 131 s; chains [10] ends ['SUCCESS']
+    ep 108 first d0: SUCCESS at 128 s; chains [10] ends ['SUCCESS']
+    ep 109 first d1: SUCCESS at 127 s; chains [10] ends ['SUCCESS']
