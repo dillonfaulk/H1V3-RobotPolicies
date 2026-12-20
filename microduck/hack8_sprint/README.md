@@ -78,8 +78,8 @@ Put `hack8_sprint_v06.onnx` at `external/hack8_sprint_v06/policy.onnx` in a [dil
 # straight sprint: stand 2 s, then run at vx 1.0 for 6 s
 env -u PYTHONPATH MICRODUCK_NECK_CLIP=0 uv run python logs/evals/hack8_sprint_2026-12-18/sprint_battery.py sprint=external/hack8_sprint_v06/policy.onnx --viewer 1.0
 
-# as the chase gear in the two-duck supervisor (the GIF above)
-env -u PYTHONPATH MICRODUCK_NECK_CLIP=1 uv run python scripts/rung8_loose.py --viewer --gear sprint --spawn long --no-push --seed-ep 302
+# as the chase gear in the two-duck supervisor (the GIF above; it was recorded with the walking parts at 0.20 m/s)
+env -u PYTHONPATH MICRODUCK_NECK_CLIP=1 uv run python scripts/rung8_loose.py --viewer --gear sprint --walk-cap 0.20 --spawn long --no-push --seed-ep 302
 ```
 
 ## Files
