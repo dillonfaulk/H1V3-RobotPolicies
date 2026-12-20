@@ -1,0 +1,42 @@
+Stage B: chaser walk cap 0.40 / 0.45 vs walk 0.20 and sprint; seeds 300..339, 40 paired per cell
+re-run of the walk 0.20 and sprint arms vs chase_ab.json: 320/320 episodes identical
+
+== long (1.5-2.6 m), no pushes
+  walk 0.20 possession 40/40 median 15.59 s [13.6,17.9]; strike 40/40 median 19.34; falls 0 induced, 0 not; past line-up med 0.00 max 0.02 m; ball moved 0; contact eps 0; ends {'kicked': 40}
+  sprint    possession 40/40 median 11.55 s [9.4,15.4]; strike 40/40 median 15.14; falls 0 induced, 0 not; past line-up med 0.00 max 0.05 m; ball moved 0; contact eps 0; ends {'kicked': 40}
+  walk 0.40 possession 40/40 median 11.13 s [9.3,13.3]; strike 40/40 median 14.92; falls 0 induced, 0 not; past line-up med 0.00 max 0.03 m; ball moved 0; contact eps 0; ends {'kicked': 40}
+  walk 0.45 possession 40/40 median 10.83 s [8.8,13.3]; strike 40/40 median 14.63; falls 0 induced, 0 not; past line-up med 0.00 max 0.02 m; ball moved 0; contact eps 0; ends {'kicked': 40}
+  walk 0.40 - walk 0.20: median -4.51 s [-4.75,-4.30], mean -4.57; faster 40, same 0, slower 0 (n 40, worst -3.22)
+  walk 0.40 - sprint   : median -0.34 s [-1.30,+0.14], mean -0.78; faster 24, same 0, slower 16 (n 40, worst +1.84)
+  walk 0.45 - walk 0.20: median -4.82 s [-5.12,-4.44], mean -4.81; faster 40, same 0, slower 0 (n 40, worst -3.22)
+  walk 0.45 - sprint   : median -0.44 s [-1.50,+0.19], mean -1.01; faster 25, same 0, slower 15 (n 40, worst +1.38)
+
+== long (1.5-2.6 m), pushes
+  walk 0.20 possession 40/40 median 16.18 s [13.6,18.5]; strike 40/40 median 19.94; falls 30 induced, 0 not; past line-up med 0.00 max 0.02 m; ball moved 0; contact eps 2; ends {'kicked': 40}
+  sprint    possession 40/40 median 11.90 s [8.7,17.6]; strike 40/40 median 15.68; falls 30 induced, 0 not; past line-up med 0.00 max 0.01 m; ball moved 0; contact eps 3; ends {'kicked': 40}
+  walk 0.40 possession 39/40 median 11.50 s [9.3,14.3]; strike 39/40 median 15.40; falls 30 induced, 1 not; past line-up med 0.00 max 0.03 m; ball moved 0; contact eps 2; ends {'both_down': 1, 'kicked': 39}
+  walk 0.45 possession 40/40 median 11.29 s [9.1,14.8]; strike 40/40 median 15.17; falls 30 induced, 2 not; past line-up med 0.00 max 0.01 m; ball moved 0; contact eps 5; ends {'kicked': 40}
+  walk 0.40 - walk 0.20: median -4.44 s [-4.74,-4.30], mean -4.50; faster 39, same 0, slower 0 (n 39, worst -2.78)
+  walk 0.40 - sprint   : median +0.26 s [-0.72,+0.58], mean -0.40; faster 17, same 0, slower 22 (n 39, worst +2.72)
+  walk 0.45 - walk 0.20: median -4.83 s [-4.99,-4.55], mean -4.59; faster 40, same 0, slower 0 (n 40, worst -0.16)
+  walk 0.45 - sprint   : median +0.05 s [-0.70,+0.33], mean -0.52; faster 18, same 2, slower 20 (n 40, worst +2.52)
+
+== short (Stage 2, 0.4-1.7 m), no pushes
+  walk 0.20 possession 40/40 median  9.67 s [6.6,12.9]; strike 40/40 median 13.49; falls 0 induced, 0 not; past line-up med 0.00 max 0.02 m; ball moved 0; contact eps 0; ends {'kicked': 40}
+  sprint    possession 40/40 median  9.59 s [6.6,12.9]; strike 40/40 median 13.10; falls 0 induced, 0 not; past line-up med 0.00 max 0.02 m; ball moved 0; contact eps 0; ends {'kicked': 40}
+  walk 0.40 possession 40/40 median  9.01 s [6.3,12.6]; strike 40/40 median 12.63; falls 0 induced, 0 not; past line-up med 0.00 max 0.02 m; ball moved 0; contact eps 0; ends {'kicked': 40}
+  walk 0.45 possession 38/40 median  8.73 s [6.5,11.4]; strike 38/40 median 12.46; falls 0 induced, 0 not; past line-up med 0.00 max 0.02 m; ball moved 0; contact eps 0; ends {'ball_out': 2, 'kicked': 38}
+  walk 0.40 - walk 0.20: median -0.62 s [-0.98,-0.41], mean -0.72; faster 35, same 0, slower 5 (n 40, worst +0.48)
+  walk 0.40 - sprint   : median -0.36 s [-0.58,-0.12], mean -0.34; faster 28, same 0, slower 12 (n 40, worst +1.90)
+  walk 0.45 - walk 0.20: median -0.62 s [-0.97,-0.46], mean -0.69; faster 32, same 1, slower 5 (n 38, worst +0.54)
+  walk 0.45 - sprint   : median -0.34 s [-0.59,-0.02], mean -0.29; faster 25, same 2, slower 11 (n 38, worst +2.96)
+
+== short (Stage 2, 0.4-1.7 m), pushes
+  walk 0.20 possession 39/40 median 10.76 s [7.8,17.4]; strike 39/40 median 14.32; falls 30 induced, 0 not; past line-up med 0.00 max 0.02 m; ball moved 0; contact eps 1; ends {'ball_out': 1, 'kicked': 39}
+  sprint    possession 39/40 median  9.84 s [7.0,18.1]; strike 39/40 median 13.60; falls 30 induced, 0 not; past line-up med 0.00 max 0.03 m; ball moved 0; contact eps 1; ends {'ball_out': 1, 'kicked': 39}
+  walk 0.40 possession 38/40 median  9.42 s [6.7,20.0]; strike 38/40 median 13.07; falls 30 induced, 0 not; past line-up med 0.00 max 0.44 m; ball moved 2; contact eps 1; ends {'ball_out': 2, 'kicked': 38}
+  walk 0.45 possession 38/40 median  8.99 s [5.5,15.0]; strike 38/40 median 12.65; falls 30 induced, 0 not; past line-up med 0.00 max 0.05 m; ball moved 1; contact eps 1; ends {'ball_out': 2, 'kicked': 38}
+  walk 0.40 - walk 0.20: median -1.25 s [-2.10,-0.60], mean -1.47; faster 32, same 1, slower 5 (n 38, worst +2.68)
+  walk 0.40 - sprint   : median -0.51 s [-1.22,-0.05], mean -0.42; faster 25, same 1, slower 12 (n 38, worst +12.04)
+  walk 0.45 - walk 0.20: median -2.03 s [-2.43,-1.05], mean -2.12; faster 34, same 0, slower 4 (n 38, worst +2.54)
+  walk 0.45 - sprint   : median -0.95 s [-1.67,-0.24], mean -1.27; faster 27, same 0, slower 11 (n 38, worst +2.58)

@@ -1,0 +1,34 @@
+Rung 8 chase A/B: walking chaser (VelStand 4250, default) vs sprint gear (Hack8 sprint v06 at vx 1.0, option); seeds 300..339, paired; CPU MuJoCo + BAM, GT, neck clip on
+
+== spawn stage2, no pushes: 40 paired seeds
+  walk   possession 40/40: median 9.67 s [6.6, 12.9]; strike 40/40: median 13.49 s; falls 0 (0 induced, 0 not); duck-duck contact eps 0; ball moved > 2 cm before possession 0; ends {'kicked': 40}
+  sprint possession 40/40: median 9.59 s [6.6, 12.9]; strike 40/40: median 13.10 s; falls 0 (0 induced, 0 not); duck-duck contact eps 0; ball moved > 2 cm before possession 0; ends {'kicked': 40}
+  PAIRED possession (sprint - walk), n=40: median +0.00 s [95% CI +0.00, +0.00], mean -0.38; faster 10, same 28, slower 2 (worst +0.36 s)
+  episodes where the sprint engaged: 10/40; paired median there -1.53 s
+  sprint legs finished 10 (ended by {'arrive': 8, 'target_moved': 2}), leg length median 0.86 m; falls in the gear 0 (0 induced)
+  legs that arrived: overshoot median 0.00, max 0.01 m; distance from the aim point median 0.10, max 0.19 m
+
+== spawn stage2, Stage 2 push pattern: 40 paired seeds
+  walk   possession 39/40: median 10.76 s [7.8, 17.4]; strike 39/40: median 14.32 s; falls 30 (30 induced, 0 not); duck-duck contact eps 1; ball moved > 2 cm before possession 0; ends {'ball_out': 1, 'kicked': 39}
+  sprint possession 39/40: median 9.84 s [7.0, 18.1]; strike 39/40: median 13.60 s; falls 30 (30 induced, 0 not); duck-duck contact eps 1; ball moved > 2 cm before possession 0; ends {'ball_out': 1, 'kicked': 39}
+  PAIRED possession (sprint - walk), n=39: median +0.00 s [95% CI -1.24, +0.00], mean -0.83; faster 16, same 18, slower 5 (worst +7.38 s)
+  episodes where the sprint engaged: 19/40; paired median there -1.70 s
+  sprint legs finished 17 (ended by {'arrive': 14, 'heading': 2, 'target_moved': 1}), leg length median 0.93 m; falls in the gear 6 (6 induced)
+  legs that arrived: overshoot median 0.00, max 0.01 m; distance from the aim point median 0.13, max 0.32 m
+
+== spawn long, no pushes: 40 paired seeds
+  walk   possession 40/40: median 15.59 s [13.6, 17.9]; strike 40/40: median 19.34 s; falls 0 (0 induced, 0 not); duck-duck contact eps 0; ball moved > 2 cm before possession 0; ends {'kicked': 40}
+  sprint possession 40/40: median 11.55 s [9.4, 15.4]; strike 40/40: median 15.14 s; falls 0 (0 induced, 0 not); duck-duck contact eps 0; ball moved > 2 cm before possession 0; ends {'kicked': 40}
+  PAIRED possession (sprint - walk), n=40: median -4.02 s [95% CI -4.34, -3.41], mean -3.80; faster 39, same 0, slower 1 (worst +0.60 s)
+  episodes where the sprint engaged: 40/40; paired median there -4.02 s
+  sprint legs finished 43 (ended by {'arrive': 28, 'target_moved': 15}), leg length median 1.47 m; falls in the gear 0 (0 induced)
+  legs that arrived: overshoot median 0.00, max 0.15 m; distance from the aim point median 0.10, max 0.24 m
+
+== spawn long, Stage 2 push pattern: 40 paired seeds
+  walk   possession 40/40: median 16.18 s [13.6, 18.5]; strike 40/40: median 19.94 s; falls 30 (30 induced, 0 not); duck-duck contact eps 2; ball moved > 2 cm before possession 0; ends {'kicked': 40}
+  sprint possession 40/40: median 11.90 s [8.7, 17.6]; strike 40/40: median 15.68 s; falls 30 (30 induced, 0 not); duck-duck contact eps 3; ball moved > 2 cm before possession 0; ends {'kicked': 40}
+  PAIRED possession (sprint - walk), n=40: median -4.59 s [95% CI -5.10, -3.38], mean -4.07; faster 38, same 0, slower 2 (worst +0.46 s)
+  episodes where the sprint engaged: 40/40; paired median there -4.59 s
+  sprint legs finished 49 (ended by {'arrive': 29, 'heading': 1, 'not_chaser': 1, 'target_moved': 18}), leg length median 1.56 m; falls in the gear 9 (9 induced)
+  legs that arrived: overshoot median 0.00, max 0.24 m; distance from the aim point median 0.13, max 0.29 m
+

@@ -1,0 +1,58 @@
+{
+  "schema_version": 2,
+  "model_api": 1,
+  "obs_len": 61,
+  "action_len": 14,
+  "robot": {
+    "model": "microduck",
+    "hw_rev": 1,
+    "servos": "xl330",
+    "control_hz": 50,
+    "accessories": []
+  },
+  "name": "sprint-2m-hack8-extreme-speed-v06",
+  "kind": "perpetual",
+  "entry_pose": "standing",
+  "description": "Six sprint experiments brought our HACK8 duck to 1.468 seconds in local simulation. We refined forward progress, velocity tracking and foot air time without changing the motor model. Real hardware testing is still pending.",
+  "command": {
+    "encoding": "constant",
+    "idle": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "twist": "[vx, vy, wz]: forward and sideways speed in m/s, turn rate in rad/s",
+    "head": "unused (zeros)",
+    "body": "unused (zeros)"
+  },
+  "duration_s": null,
+  "training": {
+    "repo": "https://github.com/hack8-space/microduck-challenges.git",
+    "commit": "15c81b9a2",
+    "branch": "hack8/experiment/extreme-speed-v06",
+    "dirty": false,
+    "command": [
+      "train",
+      "Mjlab-Sprint2m-MicroDuck",
+      "--env.scene.num-envs",
+      "4096",
+      "--agent.max-iterations",
+      "2000",
+      "--agent.seed",
+      "1",
+      "--agent.logger",
+      "tensorboard",
+      "--agent.run-name",
+      "hack8-extreme-speed-v06"
+    ],
+    "seed": 1,
+    "base": "mjlab-microduck 0.1.0 @ 1efd853be",
+    "started": "2026-12-14T19:54:15Z",
+    "task_id": "Mjlab-Sprint2m-MicroDuck",
+    "checkpoint": 1500,
+    "source_file": "model_1500.pt"
+  },
+  "arena": {
+    "event": "sprint-2m"
+  }
+}

@@ -18,7 +18,7 @@ Reinforcement learning locomotion policies for four robots. Three were trained i
 - **asimov-1** ([menloresearch/asimov-1](https://github.com/menloresearch/asimov-1)) - a 1.2m/35kg open-source humanoid. Trained with PPO + Adversarial Motion Priors (AMP) for omnidirectional walking (forward/backward/strafe/turn), with a live ROS2 teleop bridge for real-time keyboard control.
 - **v1x1** - a custom quadruped. Trained with PPO for omnidirectional walking, also with a live ROS2 teleop bridge.
 - **BDX-R** ([BDX-R/BDX-R-IsaacLab](https://github.com/BDX-R/BDX-R-IsaacLab)) - an open-source Disney BDX-droid-inspired biped, hardware target under $3000. Trained with plain PPO for omnidirectional velocity-command walking on flat ground.
-- **Microduck** ([pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl)) - Pollen Robotics' ~800 g open-source biped. **Trained in mjlab, not Isaac Lab**: one VelStand policy that walks on velocity commands and gets back up after falling, plus a v0 go-to-point waypoint supervisor that drives it, right- and left-foot ball-kick policies with a go-kick-recover mission, and a precision-step policy (v2: ball on either side) that places the duck to within ~3 mm for the kick. Sim-validated only.
+- **Microduck** ([pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl)) - Pollen Robotics' ~800 g open-source biped. **Trained in mjlab, not Isaac Lab**: one VelStand policy that walks on velocity commands and gets back up after falling, plus a v0 go-to-point waypoint supervisor that drives it, right- and left-foot ball-kick policies with a go-kick-recover mission, and a precision-step policy (v2: ball on either side) that places the duck to within ~3 mm for the kick. Also hosted: a **third-party sprint policy by [Hack8org](https://huggingface.co/Hack8org/microduck-sprint-2m-hack8-extreme-speed-v06)** (Apache-2.0, with permission). Sim-validated only.
 
 ## Two training stacks — read this first
 
@@ -51,6 +51,7 @@ Policies here come from **two different simulators**. They are not interchangeab
 | Microduck | BallKick v2: left-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_left_model_500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | BallKick v3: right-foot kick, direction independent of sideways ball placement (drop-in, `--calib v3`) | `microduck/ballkick_v3/ballkick_v3_right_model_1875.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | GoalKick v0: kick into a 210 mm goal (mission feature, uses the policies above) | `microduck/goalkick/` (no new policy) | **mjlab** | n/a (supervisor + referee) | Sim-validated, NOT hardware-tested |
+| Microduck | **Sprint by [Hack8org](https://huggingface.co/Hack8org/microduck-sprint-2m-hack8-extreme-speed-v06) (third-party, Apache-2.0):** straight-line running gear, used as an optional chase gear | `microduck/hack8_sprint/hack8_sprint_v06.onnx` | **mjlab** (Hack8org's `Mjlab-Sprint2m-MicroDuck`) | 61 obs / 14 actions, 50 Hz, normalizer baked in; constant twist, straight only | Sim-tested here, NOT hardware-tested |
 | Microduck | Multi-duck passing (rung 8 Stage 1): two clones pass back and forth under a script supervisor (uses the policies above) | `microduck/multiduck_passing/` (no new policy) | **mjlab** | n/a (two-clone world + supervisor) | Sim-validated, NOT hardware-tested |
 | Microduck | PrecisionStep v1: final-approach step-to-pose (twist slots = remaining target offset) | `microduck/precision_step/precision_step_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | PrecisionStep v2: same, trained with the ball on both sides (drop-in) | `microduck/precision_step_v2/precision_step_v2_model_2500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
@@ -161,6 +162,7 @@ microduck/                     # mjlab-trained (NOT Isaac Lab), see the Microduc
   goalkick/                    # GoalKick v0: goal model + soccer referee + mission --goal-dist (no new policy) + battery
   omnihop/                     # OmniHop v1 swap-in hop ONNX (direction-conditioned, flat) + battery, regression, viewer
   multiduck_passing/           # rung 8: two-clone world, preflight, passing-chain supervisor, scored batteries (no new policy)
+  hack8_sprint/                # THIRD-PARTY: Hack8org's sprint ONNX (Apache-2.0, with permission) + my sim tests + chase-gear A/B
 
 tools/
   convert_checkpoint.py        # .pt -> safetensors + metadata.json converter, see below
@@ -510,6 +512,19 @@ Two exact clones of the Microduck pass a ball back and forth, in [`microduck/mul
   - 1.5 m: **7/10** with the target capped 0.70 m from the ball. At a 0.85 m cap it was 1/10, because the kick falls short.
   - Zero duck-duck contacts across every battery.
 - **Sim only, ground-truth world state.**
+
+## Microduck: sprint by Hack8org (third-party policy)
+
+<p align="center">
+  <img src="images/microduck_hack8_sprint_chase_demo.gif" alt="Two Microducks on a 4 m field in the MuJoCo viewer; one sprints in a straight line toward an orange ball, brakes, and lines up to kick it" width="70%" />
+</p>
+<p align="center"><em>Sprint policy by <a href="https://huggingface.co/Hack8org/microduck-sprint-2m-hack8-extreme-speed-v06">Hack8org</a>, used as a chase gear in my rung 8 soccer supervisor (sim only).</em></p>
+
+**Policy by [Hack8org](https://huggingface.co/Hack8org/microduck-sprint-2m-hack8-extreme-speed-v06)** (a makerspace in Bietigheim-Bissingen, Germany), hosted in [`microduck/hack8_sprint/`](microduck/hack8_sprint/README.md) with their permission under Apache-2.0. It's the first policy in this vault that I didn't train; the card has my sim tests of it.
+
+- **Fast in a straight line:** 2 m in a 1.97 s median at vx 1.0 and 1.89 s at vx 1.5, 0/10 falls each, against 3.99 s for VelStand. At vx 2.0 it fell 9/10.
+- **Straight only:** turn commands of 0.1 rad/s or more knock it over. It hands back to VelStand cleanly only after braking itself (0/30 falls at vx 1.0); VelStand does the get-ups.
+- **In soccer** it's an optional chase gear (`--gear sprint`, off by default). On long chases it reaches the ball about 4 s sooner than a walk capped at 0.20 m/s. My own VelStand walking at 0.40 m/s roughly matched it on this 4 m field (no clear difference), so that's the default and the sprint stays selectable. **Sim only.**
 
 ## A note on scope
 

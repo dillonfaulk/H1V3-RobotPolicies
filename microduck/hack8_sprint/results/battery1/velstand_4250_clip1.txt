@@ -1,0 +1,7 @@
+velstand_4250 (MICRODUCK_NECK_CLIP=1); '2 m reached' = crossed before any fall; falls = any fall in the 6 s
+    vx 2 m reached     t_2m med [min,max]  mean v  top v  falls  yaw@2m med|max| lat@2m med act rate  act acc peak qvel neck>clip
+   0.3     0/10         -   [nan,nan]     nan   0.31   0/10      -  |  nan|        -      0.092    0.069       7.3      0.0%
+   0.5    10/10        4.68 [4.66,4.72]    0.43   0.47   0/10     6.25| 11.0|      -0.04    0.122    0.101       9.3      0.0%
+   1.0    10/10        3.99 [3.90,4.16]    0.50   0.60   0/10    28.85| 40.3|      -0.40    0.158    0.131      13.5      0.0%
+   1.5     0/10         -   [nan,nan]     nan   0.48  10/10      -  |  nan|        -      0.255    0.210      14.1     12.0%
+   2.0     0/10         -   [nan,nan]     nan   0.32  10/10      -  |  nan|        -      0.279    0.231      13.3     18.1%

@@ -1,0 +1,53 @@
+{
+  "robot": "microduck",
+  "third_party": true,
+  "author": "Hack8org (makerspace, Bietigheim-Bissingen, Germany)",
+  "source": "https://huggingface.co/Hack8org/microduck-sprint-2m-hack8-extreme-speed-v06",
+  "license": "Apache-2.0 (applied upstream by Hack8org; LICENSE in this folder)",
+  "permission": "Hosting and redistribution granted by Heiko (Hack8org) on 2026-12-20, model page discussion #1, with attribution to Hack8org and a link back to the original model page",
+  "policies": {
+    "hack8_sprint_v06.onnx": {
+      "status": "third-party; optional chase gear (--gear sprint, default off) in the rung 8 soccer supervisor",
+      "upstream_file": "policy.onnx",
+      "onnx_sha256": "2569a184893e7fd98c410a88514f637786c20212459dbbe37a10e4f615215756",
+      "bytes": 793829,
+      "manifest_sha256": "e3e34c4a9bf09a5a86fd73ca1c565923ec033a3fd511fdad1fd65f45359c64a5",
+      "upstream_repo_sha_at_first_pull": "3e6e0ea49201953e1867010dd7f3770ad9ce656b",
+      "upstream_repo_sha_at_vault_copy": "27719a9fe7862b2514dfce2b99f193f6dd441ad2",
+      "upstream_change_between": "model card only (license: apache-2.0 added); policy.onnx and manifest.json byte-identical",
+      "training": {
+        "task": "Mjlab-Sprint2m-MicroDuck",
+        "repo": "https://github.com/hack8-space/microduck-challenges.git",
+        "commit": "15c81b9a2",
+        "checkpoint": 1500,
+        "seed": 1,
+        "base": "mjlab-microduck 0.1.0 @ 1efd853be"
+      }
+    }
+  },
+  "contract": {
+    "obs": "[1, 61]",
+    "action": "[1, 14]",
+    "rate_hz": 50,
+    "normalizer": "baked in",
+    "joint_order_default_pose_action_scale": "identical to VelStand (embedded ONNX metadata); action_scale 1.0; no remap",
+    "command": "constant twist [vx, vy, wz]; head/body slots zeros; idle [0,0,0]",
+    "kind": "perpetual gait from a standing pose"
+  },
+  "measured_sim_only": {
+    "harness": "CPU MuJoCo + BAM, 1-step action delay, all-collisions robot, ground truth; never run on hardware",
+    "two_metre_sprint_median_s": {"vx_0.5": 3.64, "vx_1.0": 1.97, "vx_1.5": 1.89, "vx_2.0": "1/10 reached, 9/10 falls"},
+    "velstand_4250_control_vx_1.0_s": 3.99,
+    "steering": "wz +-0.3 / +-0.6 fell 10/10 every cell; +-0.05 clean; +0.1 fell 4/4",
+    "handoffs": {"abrupt_to_velstand": "57/60 falls", "brake_then_swap_vx_1.0": "0/30 falls", "brake_then_swap_vx_1.5": "3/30 falls (during braking)", "velstand_to_sprint": "0/20 falls"},
+    "getup": {"sprint_alone": "2/20", "swap_to_velstand": "20/20"},
+    "chase_ab_seeds_300_339_median_time_to_possession_s": {
+      "long": {"walk_0.20": 15.59, "sprint": 11.55, "walk_0.40": 11.13},
+      "long_pushes": {"walk_0.20": 16.18, "sprint": 11.90, "walk_0.40": 11.50},
+      "short": {"walk_0.20": 9.67, "sprint": 9.59, "walk_0.40": 9.01},
+      "short_pushes": {"walk_0.20": 10.76, "sprint": 9.84, "walk_0.40": 9.42},
+      "walk_0.40_minus_sprint_long_paired_median_s": -0.34,
+      "walk_0.40_minus_sprint_long_ci95": [-1.30, 0.14]
+    }
+  }
+}

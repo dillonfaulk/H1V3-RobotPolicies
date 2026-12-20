@@ -1,0 +1,52 @@
+Hack8 sprint v06 admission test 2 (CPU MuJoCo + BAM, MICRODUCK_NECK_CLIP=1, 10 episodes per cell, fresh seeds)
+Bars below are the brief's CANDIDATES (not locked by Dillon); shown for reference, not pass/fail.
+
+A. Steering: twist (vx, 0, wz) for 4 s. achieved wz = mean yaw rate 1-4 s (median [min,max]); ratio = median/command;
+   heading error at 2 m of path = heading change - wz x t; lateral at 2 m (wz = 0 only); candidate: within +-30 % at vx <= 1.0, falls <= 1/10
+   policy    vx    wz  falls              achieved wz  ratio  head err@2m  lat@2m  top v
+   sprint   0.5  -0.6  10/10       -                       -            -           0.00
+   sprint   0.5  -0.3  10/10       -                       -            -           0.00
+   sprint   0.5  +0.0   0/10   -0.01    [-0.09, 0.02]      -        -3.25   -0.04   0.72
+   sprint   0.5  +0.3  10/10       -                       -            -           0.18
+   sprint   0.5  +0.6  10/10       -                       -            -           0.00
+   sprint   1.0  -0.6  10/10       -                       -            -           0.00
+   sprint   1.0  -0.3  10/10       -                       -            -           0.00
+   sprint   1.0  +0.0   2/10   -0.03   [-0.06, -0.01]      -        -2.10   -0.06   1.27
+   sprint   1.0  +0.3  10/10       -                       -            -           0.19
+   sprint   1.0  +0.6  10/10       -                       -            -           0.09
+   sprint   1.5  -0.6  10/10       -                       -            -           0.00
+   sprint   1.5  -0.3  10/10       -                       -            -           0.00
+   sprint   1.5  +0.0   0/10    0.17     [0.12, 0.25]      -       -13.05   -0.55   1.62
+   sprint   1.5  +0.3  10/10       -                       -            -           0.21
+   sprint   1.5  +0.6  10/10       -                       -            -           0.10
+   4250     0.5  -0.6   0/10   -0.66   [-0.69, -0.62]   1.09            -           0.48
+   4250     0.5  -0.3   0/10   -0.34   [-0.38, -0.31]   1.13            -           0.48
+   4250     0.5  +0.0   0/10   -0.06   [-0.07, -0.02]      -            -       -   0.47
+   4250     0.5  +0.3   0/10    0.22     [0.19, 0.23]   0.74            -           0.46
+   4250     0.5  +0.6   0/10    0.49     [0.45, 0.54]   0.82            -           0.46
+   4250     1.0  -0.6   1/10   -0.55   [-0.63, -0.43]   0.92        19.80           0.64
+   4250     1.0  -0.3   0/10   -0.37   [-0.45, -0.21]   1.23         8.50           0.66
+   4250     1.0  +0.0   0/10   -0.22   [-0.27, -0.13]      -       -24.95   -0.39   0.61
+   4250     1.0  +0.3   0/10   -0.00    [-0.04, 0.02]  -0.01       -44.00           0.61
+   4250     1.0  +0.6   0/10    0.15     [0.11, 0.27]   0.26       -68.40           0.62
+
+B. Hand-off sprint -> 4250 (target 2.5 m ahead, steer |wz| <= 0.05, swap at distance d (or on passing it), 4250 at zero twist 4 s); candidate: falls 0/10 at the chosen d, overshoot <= 0.15 m median
+     vx     d  falls speed at swap  overshoot med [max] final dist  settle s acc peak after / sprint med
+    1.0  0.50  10/10          1.33       0.00 [0.00]            0.25         -          2.76 / 0.51      
+    1.0  0.30  10/10          1.36       0.00 [0.28]            0.10         -          2.39 / 0.53      
+    1.0  0.15   7/10          1.38       0.26 [0.40]            0.27      0.86          2.43 / 0.53      
+    1.5  0.50  10/10          1.65       0.00 [0.44]            0.31         -          2.95 / 0.75      
+    1.5  0.30  10/10          1.64       0.26 [0.50]            0.49         -          2.79 / 0.80      
+    1.5  0.15  10/10          1.57       0.41 [0.53]            0.55         -          2.96 / 0.80      
+
+   reverse 4250 (standing) -> sprint at (vx, 0, 0): time to 0.5 m/s, falls in 4 s, heading change by then
+     vx  falls reached 0.5           t to 0.5 m/s  heading by then
+    1.0   0/10    10/10        0.36  [0.34, 0.36]         2.75 deg
+    1.5   0/10    10/10        0.44  [0.42, 0.44]         2.55 deg
+
+C. Get-up after an induced fall while sprinting (push 2 m/s sideways, up to 3); candidate: a named route >= 8/10
+     vx  route   fell  recovered    t to standing med [range]  fell again <3 s
+    1.0 sprint  10/10     0/10          -                           0/0
+    1.0   4250  10/10    10/10       1.72       [1.66, 2.54]        0/10
+    1.5 sprint  10/10     2/10       1.52       [1.40, 1.64]        0/2
+    1.5   4250  10/10    10/10       1.92       [1.44, 3.48]        0/10
