@@ -1,0 +1,17 @@
+Rung 8 Stage 3b 1v1 (shooter vs goalie) on the triple goal: BallKick v3 right --calib v3, PrecisionStep v2, VelStand 4250 + neck clip, ground truth; seeds 3900..3939; ball lateral +-0.2 m; goalie depth 0.1 m, clamp +-0.205 m; kick external/witcheer_kick_right/policy.onnx hold 1.0 s, stance shift 0.0, lateral shift 0.015, aim offset 0.8 deg; levers: vy cap 0.15, delay 0.0 s, hold-at-kick False, side aim zone centre (31 s wall)
+
+BAR goalie positioning error, ball still (locked: median <= 30 mm): pooled median 5.5 mm over 25643 ticks in 40 episodes (p90 17.6); per-episode medians: median 5.5, worst 35.0 mm -> MET
+BAR own-goals (locked: 0): 0 -> MET   (goals after a goalie touch: 0; on-target before the touch: 0)
+BAR goalie unforced falls (locked: <= 1 per 20 episodes): 0 in 40 episodes (limit 2) -> MET   (all goalie falls 0; shooter falls 0; duck-duck contact in 0 episodes)
+BAR balance (locked: scoring rate 20-80%): 35/36 = 97.2% of kicked shots -> NOT MET   (not kicked 4, aborted 0)
+ghost-post contacts 0 (3a bar, kept)
+
+== goal 0.8 m past the ball: 17 kicked shots: goals 17/17 = 100.0%, saves 0/17 = 0.0%, misses without a goalie touch 0
+  aim left  :   8 shots; goals 8 (in the chosen zone 8), saves 0, referee goal/post/miss/short 8/0/0/0; goalie lateral at decision median -110 mm
+  aim centre: 0 shots
+  aim right :   9 shots; goals 9 (in the chosen zone 9), saves 0, referee goal/post/miss/short 6/3/0/0; goalie lateral at decision median +1 mm
+
+== goal 1.2 m past the ball: 19 kicked shots: goals 18/19 = 94.7%, saves 0/19 = 0.0%, misses without a goalie touch 1
+  aim left  :   9 shots; goals 9 (in the chosen zone 9), saves 0, referee goal/post/miss/short 9/0/0/0; goalie lateral at decision median -102 mm
+  aim centre: 0 shots
+  aim right :  10 shots; goals 9 (in the chosen zone 9), saves 0, referee goal/post/miss/short 8/2/0/0; goalie lateral at decision median +130 mm

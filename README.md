@@ -55,6 +55,7 @@ Policies here come from **two different simulators**. They are not interchangeab
 | Microduck | GoalKick v0: kick into a 210 mm goal (mission feature, uses the policies above) | `microduck/goalkick/` (no new policy) | **mjlab** | n/a (supervisor + referee) | Sim-validated, NOT hardware-tested |
 | Microduck | **Sprint by [Hack8org](https://huggingface.co/Hack8org/microduck-sprint-2m-hack8-extreme-speed-v06) (third-party, Apache-2.0):** straight-line running gear, used as an optional chase gear | `microduck/hack8_sprint/hack8_sprint_v06.onnx` | **mjlab** (Hack8org's `Mjlab-Sprint2m-MicroDuck`) | 61 obs / 14 actions, 50 Hz, normalizer baked in; constant twist, straight only | Sim-tested here, NOT hardware-tested |
 | Microduck | Multi-duck passing (rung 8 Stage 1): two clones pass back and forth under a script supervisor (uses the policies above) | `microduck/multiduck_passing/` (no new policy) | **mjlab** | n/a (two-clone world + supervisor) | Sim-validated, NOT hardware-tested |
+| Microduck | 1v1 goalie (rung 8 Stage 3b): scripted goalie vs the kick mission on a three-zone goal; lead-up to a dive-save goalie (uses the policies above) | `microduck/goalie_1v1/` (no new policy) | **mjlab** | n/a (two-clone world + goalie script) | Sim only, development seeds; NOT hardware-tested |
 | Microduck | PrecisionStep v1: final-approach step-to-pose (twist slots = remaining target offset) | `microduck/precision_step/precision_step_model_3999.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v2 |
 | Microduck | PrecisionStep v2: same, trained with the ball on both sides (drop-in) | `microduck/precision_step_v2/precision_step_v2_model_2500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | OmniHop v1: one two-foot hop on request, in place or toward a small target (swap-in, flat ground) | `microduck/omnihop/omnihop_v9c2_model_7998.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in; twist = remaining offset, body slot 0 = request pulse | Sim-validated, NOT hardware-tested |
@@ -164,6 +165,7 @@ microduck/                     # mjlab-trained (NOT Isaac Lab), see the Microduc
   goalkick/                    # GoalKick v0: goal model + soccer referee + mission --goal-dist (no new policy) + battery
   omnihop/                     # OmniHop v1 swap-in hop ONNX (direction-conditioned, flat) + battery, regression, viewer
   multiduck_passing/           # rung 8: two-clone world, preflight, passing-chain supervisor, scored batteries (no new policy)
+  goalie_1v1/                  # rung 8 Stage 3b: scripted goalie vs the kick mission, triple goal, balance probes, 2 clips (no new policy)
   hack8_sprint/                # THIRD-PARTY: Hack8org's sprint ONNX (Apache-2.0, with permission) + my sim tests + chase-gear A/B
 
 tools/
@@ -527,6 +529,20 @@ Two exact clones of the Microduck pass a ball back and forth, in [`microduck/mul
 - **Fast in a straight line:** 2 m in a 1.97 s median at vx 1.0 and 1.89 s at vx 1.5, 0/10 falls each, against 3.99 s for VelStand. At vx 2.0 it fell 9/10.
 - **Straight only:** turn commands of 0.1 rad/s or more knock it over. It hands back to VelStand cleanly only after braking itself (0/30 falls at vx 1.0); VelStand does the get-ups.
 - **In soccer** it's an optional chase gear (`--gear sprint`, off by default). On long chases it reaches the ball about 4 s sooner than a walk capped at 0.20 m/s. My own VelStand walking at 0.40 m/s roughly matched it on this 4 m field (no clear difference), so that's the default and the sprint stays selectable. **Sim only.**
+
+## Microduck: 1v1 goalie (rung 8, Stage 3b)
+
+<p align="center">
+  <a href="images/microduck_stage3b_goalie_save_seed3915.mp4"><img src="images/microduck_stage3b_goalie_save_seed3915.jpg" alt="A Microduck goalie sidestepping in front of a three-zone goal as an orange ball rolls toward it" width="48%" /></a>
+  <a href="images/microduck_stage3b_goalie_goal_seed3900.mp4"><img src="images/microduck_stage3b_goalie_goal_seed3900.jpg" alt="The ball past the goalie in the left zone of the three-zone goal" width="48%" /></a>
+</p>
+<p align="center"><em>Click for the MP4s: a save (seed 3915) and a goal (seed 3900), same setup (sim only).</em></p>
+
+One shooter against one scripted goalie on a three-zone goal, in [`microduck/goalie_1v1/`](microduck/goalie_1v1/README.md). No new policy: it's the lead-up to a **dive-save goalie** policy.
+
+- **The goalie** stands in front of the goal and sidesteps to track the ball's sideways position. Against BallKick v3 it saves **40 of 40**: positioning 5.5 mm median, 0 own-goals, 0 falls.
+- **Kicking harder rebalances it** (the goalie isn't handicapped): v3 with its stance 30 mm closer (0.52 m/s) scores 22.5%; a third-party hard kick (1.25 m/s, not hosted here) scores 97%. The balanced 20–80% band needs a shot of about 0.6–0.9 m/s.
+- **Sim only, ground-truth world state, development seeds.**
 
 ## A note on scope
 

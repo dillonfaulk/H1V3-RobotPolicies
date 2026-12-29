@@ -1,0 +1,29 @@
+<mujoco model="microduck_goal_triple">
+    <!-- Triple goal (rung 8 Stage 3a, Dillon's "triple goal with ghost posts", filed 2026-12-15, locked 2026-12-23).
+         Three 210 mm goal modules side by side, sharing posts: the two OUTER posts are solid (contype/conaffinity 1,
+         same class as goal.xml), the two INNER posts are GHOSTS the ball passes through (visual only, contype and
+         conaffinity 0). Mouth between the outer posts' inner faces: 3 x 210 + 2 x 20 = 670 mm. Zones split at the
+         ghost-post centres (lateral +-0.115 m in the goal frame): left / centre / right, each module centre 0.230 m
+         apart. The 210 mm module geometry (post size, module opening) is goal.xml's.
+
+         Goal frame as goal.xml: origin = centre of the goal line, +x = INTO the goal, +y = left facing in.
+         Mocap body, parked far away until a battery places it. -->
+    <default>
+        <default class="goal3_post">
+            <geom type="cylinder" size="0.010 0.060" contype="1" conaffinity="1" friction="0.5 0.005 0.0001"
+                  rgba="0.95 0.95 0.95 1"/>
+        </default>
+        <default class="goal3_ghost">
+            <geom type="cylinder" size="0.010 0.060" contype="0" conaffinity="0" group="1" rgba="1.0 0.85 0.2 0.45"/>
+        </default>
+    </default>
+
+    <worldbody>
+        <body name="goal_t" mocap="true" pos="60 0 0">
+            <geom name="goal_t_post_left" class="goal3_post" pos="0 0.345 0.060"/>
+            <geom name="goal_t_post_right" class="goal3_post" pos="0 -0.345 0.060"/>
+            <geom name="goal_t_ghost_left" class="goal3_ghost" pos="0 0.115 0.060"/>
+            <geom name="goal_t_ghost_right" class="goal3_ghost" pos="0 -0.115 0.060"/>
+        </body>
+    </worldbody>
+</mujoco>
