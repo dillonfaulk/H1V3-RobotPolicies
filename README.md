@@ -533,10 +533,10 @@ Two exact clones of the Microduck pass a ball back and forth, in [`microduck/mul
 ## Microduck: 1v1 goalie (rung 8, Stage 3b)
 
 <p align="center">
-  <a href="images/microduck_stage3b_goalie_save_seed3915.mp4"><img src="images/microduck_stage3b_goalie_save_seed3915.jpg" alt="A Microduck goalie sidestepping in front of a three-zone goal as an orange ball rolls toward it" width="48%" /></a>
-  <a href="images/microduck_stage3b_goalie_goal_seed3900.mp4"><img src="images/microduck_stage3b_goalie_goal_seed3900.jpg" alt="The ball past the goalie in the left zone of the three-zone goal" width="48%" /></a>
+  <img src="images/microduck_stage3b_goalie_save_seed3915.gif" alt="A Microduck goalie sidestepping in front of a three-zone goal and blocking an orange ball" width="48%" />
+  <img src="images/microduck_stage3b_goalie_goal_seed3900.gif" alt="An orange ball rolling past a Microduck goalie into the left zone of a three-zone goal" width="48%" />
 </p>
-<p align="center"><em>Click for the MP4s: a save (seed 3915) and a goal (seed 3900), same setup (sim only).</em></p>
+<p align="center"><em>A save (seed 3915) and a goal (seed 3900), same setup, real time (sim only).</em></p>
 
 One shooter against one scripted goalie on a three-zone goal, in [`microduck/goalie_1v1/`](microduck/goalie_1v1/README.md). No new policy: it's the lead-up to a **dive-save goalie** policy.
 

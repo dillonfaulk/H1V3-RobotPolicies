@@ -2,12 +2,12 @@
 
 <table>
 <tr>
-<td width="50%"><a href="../../images/microduck_stage3b_goalie_goal_seed3900.mp4"><img src="../../images/microduck_stage3b_goalie_goal_seed3900.jpg" alt="Two Microducks in the MuJoCo viewer: the ball has rolled past the goalie into the left zone of a three-zone goal, near the left post" /></a></td>
-<td width="50%"><a href="../../images/microduck_stage3b_goalie_save_seed3915.mp4"><img src="../../images/microduck_stage3b_goalie_save_seed3915.jpg" alt="Two Microducks in the MuJoCo viewer: the goalie has sidestepped in front of the green aim disc as the orange ball rolls toward it" /></a></td>
+<td width="50%"><img src="../../images/microduck_stage3b_goalie_goal_seed3900.gif" alt="Two Microducks in the MuJoCo viewer: the shooter kicks an orange ball toward a three-zone goal and it rolls past the sidestepping goalie into the left zone" /></td>
+<td width="50%"><img src="../../images/microduck_stage3b_goalie_save_seed3915.gif" alt="Two Microducks in the MuJoCo viewer: the goalie sidesteps in front of the green aim disc and blocks the orange ball, which stops short of the goal" /></td>
 </tr>
 <tr>
-<td><em><b>Goal</b> (<a href="../../images/microduck_stage3b_goalie_goal_seed3900.mp4">MP4, 18.6 s</a>): seed 3900, goal 0.8 m past the ball, shooter aiming at the left zone. The goalie doesn't get across in time.</em></td>
-<td><em><b>Save</b> (<a href="../../images/microduck_stage3b_goalie_save_seed3915.mp4">MP4, 23.3 s</a>): seed 3915, goal 0.8 m past the ball, shooter aiming at the right zone. The goalie sidesteps about 0.2 m and blocks a shot that was on target; the ball stops short.</em></td>
+<td><em><b>Goal</b> (18.6 s, real time): seed 3900, goal 0.8 m past the ball, shooter aiming at the left zone. The goalie doesn't get across in time.</em></td>
+<td><em><b>Save</b> (23.3 s, real time): seed 3915, goal 0.8 m past the ball, shooter aiming at the right zone. The goalie sidesteps about 0.2 m and blocks a shot that was on target; the ball stops short.</em></td>
 </tr>
 </table>
 
@@ -85,6 +85,7 @@ env -u PYTHONPATH MICRODUCK_NECK_CLIP=1 OMP_NUM_THREADS=1 KICK_STANCE_SHIFT=0.03
 | `results/measure_first/` | The locked goalie against v3 as is |
 | `results/kick_harder/` | The shot-speed sweep above (v3 stance shifts, calibrated third-party hard kick) |
 | `results/balance_probes/` | The other levers (goalie sidestep cap, reaction delay, freeze, near-post aim) |
+| `../../images/microduck_stage3b_goalie_{goal_seed3900,save_seed3915}.mp4` | Full-quality originals of the two clips (1920×1042, 60 fps) |
 
 The kick-mission code, referee and policies these use are in their own entries (`../goalkick/`, `../ballkick_v3/`, `../precision_step_v2/`, `../velstand/`) and in the fork. Raw per-episode JSON stays in the fork (`logs/evals/rung8_2026-12-27/stage3b/`).
 
