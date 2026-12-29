@@ -1,5 +1,7 @@
 # H1V3-RobotPolicies
 
+Licensed under the Apache License, Version 2.0. This repository license applies only to Dillon Faulk's original work in this repository; third-party policies and other third-party materials retain their own licenses and attribution.
+
 <p align="center">
   <img src="images/asimov1.webp" alt="asimov-1 humanoid" width="23%" />
   <img src="images/v1x1.png" alt="v1x1 quadruped" width="23%" />
