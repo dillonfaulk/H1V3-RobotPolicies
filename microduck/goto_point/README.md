@@ -78,4 +78,4 @@ Waypoints are world-frame metres: x points straight ahead of the duck's starting
 
 ## License and attribution
 
-The supervisor and runner are original to this project. They run inside [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) (Apache-2.0) and drive a policy released here under CC-BY-NC-SA-4.0 (see [`../velstand/README.md`](../velstand/README.md)). Credit Pollen Robotics for the robot and training stack.
+The supervisor and runner are original to this project. They run inside [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) (Apache-2.0) and drive a policy released here under Apache-2.0 (see [`../velstand/README.md`](../velstand/README.md)). Credit Pollen Robotics for the robot and training stack.

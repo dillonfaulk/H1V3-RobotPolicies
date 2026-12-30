@@ -131,4 +131,4 @@ uv run python scripts/step_battery.py $P --episodes 50 --prestand $V
 
 ## License and attribution
 
-The policy file is CC-BY-NC-SA-4.0, matching the other Microduck policies here. The task is new in the fork but built on [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) (Apache-2.0, see `LICENSE_UPSTREAM_APACHE-2.0`): the robot, the training stack, and the BallKick task it copies its DR, observation and regularizer setup from. Credit Pollen Robotics.
+The policy file is Apache-2.0, like the rest of this repository (see `LICENSE` at the repo root). The task is new in the fork but built on [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) (Apache-2.0, see `LICENSE_UPSTREAM_APACHE-2.0`): the robot, the training stack, and the BallKick task it copies its DR, observation and regularizer setup from. Credit Pollen Robotics.

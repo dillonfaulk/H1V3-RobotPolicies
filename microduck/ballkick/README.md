@@ -107,4 +107,4 @@ uv run python scripts/kick_battery.py <ballkick.onnx> --target 0.25 --scene allc
 
 ## License and attribution
 
-The policy file is CC-BY-NC-SA-4.0, matching the VelStand policies here. The task config, the scene and the training stack come from [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) under Apache-2.0 (see `LICENSE_UPSTREAM_APACHE-2.0`). The mission and battery scripts are original to this project. Credit Pollen Robotics for the robot, the BallKick task and the training stack.
+The policy file is Apache-2.0, like the rest of this repository (see `LICENSE` at the repo root). The task config, the scene and the training stack come from [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) under Apache-2.0 (see `LICENSE_UPSTREAM_APACHE-2.0`). The mission and battery scripts are original to this project. Credit Pollen Robotics for the robot, the BallKick task and the training stack.

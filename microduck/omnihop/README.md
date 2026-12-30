@@ -95,4 +95,4 @@ uv run python scripts/hop_regression.py <onnx> --episodes 20                   #
 - **Sim only.**
 
 ## License and attribution
-The policy file is CC-BY-NC-SA-4.0, matching the other Microduck policies here. The task builds on [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) (Apache-2.0, see `LICENSE_UPSTREAM_APACHE-2.0`). Credit Pollen Robotics.
+The policy file is Apache-2.0, like the rest of this repository (see `LICENSE` at the repo root). The task builds on [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) (Apache-2.0, see `LICENSE_UPSTREAM_APACHE-2.0`). Credit Pollen Robotics.

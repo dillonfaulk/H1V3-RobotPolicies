@@ -1,6 +1,6 @@
 # H1V3-RobotPolicies
 
-Licensed under the Apache License, Version 2.0. This repository license applies only to Dillon Faulk's original work in this repository; third-party policies and other third-party materials retain their own licenses and attribution.
+Licensed under the Apache License, Version 2.0. This repository license applies only to Dillon Faulk's original work in this repository; third-party policies and other third-party materials retain their own licenses and attribution. One exception in Dillon Faulk's own work: the V1X1 STL meshes in `ros2_packages/v1x1_description/urdf/` are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (see that package's `LICENSE-MODELS.md`).
 
 <p align="center">
   <img src="images/asimov1.webp" alt="asimov-1 humanoid" width="23%" />
@@ -141,6 +141,7 @@ ros2_packages/
                                # NOTE: also lives at github.com/dillonfaulk/v1x1_description as its own repo,
                                # but the copy here includes a local fix (hardcoded mesh file paths updated
                                # from an old machine hostname) that wasn't committed/pushed there yet.
+                               # LICENSE: STL meshes CC BY-NC-SA 4.0 (LICENSE-MODELS.md), everything else Apache-2.0.
 
 bdxr/                          # vendored from github.com/BDX-R/BDX-R-IsaacLab (MIT, see LICENSE_UPSTREAM),
                                 # with our own compatibility fixes applied -- see training status section below
@@ -370,7 +371,7 @@ inspection, not guessed):
 - **Measured:** 200/200 head-under starts got up (round 3: 174/200), including the exact stall, which round 3 never left. 48/48 fallen starts in the CPU sim, 0 get-up failures in 420 falls during 4 m soccer missions, and no falls in any walking test. Soccer goals 372 against round 3's 368 over 120 runs.
 - **Known weaknesses, stated plainly:** the runtime must apply the same neck clip (`MICRODUCK_NECK_CLIP=1`). Its in-place pivot is about 14 mm wider, so the soccer mission backs off goal posts before spinning. 0.1 m/s commands and in-place turns of 0.4 rad/s or slower still do nothing. This policy is **sim only** and has never run on the physical robot.
 - **Drive it** with `MICRODUCK_NECK_CLIP=1 scripts/infer_policy.py --new-cmd-obs` from microduck_rl and the all-collisions scene (`scene_allcollisions.xml`).
-- **License:** the policy files are CC-BY-NC-SA-4.0, my choice to match Pollen's terms for the Microduck 3D models. The config snapshots derive from Pollen's Apache-2.0 code and keep that license. Credit [Pollen Robotics](https://github.com/pollen-robotics/microduck_rl).
+- **License:** the policy files are Apache-2.0, like the rest of this repo. The config snapshots derive from Pollen's Apache-2.0 code and keep that license. Pollen's 3D meshes (not included) are CC-BY-NC-SA-4.0. Credit [Pollen Robotics](https://github.com/pollen-robotics/microduck_rl).
 
 ## Microduck: go-to-point navigation (v0 supervisor)
 
