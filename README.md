@@ -52,6 +52,7 @@ Policies here come from **two different simulators**. They are not interchangeab
 | Microduck | BallKick v2: right-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_right_model_1250.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Superseded by v3 |
 | Microduck | BallKick v2: left-foot kick, softer (drop-in, `--calib v2`) | `microduck/ballkick_v2/ballkick_v2_left_model_500.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
 | Microduck | BallKick v3: right-foot kick, direction independent of sideways ball placement (drop-in, `--calib v3`) | `microduck/ballkick_v3/ballkick_v3_right_model_1875.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in | Sim-validated, NOT hardware-tested |
+| Microduck | BallKick arm B: right-foot HARD kick for shots (v3 retrained to a 0.50 m/s target, ~0.67 m/s peak; soccer hard gear, v3 = soft gear) | `microduck/ballkick_armB/ballkick_armB_right_model_2624.onnx` | **mjlab** | 61 obs / 14 actions, 50 Hz, normalizer baked in; calibration aim −2.3° | Sim-validated, NOT hardware-tested |
 | Microduck | GoalKick v0: kick into a 210 mm goal (mission feature, uses the policies above) | `microduck/goalkick/` (no new policy) | **mjlab** | n/a (supervisor + referee) | Sim-validated, NOT hardware-tested |
 | Microduck | **Sprint by [Hack8org](https://huggingface.co/Hack8org/microduck-sprint-2m-hack8-extreme-speed-v06) (third-party, Apache-2.0):** straight-line running gear, used as an optional chase gear | `microduck/hack8_sprint/hack8_sprint_v06.onnx` | **mjlab** (Hack8org's `Mjlab-Sprint2m-MicroDuck`) | 61 obs / 14 actions, 50 Hz, normalizer baked in; constant twist, straight only | Sim-tested here, NOT hardware-tested |
 | Microduck | Multi-duck passing (rung 8 Stage 1): two clones pass back and forth under a script supervisor (uses the policies above) | `microduck/multiduck_passing/` (no new policy) | **mjlab** | n/a (two-clone world + supervisor) | Sim-validated, NOT hardware-tested |
@@ -163,6 +164,7 @@ microduck/                     # mjlab-trained (NOT Isaac Lab), see the Microduc
   precision_step_v2/           # PrecisionStep v2 (ball on both sides) ONNX + per-side battery + evals
   ballkick_v2/                 # BallKick v2 right + left ONNX (softer kick) + --calib v2 + evals + viewer runs
   ballkick_v3/                 # BallKick v3 right ONNX (sideways-placement invariant) + --calib v3 + evals + viewer + 4 m soccer rows
+  ballkick_armB/               # BallKick arm B right ONNX (hard-kick gear, 0.50 m/s target) + 6 locked bars + scored 1v1 goalie battery
   goalkick/                    # GoalKick v0: goal model + soccer referee + mission --goal-dist (no new policy) + battery
   omnihop/                     # OmniHop v1 swap-in hop ONNX (direction-conditioned, flat) + battery, regression, viewer
   multiduck_passing/           # rung 8: two-clone world, preflight, passing-chain supervisor, scored batteries (no new policy)
@@ -530,6 +532,14 @@ Two exact clones of the Microduck pass a ball back and forth, in [`microduck/mul
 - **Fast in a straight line:** 2 m in a 1.97 s median at vx 1.0 and 1.89 s at vx 1.5, 0/10 falls each, against 3.99 s for VelStand. At vx 2.0 it fell 9/10.
 - **Straight only:** turn commands of 0.1 rad/s or more knock it over. It hands back to VelStand cleanly only after braking itself (0/30 falls at vx 1.0); VelStand does the get-ups.
 - **In soccer** it's an optional chase gear (`--gear sprint`, off by default). On long chases it reaches the ball about 4 s sooner than a walk capped at 0.20 m/s. My own VelStand walking at 0.40 m/s roughly matched it on this 4 m field (no clear difference), so that's the default and the sprint stays selectable. **Sim only.**
+
+## Microduck: BallKick arm B (the hard-kick gear)
+
+A harder right-foot kick for shots, in [`microduck/ballkick_armB/`](microduck/ballkick_armB/README.md): BallKick v3 retrained to twice the ball speed (target 0.50 m/s, peak about 0.67 m/s), with v3's direction stability kept (sideways sensitivity +0.004°/mm). In the soccer stack, shots use arm B and passes stay on v3.
+
+- **All six acceptance bars locked by Dillon pass**, including 60/60 missions with 0 falls and 150/150 in the chosen zone of the three-zone goal at 0.8 m.
+- **Against the scripted 1v1 goalie** (which saved 40/40 v3 shots): **186/300 = 62% scored** on fresh seeds, inside the 20–80% balanced band. The goalie still kept 0 own-goals and 0 falls.
+- **Sim only.**
 
 ## Microduck: 1v1 goalie (rung 8, Stage 3b)
 

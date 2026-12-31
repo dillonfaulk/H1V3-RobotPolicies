@@ -1,0 +1,3 @@
+R1 Stage 1 chain 1.0 m seeds 100-109: 10/10 identical to the reported run on every recorded field
+R2 Stage 2 scored seeds 100-119: 20/20 identical to the reported run on every recorded field
+R3 hard gear (registry ONNX + Mission(calib='armB'), no env calibration) on 3b scored seeds 3400-3409 + 3550-3559: 20/20 identical to the scored battery on every field (kick_policy name excepted)

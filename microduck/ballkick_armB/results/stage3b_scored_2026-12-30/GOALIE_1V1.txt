@@ -1,0 +1,17 @@
+Rung 8 Stage 3b 1v1 (shooter vs goalie) on the triple goal: BallKick v3 right --calib v3, PrecisionStep v2, VelStand 4250 + neck clip, ground truth; seeds 3400..3699; ball lateral +-0.2 m; goalie depth 0.1 m, clamp +-0.205 m; kick logs/evals/ballkick/armB_t050_eval_2026-12-29/onnx/armB_model_2624.onnx hold mission default 2.0 s, stance shift 0, lateral shift 0, aim offset -2.3 deg; levers: vy cap 0.15, delay 0.0 s, hold-at-kick False, side aim zone centre (59 s wall)
+
+BAR goalie positioning error, ball still (locked: median <= 30 mm): pooled median 5.3 mm over 181836 ticks in 300 episodes (p90 16.2); per-episode medians: median 5.5, worst 35.6 mm -> MET
+BAR own-goals (locked: 0): 0 -> MET   (goals after a goalie touch: 33; on-target before the touch: 33)
+BAR goalie unforced falls (locked: <= 1 per 20 episodes): 0 in 300 episodes (limit 15) -> MET   (all goalie falls 0; shooter falls 0; duck-duck contact in 0 episodes)
+BAR balance (locked: scoring rate 20-80%): 186/300 = 62.0% of kicked shots -> MET   (not kicked 0, aborted 0)
+ghost-post contacts 0 (3a bar, kept)
+
+== goal 0.8 m past the ball: 150 kicked shots: goals 125/150 = 83.3%, saves 25/150 = 16.7%, misses without a goalie touch 0
+  aim left  :  73 shots; goals 69 (in the chosen zone 68), saves 4, referee goal/post/miss/short 64/6/2/1; goalie lateral at decision median -130 mm
+  aim centre: 0 shots
+  aim right :  77 shots; goals 56 (in the chosen zone 56), saves 21, referee goal/post/miss/short 53/9/12/3; goalie lateral at decision median +80 mm
+
+== goal 1.2 m past the ball: 150 kicked shots: goals 61/150 = 40.7%, saves 89/150 = 59.3%, misses without a goalie touch 0
+  aim left  :  72 shots; goals 33 (in the chosen zone 33), saves 39, referee goal/post/miss/short 31/2/5/34; goalie lateral at decision median -96 mm
+  aim centre: 0 shots
+  aim right :  78 shots; goals 28 (in the chosen zone 26), saves 50, referee goal/post/miss/short 18/19/8/33; goalie lateral at decision median +79 mm
